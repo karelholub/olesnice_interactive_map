@@ -6,49 +6,117 @@
 <title>Olešnice v Orlických horách | Historický atlas</title>
 <meta name="description" content="Čtyři místa v Olešnici v Orlických horách, příběhy z kroniky a papírové animace kašny, kostela a mechanického betléma.">
 <style>
-:root{color-scheme:light;--ink:#24382e;--muted:#526257;--green:#204a3a;--paper:#f8f6ef;--line:#d9dbcc;--rust:#8b492f;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,sans-serif}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:#edece2;color:var(--ink);font:1rem/1.5 var(--sans)}
-button,a{-webkit-tap-highlight-color:transparent}
-button{color:inherit;font:inherit;cursor:pointer}
-a{color:var(--green);text-underline-offset:.2em}
-:focus-visible{outline:3px solid #aa5a2e;outline-offset:3px}
-.masthead{background:#193c30;color:#f5f3e7;padding:23px clamp(18px,4vw,62px) 25px;display:flex;align-items:end;justify-content:space-between;gap:12px 32px}
-.kicker,.eyebrow,.timeline time{font-weight:750;font-size:.81rem;letter-spacing:.13em;text-transform:uppercase}
-.kicker{color:#d5ddbc;margin:0 0 5px}
-h1,h2,.event-title{font-family:var(--serif);font-weight:500;line-height:1.04}
-h1{font-size:clamp(2rem,4.2vw,3.8rem);margin:0;letter-spacing:-.043em}
-.masthead-side{display:grid;gap:12px;justify-items:end}
-.language-picker{display:flex;align-items:center;gap:8px;font-size:.81rem;font-weight:700;color:#e8ecdb}
-.language-picker select{font:inherit;color:#223a2e;background:#f8f6ef;border:1px solid #aeb8a4;border-radius:4px;padding:6px 9px}
-@media(max-width:850px){.masthead-side{justify-items:start}}
-.intro{font-size:.92rem;color:#dfe6d7;max-width:290px;margin:0 0 3px}
-main{max-width:1600px;margin:auto;padding:20px clamp(14px,3vw,44px) 26px}
-.stop-index{margin-bottom:12px;border:1px solid #cdd1c2;border-radius:4px;background:var(--paper)}
-.stop-index summary{padding:10px 14px;cursor:pointer;font-size:.92rem;font-weight:700}
-.stop-index summary #stop-total{color:var(--muted);font-weight:500;margin-left:7px}
-.stop-search{display:grid;grid-template-columns:auto minmax(0,320px) 1fr;align-items:center;gap:9px;padding:0 12px 9px;font-size:.85rem}
-.stop-search input{font:inherit;min-width:0;padding:7px 8px;border:1px solid #aeb8a4;border-radius:4px;background:white;color:var(--ink)}
-.stops{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,185px),1fr));gap:5px;padding:0 12px 12px}
-.stops button[hidden]{display:none}
-.cluster-button{position:absolute;min-width:38px;min-height:38px;transform:translate(-50%,-50%);border:2px solid #fff9e9;border-radius:50%;background:#285941;color:white;pointer-events:auto;font-weight:750;box-shadow:0 2px 6px #20382c70}
-.cluster-button.has-selected{background:#a25134}
-.cluster-panel{position:absolute;z-index:4;top:14px;left:64px;right:58px;max-width:330px;max-height:calc(100% - 55px);overflow:auto;background:var(--paper);border:1px solid #aeb8a4;border-radius:4px;box-shadow:0 4px 14px #25352440;cursor:default}
-.cluster-panel h3{margin:0;padding:10px 42px 9px 12px;font-size:.92rem;border-bottom:1px solid var(--line)}
-.cluster-panel button{background:transparent;border:0}
-.cluster-close{position:absolute;top:0;right:0;width:40px;height:40px;font-size:1.35rem}
-.cluster-items{display:grid;gap:1px;padding:4px}
-.cluster-items button{text-align:left;padding:7px;min-height:38px;font-size:.86rem}
-.cluster-items button:hover{background:#e2e8d8}
-@media(max-width:550px){.stop-search{grid-template-columns:auto minmax(0,1fr)}.stop-search output{grid-column:2}}
-.stops button{display:inline-flex;align-items:center;gap:9px;min-height:44px;background:var(--paper);border:1px solid #cdd1c2;border-radius:4px;padding:8px 13px;font-size:.88rem;font-weight:650}
-.stops button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
-.dot{width:9px;height:9px;border-radius:50%;background:#687e56;display:inline-block}
-.stops button[aria-pressed=true] .dot{background:#d6ddbd}
-.dot.area{background:transparent;border:1.5px dashed currentColor}
-.layout{display:grid;grid-template-columns:minmax(0,1.67fr) minmax(345px,1fr);align-items:stretch;min-height:630px;border:1px solid #cdd1c2;border-radius:6px;overflow:hidden;background:var(--paper)}
-.map{position:relative;min-width:0;min-height:590px;background:#eae8d6;overflow:hidden;touch-action:none;isolation:isolate;cursor:grab}
-.map.is-dragging{cursor:grabbing}.map canvas,.markers{position:absolute;inset:0;width:100%;height:100%}.markers{pointer-events:none}
+:root {
+  color-scheme: light;
+  --ink: #20362b;
+  --muted: #516357;
+  --green: #204a3a;
+  --deep-green: #193c30;
+  --paper: #fcfaf4;
+  --ground: #eeece1;
+  --line: #d3d7c7;
+  --rust: #864329;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, sans-serif;
+  --gutter: clamp(16px, 3vw, 48px);
+  --control-size: 44px;
+}
+*, *::before, *::after { box-sizing: border-box }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 1rem/1.5 var(--sans) }
+button, a { -webkit-tap-highlight-color: transparent }
+button { color: inherit; font: inherit; cursor: pointer }
+a { color: var(--green); text-underline-offset: .22em }
+:focus-visible { outline: 3px solid #ae552d; outline-offset: 3px }
+::selection { background: #d7e3c9; color: var(--deep-green) }
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round }
+.masthead { background: var(--deep-green); color: var(--paper) }
+.masthead-inner {
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: clamp(16px, 2.4vw, 32px) var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+h1, h2, .event-title { font-family: var(--serif); font-weight: 500; line-height: 1.08 }
+h1 { margin: 0; font-size: clamp(1.7rem, 3.2vw, 3.55rem); letter-spacing: -.032em; text-wrap: balance }
+.atlas-name { margin: 5px 0 0; color: #d9e3ce; font-size: .85rem }
+.language-picker { display: flex; align-items: center; gap: 10px; font-size: .86rem; color: #e4ecdd }
+.language-picker select {
+  min-height: var(--control-size);
+  padding: 6px 26px 6px 10px;
+  border: 1px solid #8da597;
+  border-radius: 6px;
+  background: #244b3b;
+  color: var(--paper);
+  font: inherit;
+  font-size: max(.86rem, 16px);
+}
+.language-picker select:focus-visible { outline-color: #f0c699 }
+main { max-width: 1600px; margin-inline: auto; padding: 20px var(--gutter) 24px }
+.layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(340px, 1fr); align-items: start; gap: clamp(16px, 2vw, 32px) }
+.map-shell { position: sticky; top: 16px; min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--paper) }
+.map-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 12px; min-width: 0; border-bottom: 1px solid var(--line) }
+.intro { margin: 0; color: var(--muted); font-size: .85rem; text-wrap: pretty }
+.stop-index { flex: none; max-width: 100% }
+.stop-index summary, .story-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  min-height: var(--control-size);
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  font-weight: 650;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.stop-index summary::-webkit-details-marker { display: none }
+.stop-index summary:hover, .stop-index[open] summary, .story-back:hover { background: #e8edde; border-color: var(--line) }
+#stop-total { color: var(--muted); font-variant-numeric: tabular-nums }
+.stop-index[open] .disclosure-icon { transform: rotate(180deg) }
+.disclosure-icon { width: 15px; height: 15px }
+.stop-panel {
+  position: absolute;
+  z-index: 5;
+  inset: 62px auto auto 8px;
+  width: min(500px, calc(100% - 16px));
+  max-height: min(480px, calc(100% - 74px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--paper);
+  box-shadow: 0 6px 20px #223a3440;
+}
+.stop-search { position: sticky; top: -14px; display: grid; gap: 6px; padding: 0 0 10px; background: var(--paper); font-size: .88rem }
+.stop-search label { font-weight: 650 }
+.stop-search input { font: inherit; font-size: 1rem; min-width: 0; width: 100%; min-height: var(--control-size); padding: 7px 10px; border: 1px solid #aeb8a4; border-radius: 6px; background: white; color: var(--ink) }
+#stop-count:empty { display: none }
+#stop-count { color: var(--muted) }
+.stops { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 2px 8px }
+.stops button { display: flex; align-items: center; gap: 9px; min-height: var(--control-size); padding: 7px 9px; border: 0; border-radius: 5px; background: transparent; font-size: .9rem; text-align: left }
+.stops button[hidden] { display: none }
+.stops button:hover, .cluster-items button:hover { background: #e8edde }
+.stops button[aria-pressed=true] { background: #dfe9d7; color: var(--deep-green); font-weight: 700 }
+.dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #527254 }
+.dot.area { background: transparent; border: 1.5px dashed var(--rust) }
+.cluster-button { position: absolute; min-width: var(--control-size); min-height: var(--control-size); transform: translate(-50%, -50%); border: 2px solid #fff9e9; border-radius: 50%; background: #285941; color: white; pointer-events: auto; font-weight: 750; box-shadow: 0 2px 5px #20382c45 }
+.cluster-button.has-selected { background: var(--rust) }
+.cluster-panel { position: absolute; z-index: 4; top: 14px; left: 64px; right: 12px; max-width: 330px; max-height: calc(100% - 29px); overflow: auto; overscroll-behavior: contain; background: var(--paper); border-radius: 8px; box-shadow: 0 4px 16px #25352440; cursor: default }
+.cluster-panel h3 { margin: 0; padding: 11px 46px 10px 12px; font-size: .92rem; border-bottom: 1px solid var(--line) }
+.cluster-panel button { background: transparent; border: 0 }
+.cluster-close { position: absolute; top: 0; right: 0; width: var(--control-size); height: var(--control-size); display: grid; place-items: center }
+.cluster-items { display: grid; padding: 4px }
+.cluster-items button { text-align: left; padding: 7px 9px; min-height: var(--control-size); font-size: .9rem; border-radius: 5px }
+.map { position: relative; min-width: 0; height: clamp(370px, calc(100svh - 217px), 760px); background: #eae8d6; overflow: hidden; border-radius: 0 0 11px 11px; isolation: isolate; cursor: grab }
+.map.is-dragging { cursor: grabbing }
+.map canvas, .markers { position: absolute; inset: 0; width: 100%; height: 100% }
+.map canvas, .marker, .cluster-button { touch-action: none }
+.markers { pointer-events: none }
 .marker{position:absolute;pointer-events:auto;min-width:44px;min-height:44px;border:0;background:none;padding:0;transform:translate(-50%,-50%);white-space:nowrap;display:grid;place-items:center}
 .marker[hidden]{display:none}
 .marker::before{content:"";width:13px;height:13px;background:#285941;border:2px solid #fff9e9;border-radius:50%;box-shadow:0 1px 5px #223a3455;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);}
@@ -63,11 +131,11 @@ main{max-width:1600px;margin:auto;padding:20px clamp(14px,3vw,44px) 26px}
 .marker[data-id=betlem] .marker-label{top:auto;bottom:calc(50% + 13px);left:50%;transform:translateX(-50%)}
 .marker[data-id=u-svatych] .marker-label{left:50%;transform:translate(-50%,-50%)}
 .marker[aria-pressed=true] .marker-label{background:#204a3a;color:#fff;border-color:#204a3a}
-.map-tools{position:absolute;top:14px;left:14px;display:grid;gap:5px}
-.map-tools button{border:1px solid #aeb8a4;background:var(--paper);border-radius:4px;width:43px;height:43px;font-weight:650;font-size:1.33rem;box-shadow:0 2px 5px #31493312}
-.map-tools button:hover,.stops button:not([aria-pressed=true]):hover{background:#e4e9d8}
-.north{position:absolute;top:14px;right:15px;text-align:center;border-radius:4px;padding:5px 10px 6px;background:#f8f6efe8;font-size:.74rem;font-weight:750;line-height:1.1;pointer-events:none}
-.north span{display:block;font-size:1.1rem;margin-top:3px}
+.map-tools { position: absolute; top: 12px; left: 12px; display: grid; gap: 6px }
+.map-tools button { display: grid; place-items: center; width: var(--control-size); height: var(--control-size); border: 1px solid #aeb8a4; border-radius: 6px; background: var(--paper) }
+.map-tools button:hover { background: #e8edde }
+.north { position: absolute; top: 12px; right: 12px; display: grid; justify-items: center; gap: 2px; padding: 4px 6px; border-radius: 4px; background: #fcfaf4ed; font-size: .74rem; font-weight: 750; pointer-events: none }
+.north .icon { width: 14px; height: 14px }
 .map-foot{position:absolute;bottom:0;left:0;right:0;display:flex;align-items:end;justify-content:space-between;gap:10px;padding:0 10px 8px;pointer-events:none}
 .scale,.credit,.area-key{background:#f8f6efe8;color:#34473a;border-radius:3px;padding:3px 6px;font-size:.74rem}
 .credit{pointer-events:auto}
@@ -75,40 +143,74 @@ main{max-width:1600px;margin:auto;padding:20px clamp(14px,3vw,44px) 26px}
 .map-meta{display:grid;gap:4px;justify-items:end}
 .area-key{display:flex;align-items:center;gap:6px}
 .area-key i{display:block;width:12px;height:9px;border:1px dashed #8b492f;background:#d3a07566}
-.story{min-width:0;border-left:1px solid var(--line);padding:clamp(20px,3vw,37px);background:var(--paper)}
-.eyebrow{color:var(--rust);margin:0 0 12px}
-h2{font-size:clamp(2rem,3.1vw,3.25rem);letter-spacing:-.04em;margin:0 0 8px;overflow-wrap:break-word}
-.subtitle{margin:0;color:var(--muted);font-size:.88rem}
-.timeline-heading{font-size:.83rem;letter-spacing:.1em;text-transform:uppercase;margin:23px 0 13px;border-top:1px solid var(--line);padding-top:16px}
-.timeline{list-style:none;padding:0 0 0 17px;margin:0 0 0 4px;border-left:1px solid #b6c1ab}
-.timeline li{position:relative;padding-bottom:15px}
-.timeline li:last-child{padding-bottom:0}
-.timeline li::before{content:"";position:absolute;left:-22px;top:6px;background:#647a55;border:2px solid var(--paper);width:9px;height:9px;border-radius:50%}
-.timeline time{color:var(--rust);letter-spacing:.085em}
-.event-title{font-size:1.2rem;margin:2px 0 4px}
-.event-text{margin:0;font-size:.95rem;line-height:1.5}
+.story { min-width: 0; padding: clamp(23px, 3vw, 42px); background: var(--paper); border: 1px solid var(--line); border-radius: 12px }
+.story-tools { display: none }
+h2 { margin: 0 0 9px; font-size: clamp(1.9rem, 3vw, 3.25rem); letter-spacing: -.029em; overflow-wrap: anywhere; text-wrap: pretty }
+.subtitle { margin: 0; color: var(--muted); font-size: 1rem }
+.timeline-heading, .sources h3 { font-family: var(--serif); font-size: 1.32rem; font-weight: 600 }
+.timeline-heading { margin: 24px 0 16px; border-top: 1px solid var(--line); padding-top: 17px }
+.timeline { list-style: none; padding: 0 0 0 17px; margin: 0 0 0 4px; border-left: 1px solid #b6c1ab }
+.timeline li { position: relative; padding-bottom: 19px }
+.timeline li:last-child { padding-bottom: 0 }
+.timeline li::before { content: ""; position: absolute; left: -22px; top: 6px; width: 9px; height: 9px; border: 2px solid var(--paper); border-radius: 50%; background: #647a55 }
+.timeline time { color: var(--rust); font-size: .86rem; font-weight: 700; font-variant-numeric: tabular-nums }
+.event-title { margin: 4px 0 5px; font-size: 1.28rem }
+.event-text { max-inline-size: 67ch; margin: 0; line-height: 1.62 }
 .story-film{margin:18px 0 0}
 .story-film[hidden],.film-play[hidden],.film-error[hidden]{display:none}
 .film-frame{position:relative;overflow:hidden;border:1px solid #b6bca9;border-radius:4px;background:#21372f;aspect-ratio:16/9}
 .film-frame video{display:block;width:100%;height:100%;object-fit:contain}
 .film-play{position:absolute;inset:auto auto 12px 12px;min-height:44px;background:var(--paper);border:1px solid #d5dac8;border-radius:4px;font-size:.88rem;font-weight:750;padding:8px 12px;box-shadow:0 2px 6px #15251c60}
 .film-play:hover{background:#e8eddc}
-.film-play span{margin-right:5px;font-size:.77em}
+.film-play { display: flex; align-items: center; gap: 6px }
+.film-play .icon { width: 16px; height: 16px }
 .film-caption,.film-error{color:var(--muted);font-size:.84rem;margin:6px 0 0}
-.story-note{background:#eeeee3;border-left:2px solid #9a6a4e;padding:9px 11px;margin:17px 0 0;color:#415345;font-size:.84rem}
-.sources{border-top:1px solid var(--line);margin-top:19px;padding-top:12px}
-.sources h3{margin:0 0 5px;font-size:.83rem;letter-spacing:.1em;text-transform:uppercase}
-.sources a{display:block;width:fit-content;font-size:.86rem;padding:3px 0}
-.footer{font-size:.81rem;color:var(--muted);margin:12px 0 0}
-@media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr) minmax(310px,.95fr)}.masthead{align-items:start;flex-direction:column}.intro{max-width:none}}
-@media(max-width:680px){main{padding-top:14px}.layout{grid-template-columns:1fr}.story{border-left:0;border-top:1px solid var(--line);scroll-margin-top:12px}.map{min-height:420px}.marker[data-id=kasna] .marker-label{left:50%;top:calc(50% + 13px);transform:translateX(-50%)}.masthead{padding:18px 17px}.stops button{padding-inline:9px}.map-foot{padding-inline:6px}.story{min-height:0}}
-@media(prefers-reduced-motion:no-preference){.stops button,.map-tools button{transition:background .15s ease}}
+.story-note { max-inline-size: 67ch; padding: 12px 14px; margin: 20px 0 0; border-radius: 6px; background: #eeeee3; color: #415345; font-size: .91rem }
+.sources { border-top: 1px solid var(--line); margin-top: 23px; padding-top: 14px }
+.sources h3 { margin: 0 0 5px }
+.sources a { display: flex; align-items: center; width: fit-content; min-height: var(--control-size); padding: 5px 0; font-size: .94rem }
+.sources a:hover { color: var(--rust) }
+.footer { max-inline-size: 76ch; font-size: .8rem; color: var(--muted); margin: 16px 0 0 }
+@media (max-width: 900px) {
+  .layout { display: block }
+  .map-shell { position: relative; top: auto }
+  .map { height: clamp(310px, calc(100svh - 211px), 760px) }
+  .story { display: none }
+  .layout[data-story-open] .map-shell { display: none }
+  .layout[data-story-open] .story { display: block }
+  .story { --story-inset: clamp(23px, 3vw, 42px); padding: 0 var(--story-inset) var(--story-inset) }
+  .story-tools {
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    display: block;
+    margin: 0 calc(-1 * var(--story-inset)) 19px;
+    padding: 6px max(8px, calc(var(--story-inset) - 11px));
+    border-bottom: 1px solid var(--line);
+    border-radius: 11px 11px 0 0;
+    background: var(--paper);
+  }
+}
+@media (max-width: 540px) {
+  .masthead-inner { align-items: start; gap: 10px; padding-block: 14px }
+  .language-picker span { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
+  .language-picker select { padding-inline: 5px }
+  .intro { display: none }
+  .map-bar { padding-inline: 5px }
+  main { padding-top: 12px }
+  .story { --story-inset: 18px }
+  .marker[data-id=kasna] .marker-label { left: 50%; top: calc(50% + 13px); transform: translateX(-50%) }
+  .map-foot { padding-inline: 6px }
+}
+@media (max-width: 360px) { h1 { font-size: 1.45rem } }
+@media (max-width: 900px) and (max-height: 500px) { .map { height: 65svh; min-height: 230px } }
+@media (prefers-reduced-motion: no-preference) { .map-tools button, .stop-index summary, .story-back { transition: background .15s ease } }
 </style>
 </head>
 <body>
 <header class="masthead">
-  <div><p class="kicker" data-text="atlas">Historický atlas</p><h1>Olešnice v Orlických horách</h1></div>
-  <div class="masthead-side">
+  <div class="masthead-inner">
+    <div><h1>Olešnice v Orlických horách</h1><p class="atlas-name" data-text="atlas">Historický atlas</p></div>
     <label class="language-picker"><span data-text="language">Jazyk</span>
       <select id="language">
         <option value="cs" lang="cs">Čeština</option>
@@ -117,37 +219,56 @@ h2{font-size:clamp(2rem,3.1vw,3.25rem);letter-spacing:-.04em;margin:0 0 8px;over
         <option value="pl" lang="pl">Polski</option>
       </select>
     </label>
-    <p class="intro" data-text="intro">Vyberte místo na mapě a otevřete jeho příběh v kronice.</p>
   </div>
 </header>
 <main>
-  <details class="stop-index" id="stop-index">
-    <summary><span class="stop-index-label" data-text="all">Všechny zastávky</span> <span id="stop-total"></span></summary>
-    <div class="stop-search"><label for="stop-search" data-text="find">Najít místo</label><input id="stop-search" type="search" autocomplete="off"><output id="stop-count" aria-live="polite"></output></div>
-    <nav class="stops" id="stops" aria-label="Zastávky historického atlasu" data-label="stops"></nav>
-  </details>
-  <div class="layout">
-    <section class="map" id="map" aria-label="Interaktivní mapa Olešnice a okolí" data-label="map" tabindex="0">
-      <canvas id="canvas" aria-hidden="true"></canvas>
-      <div class="markers" id="markers"></div>
-      <section id="cluster-panel" class="cluster-panel" aria-labelledby="cluster-heading" hidden>
-        <h3 id="cluster-heading" tabindex="-1" data-text="cluster">Zastávky na tomto místě</h3>
-        <button type="button" class="cluster-close" aria-label="Zavřít výběr zastávek" data-label="closeCluster">×</button>
-        <div class="cluster-items"></div>
+  <div class="layout" id="atlas-layout">
+    <div class="map-shell">
+      <div class="map-bar">
+        <details class="stop-index" id="stop-index">
+          <summary>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>
+            <span data-text="all">Všechny zastávky</span><span id="stop-total"></span>
+            <svg class="icon disclosure-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="stop-panel">
+            <div class="stop-search">
+              <label for="stop-search" data-text="find">Najít místo</label>
+              <input id="stop-search" type="search" autocomplete="off">
+              <output id="stop-count" aria-live="polite"></output>
+            </div>
+            <nav class="stops" id="stops" aria-label="Zastávky historického atlasu" data-label="stops"></nav>
+          </div>
+        </details>
+        <p class="intro" id="map-intro" data-text="intro">Vyberte místo na mapě a otevřete jeho příběh v kronice.</p>
+      </div>
+      <section class="map" id="map" aria-label="Interaktivní mapa Olešnice a okolí" data-label="map" aria-describedby="map-intro" tabindex="0">
+        <canvas id="canvas" aria-hidden="true"></canvas>
+        <div class="markers" id="markers"></div>
+        <section id="cluster-panel" class="cluster-panel" aria-labelledby="cluster-heading" hidden>
+          <h3 id="cluster-heading" tabindex="-1" data-text="cluster">Zastávky na tomto místě</h3>
+          <button type="button" class="cluster-close" aria-label="Zavřít výběr zastávek" data-label="closeCluster"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+          <div class="cluster-items"></div>
+        </section>
+        <div class="north" aria-label="Sever je nahoře" data-label="north"><b data-text="northLetter">S</b><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 6 16-6-4-6 4z" fill="currentColor" stroke="none"/></svg></div>
+        <div class="map-tools" aria-label="Ovládání mapy" data-label="tools">
+          <button type="button" id="zoom-in" aria-label="Přiblížit" data-label="zoomIn" title="Přiblížit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+          <button type="button" id="zoom-out" aria-label="Oddálit" data-label="zoomOut" title="Oddálit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+          <button type="button" id="reset" aria-label="Zobrazit všechny zastávky" data-label="reset" title="Zobrazit všechny zastávky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><circle cx="12" cy="12" r="2"/></svg></button>
+        </div>
+        <div class="map-foot">
+          <div class="scale"><span class="scale-line" id="scale-line"></span><span id="scale-label"></span></div>
+          <div class="map-meta"><div class="area-key"><i aria-hidden="true"></i><span data-text="area">Přibližná oblast</span></div><a class="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+        </div>
       </section>
-      <div class="north" aria-label="Sever je nahoře" data-label="north"><b data-text="northLetter">S</b><span aria-hidden="true">▲</span></div>
-      <div class="map-tools" aria-label="Ovládání mapy" data-label="tools">
-        <button type="button" id="zoom-in" aria-label="Přiblížit" data-label="zoomIn" title="Přiblížit">+</button>
-        <button type="button" id="zoom-out" aria-label="Oddálit" data-label="zoomOut" title="Oddálit">−</button>
-        <button type="button" id="reset" aria-label="Zobrazit všechny zastávky" data-label="reset" title="Zobrazit všechny zastávky">⌂</button>
-      </div>
-      <div class="map-foot">
-        <div class="scale"><span class="scale-line" id="scale-line"></span><span id="scale-label"></span></div>
-        <div class="map-meta"><div class="area-key"><i aria-hidden="true"></i><span data-text="area">Přibližná oblast</span></div><a class="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
-      </div>
-    </section>
+    </div>
     <article class="story" id="story" aria-labelledby="story-title">
-      <p class="eyebrow" data-text="story">Příběh místa</p>
+      <div class="story-tools">
+        <button type="button" class="story-back" id="story-back">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+          <span data-text="backToMap">Zpět na mapu</span>
+        </button>
+      </div>
       <h2 tabindex="-1" id="story-title"></h2>
       <p class="subtitle" id="story-subtitle"></p>
       <div id="story-films"></div>
@@ -164,7 +285,7 @@ h2{font-size:clamp(2rem,3.1vw,3.25rem);letter-spacing:-.04em;margin:0 0 8px;over
   <figure class="story-film" hidden>
         <div class="film-frame">
           <video playsinline preload="none"></video>
-          <button type="button" class="film-play"><span aria-hidden="true">▶</span> Přehrát animaci</button>
+          <button type="button" class="film-play"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z" fill="currentColor" stroke="none"/></svg><span data-film-play>Přehrát animaci</span></button>
         </div>
         <figcaption class="film-caption"></figcaption>
         <p class="film-error" role="status" hidden>Animaci se nepodařilo přehrát. Zkuste přehrávání znovu.</p>
@@ -249,6 +370,8 @@ function localStop(stop) {
 }
 
 const data = JSON.parse(document.querySelector('#map-data').textContent);
+const layout = document.querySelector('#atlas-layout');
+const compactLayout = matchMedia('(max-width: 900px)');
 const map = document.querySelector('#map');
 const canvas = document.querySelector('#canvas');
 const ctx = canvas.getContext('2d');
@@ -308,7 +431,20 @@ const navButtons = new Map();
 const clusterButtons = new Map();
 const clusterPanel = document.querySelector('#cluster-panel');
 const clusterItems = clusterPanel.querySelector('.cluster-items');
+const stopIndex = document.querySelector('#stop-index');
+const stopSummary = stopIndex.querySelector('summary');
 const stopSearch = document.querySelector('#stop-search');
+let returnControl = null;
+
+stopIndex.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !stopIndex.open) return;
+  event.preventDefault();
+  stopIndex.open = false;
+  stopSummary.focus();
+});
+document.addEventListener('click', (event) => {
+  if (stopIndex.open && !stopIndex.contains(event.target)) stopIndex.open = false;
+});
 const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky']);
 const relatedStops = {
   cihalka: ['hrob-moschnitschky', 'svedsky-kriz'],
@@ -339,7 +475,8 @@ let center = [0,0];
 let scale = .32;
 let minScale = .2;
 let initial = true;
-let drag = null;
+const mapPointers = new Map();
+let moved = false;
 
 function addText(parent, tag, className, value) {
   const element = document.createElement(tag);
@@ -348,6 +485,20 @@ function addText(parent, tag, className, value) {
   parent.append(element);
   return element;
 }
+function showStory(open) {
+  layout.toggleAttribute('data-story-open', open);
+}
+
+function returnToMap() {
+  const film = films.get(selected);
+  if (film) film.video.pause();
+  showStory(false);
+  if (!compactLayout.matches) return;
+  const target = returnControl?.getClientRects().length ? returnControl : map;
+  target.focus({preventScroll:true});
+  window.scrollTo(0, 0);
+}
+
 function selectStop(id, { user = false, focus = false } = {}) {
   const original = stops.find((item) => item.id === id);
   if (!original) return;
@@ -397,12 +548,19 @@ function selectStop(id, { user = false, focus = false } = {}) {
     navButtons.get(item.id).setAttribute('aria-pressed', pressed);
   }
   if (user) {
+    returnControl = stopIndex.contains(document.activeElement) ? stopSummary
+      : clusterPanel.contains(document.activeElement) ? lastCluster
+      : map.contains(document.activeElement) ? document.activeElement
+      : returnControl;
+    stopIndex.open = false;
     writeAddress(id, lang);
+    showStory(true);
     const position = project(data.anchors[id]);
     if (position[0] < 65 || position[0] > width - 65 || position[1] < 75 || position[1] > height - 38) {
       center = [...data.anchors[id]];
     }
-    if (focus || matchMedia('(max-width:680px)').matches) storyTitle.focus();
+    if (focus || compactLayout.matches) storyTitle.focus({preventScroll:compactLayout.matches});
+    if (compactLayout.matches) window.scrollTo(0, 0);
   }
   draw();
 }
@@ -425,7 +583,7 @@ for (const stop of stops) {
   markers.append(marker);
   mapButtons.set(stop.id, marker);
   for (const button of [navButton, marker]) {
-    button.addEventListener('click', (event) => selectStop(stop.id, { user: true, focus: event.detail === 0 }));
+    button.addEventListener('click', (event) => selectStop(stop.id, { user: true, focus: button === navButton || event.detail === 0 }));
   }
 }
 function searchable(value) {
@@ -442,8 +600,8 @@ function filterStops() {
     navButtons.get(stop.id).hidden = !found;
     if (found) matches++;
   }
-  document.querySelector('#stop-count').textContent = query
-    ? ui().count.replace('{found}', matches).replace('{total}', stops.length) : '';
+  const result = matches ? ui().count.replace('{found}', matches).replace('{total}', stops.length) : ui().noStops;
+  document.querySelector('#stop-count').textContent = query ? result : '';
 }
 function project([x,y]) {
   return [(x - center[0]) * scale + width / 2, (y - center[1]) * scale + height / 2];
@@ -601,8 +759,9 @@ function drawMarkers() {
       button.type = 'button';
       button.className = 'cluster-button';
       button.textContent = ids.length;
-        button.setAttribute('aria-controls', 'cluster-panel');
+      button.setAttribute('aria-controls', 'cluster-panel');
       button.addEventListener('click', () => {
+        stopIndex.open = false;
         clusterItems.replaceChildren();
         for (const id of ids) {
           const item = addText(clusterItems, 'button', '', localStop(stops.find(stop => stop.id === id)).title);
@@ -629,6 +788,7 @@ function drawMarkers() {
   }
 }
 function resize() {
+  if (!map.clientWidth || !map.clientHeight) return;
   const priorWidth = width;
   width = map.clientWidth;
   height = map.clientHeight;
@@ -638,7 +798,13 @@ function resize() {
   minScale = Math.min(width / 11200, height / 6800);
   if (initial) {
     initial = false;
-    resetMap();
+    if (width <= 540) {
+      center = [...data.anchors[selected]];
+      scale = Math.max(.54, Math.min(.95, width / 560));
+      draw();
+    } else {
+      resetMap();
+    }
   } else {
     scale = Math.max(minScale, Math.min(3.1, scale * width / priorWidth));
     draw();
@@ -654,30 +820,52 @@ map.addEventListener('wheel', (event) => {
   zoom(Math.exp(-Math.max(-110,Math.min(110,event.deltaY)) * .004),event.clientX - rect.left,event.clientY - rect.top);
 }, { passive:false });
 map.addEventListener('pointerdown', (event) => {
-  if (!event.isPrimary || event.button !== 0 || event.target.closest('button,a,.cluster-panel')) return;
+  if (event.button !== 0 || mapPointers.size >= 2 || event.target.closest('button,a,.cluster-panel')) return;
+  if (mapPointers.size && event.pointerType !== 'touch') return;
+  if (!mapPointers.size) moved = false;
   closeCluster();
-  drag = { id:event.pointerId, x:event.clientX, y:event.clientY, center:[...center] };
+  mapPointers.set(event.pointerId, [event.clientX, event.clientY]);
   map.setPointerCapture(event.pointerId);
   map.classList.add('is-dragging');
+  if (mapPointers.size === 2) moved = true;
 });
 map.addEventListener('pointermove', (event) => {
-  if (!drag || drag.id !== event.pointerId) return;
-  center = [drag.center[0] - (event.clientX - drag.x) / scale, drag.center[1] - (event.clientY - drag.y) / scale];
+  const previous = mapPointers.get(event.pointerId);
+  if (!previous) return;
+  const point = [event.clientX, event.clientY];
+  const dx = point[0] - previous[0];
+  const dy = point[1] - previous[1];
+  if (!dx && !dy) return;
+  if (!moved && Math.hypot(dx, dy) < 5) return;
+  moved = true;
+  mapPointers.set(event.pointerId, point);
+  if (mapPointers.size === 2) {
+    const other = [...mapPointers].find(([id]) => id !== event.pointerId)[1];
+    const rect = map.getBoundingClientRect();
+    const before = Math.hypot(previous[0] - other[0], previous[1] - other[1]);
+    const after = Math.hypot(point[0] - other[0], point[1] - other[1]);
+    const next = Math.max(minScale, Math.min(3.1, scale * after / Math.max(before, 1)));
+    const from = [(previous[0] + other[0]) / 2 - rect.left, (previous[1] + other[1]) / 2 - rect.top];
+    const to = [(point[0] + other[0]) / 2 - rect.left, (point[1] + other[1]) / 2 - rect.top];
+    const viewportCenter = [width / 2, height / 2];
+    center = center.map((value, i) => value + (from[i] - viewportCenter[i]) / scale - (to[i] - viewportCenter[i]) / next);
+    scale = next;
+  } else {
+    center = [center[0] - dx / scale, center[1] - dy / scale];
+  }
   constrain();
   draw();
 });
 for (const type of ['pointerup','pointercancel','lostpointercapture']) {
   map.addEventListener(type, (event) => {
-    if (!drag || drag.id !== event.pointerId) return;
-    const withinTapDistance = Math.hypot(event.clientX - drag.x, event.clientY - drag.y) < 6;
-    if (type === 'pointerup' && withinTapDistance) {
+    if (!mapPointers.delete(event.pointerId) || mapPointers.size) return;
+    if (type === 'pointerup' && !moved) {
       const [x,y] = project(data.anchors['u-svatych']);
       const rect = map.getBoundingClientRect();
       if (Math.hypot(event.clientX - rect.left - x, event.clientY - rect.top - y) <= Math.max(areaRadius * scale, 26)) {
         selectStop('u-svatych', { user:true });
       }
     }
-    drag = null;
     map.classList.remove('is-dragging');
   });
 }
@@ -734,26 +922,41 @@ function applyLanguage(code) {
     const [title, caption] = words.films?.[id] ?? [stops.find(stop => stop.id === id).film.title, stops.find(stop => stop.id === id).film.caption];
     video.setAttribute('aria-label', words.video + ' · ' + title);
     figure.querySelector('figcaption').textContent = caption;
-    play.lastChild.textContent = ' ' + words.play;
+    play.querySelector('[data-film-play]').textContent = words.play;
     error.textContent = words.error;
     for (const [code, track] of captions) track.mode = code === lang ? 'showing' : 'disabled';
   }
   filterStops();
 }
 
-function selectFromUrl() {
+function selectFromUrl({ type } = {}) {
   const [id, code = 'cs'] = location.hash.slice(1).split('&lang=');
   if (lang !== code || !document.documentElement.hasAttribute('data-localized')) {
     applyLanguage(code);
     document.documentElement.dataset.localized = '';
   }
-  selectStop(stops.some(stop => stop.id === id) ? id : 'kasna');
+  const hasStop = stops.some(stop => stop.id === id);
+  const wasOpen = layout.hasAttribute('data-story-open');
+  selectStop(hasStop ? id : selected);
+  showStory(hasStop);
+  if (type === 'hashchange' && compactLayout.matches) {
+    if (hasStop) {
+      storyTitle.focus({preventScroll:true});
+      window.scrollTo(0, 0);
+    } else if (wasOpen) {
+      returnToMap();
+    }
+  }
 }
 new ResizeObserver(resize).observe(map);
 window.addEventListener('hashchange', selectFromUrl);
+document.querySelector('#story-back').addEventListener('click', () => {
+  writeAddress('map', lang);
+  returnToMap();
+});
 languagePicker.addEventListener('change', () => {
   applyLanguage(languagePicker.value);
-  writeAddress(selected, lang);
+  writeAddress(compactLayout.matches && !layout.hasAttribute('data-story-open') ? 'map' : selected, lang);
   selectStop(selected);
 });
 selectFromUrl();
