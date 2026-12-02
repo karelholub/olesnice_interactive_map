@@ -64,9 +64,20 @@ Po 1945 roku|Zamknięta granica|Powojenne zamknięcie granicy przerwało codzien
 +Gmina · Historia przejścia w Kutlu
 @cihalka|Schronisko Číhalka|Gospoda pod Orlicą
 1869|Winiarnia|Według wspomnień opublikowanych w Frymburské ozvěny winiarnia powstała w 1869 roku.
-Początek XX wieku|Schronisko górskie|Według miejscowej tradycji Josef Moschnitscha polecił przebudować budynek na schronisko.
+Początek XX wieku|Schronisko górskie|Według miejscowej tradycji Josef Moschnitschka polecił przebudować budynek na schronisko.
 Przed II wojną światową|Goście z uzdrowiska|Schronisko odwiedzali też kuracjusze z dzisiejszych Dusznik.
 +Frymburské ozvěny · Dzieje Olešnicy|Gmina · Szlaki piesze
+@hrob-moschnitschky|Grób Josefa Moschnitschki|Las nad schroniskiem Číhalka
+Początek XX wieku|Gospodarz na Číhalce|Josef Moschnitschka, rolnik i karczmarz, polecił przebudować dawną winiarnię na schronisko górskie. Prowadził je do 1945 roku.
+Czerwiec 1945|Zabity w czasie powojennych wysiedleń|Właściciela schroniska zastrzelono w okresie, gdy rozpoczynało się wysiedlanie niemieckich mieszkańców Olešnicy. Według relacji zapisanej przez Jindřicha Tlukę 11 czerwca ludzie z oddziału porządkowego zakwaterowanego w schronisku zabrali go do lasu. Relacja łączy zabójstwo ze skargą na niezapłacony rachunek.
+2020|Udokumentowany leśny grób|Frymburské ozvěny opublikowały zdjęcie grobu z małym krzyżem. Wcześniejszy artykuł umiejscawia go na skraju lasu przy drodze z Číhalki do Černego kříža.
+!Znacznik wskazuje przybliżony odcinek drogi. Data i motyw pochodzą z relacji spisanej później. Inna wersja wskazuje miejsce za domem jako miejsce zastrzelenia.
++Frymburské ozvěny, 2019 · Gospodarz i miejsce pochówku|Jindřich Tluka, 2020 · Relacja i zdjęcie grobu|Uniwersytet Karola · Powojenna przemoc, s. 124
+@svedsky-kriz|Krzyż Szwedzki|Kamienny krzyż przy szlaku granicznym nad Číhalką
+1639 według legendy|Historia o szwedzkim generale|Jaroslava Lemfeldová zapisała opowieść, według której pod krzyżem z piaskowca spoczywa szwedzki generał poległy po przegranej bitwie w 1639 roku.
+2018|Kamienny krzyż w lesie|Opis trasy dokumentuje krzyż w pobliżu czesko-polskiej granicy i określa go jako krzyż pokutny o nieznanym wieku.
+!Rok 1639 pochodzi z miejscowej legendy. Pochodzenie krzyża i ewentualny pochówek pod nim pozostają niepotwierdzone.
++Kronika, s. 60 · Krzyż nad Číhalką|Od kladských hranic · Opis terenowy i zdjęcie|OpenStreetMap · Położenie kamiennego krzyża
 @prechod-cihalka|Przejście graniczne Číhalka|Piesza droga do Dusznik
 Przed II wojną światową|Połączenie z uzdrowiskiem|Ścieżki przez granicę łączyły Olešnicę z okolicami uzdrowiska w dzisiejszych Dusznikach.
 1 sierpnia 1992|Uroczyste otwarcie|Przejście otwarto z okazji rozpoczęcia obchodów chopinowskich w Dusznikach. Według gminy przeszło tędy około 3600 turystów.
@@ -82,6 +93,11 @@ Po II wojnie światowej|Zanik dawnych budowli|Gospoda i dawne wieże widokowe zn
 2003–2014|Obserwacje kwitnienia|Czeska agencja ochrony przyrody liczyła kwitnące rośliny. Ich liczba znacznie różniła się z roku na rok.
 2026–2035|Plan ochrony|Nowy plan przewiduje dalszą ochronę łąki i jej zagrożonej flory.
 +Centralny Rejestr Ochrony Przyrody|Agencja Ochrony Przyrody · Wyniki ochrony
+@hranicni-kamen-horecky|Kamień graniczny nad Hořečkami|Zabytkowy kamień obok znaku 126/7
+1767|Granica między Kłodzkiem a Opočnem|Na obu stronach wyryto datę 1767. Od strony kłodzkiej widnieją litery FR i GG, a od opoczeńskiej FRC i HO. Odnoszą się do króla Prus Fryderyka, hrabstwa kłodzkiego, księcia Rudolfa Colloreda i dóbr Opočno.
+2016|Kamień przy szlaku granicznym|Relacja terenowa pokazuje obie strony i umiejscawia kamień obok współczesnego znaku 126/7. Od łąki Hořečky dzieli go kilka znaków granicznych w kierunku Orlicy.
+!Znacznik na mapie umieszczono przy sąsiednim współczesnym znaku 126/7.
++Ścieżką w bok · Zdjęcia napisów i położenie|Treking.cz · Trasa z Číhalki na Orlicę|OpenStreetMap · Sąsiedni znak graniczny 126/7
 @frymburk|Zamek Frymburk|Dobra związane z Olešnicą
 1354|Matouš z Frymburka|Pierwszy znany właściciel zamku pojawia się w zapisie o ustanowieniu nowego księdza w Olešnicy.
 1537|Podział dóbr|Jan Trčka z Lípy podzielił dobra frymburskie ze stryjem Zdeňkiem.

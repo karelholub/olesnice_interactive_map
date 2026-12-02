@@ -12,6 +12,10 @@ source = root / 'src'
 content = (source / 'atlas.html').read_text(encoding='utf-8')
 map_data = json.loads((source / 'map-data.json').read_text(encoding='utf-8'))
 scale_x = 111195 * math.cos(math.radians(50.373))
+locale_payload = translations()
+for locale in json.loads(locale_payload).values():
+    if 'places' in locale and locale['places'].keys() != set(map_data['anchors']) | {place['id'] for place in PLACES}:
+        raise ValueError('Translation stop IDs do not match the atlas')
 for place in PLACES:
     lat, lon = place['location']
     map_data['anchors'][place['id']] = [
@@ -22,7 +26,7 @@ for place in PLACES:
 slots = {
     '__MAP_DATA__': json.dumps(map_data, ensure_ascii=False, separators=(',', ':')),
     '__PLACES__': json.dumps(PLACES, ensure_ascii=False),
-    '__LOCALES__': translations(),
+    '__LOCALES__': locale_payload,
 }
 for name in ('kasna', 'kostel', 'betlem', 'vrchmezi'):
     scene = root / 'animations' / name

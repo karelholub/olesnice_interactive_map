@@ -26,7 +26,8 @@
     "play": "Přehrát animaci",
     "video": "Papírová animace",
     "error": "Animaci se nepodařilo přehrát. Zkuste přehrávání znovu.",
-    "footer": "Podklad z OpenStreetMap zobrazuje současnou krajinu. Příběhy vycházejí z knihy Historie městečka Olešnice od Jaroslavy Lemfeldové."
+    "footer": "Podklad z OpenStreetMap zobrazuje současnou krajinu. Příběhy vycházejí z knihy Historie městečka Olešnice od Jaroslavy Lemfeldové.",
+    "nearby": "Související zastávky"
   },
   "en": {
     "atlas": "Historical atlas",
@@ -125,7 +126,8 @@
           ]
         ]
       ]
-    }
+    },
+    "nearby": "Related stops"
   },
   "de": {
     "atlas": "Historischer Atlas",
@@ -224,7 +226,8 @@
           ]
         ]
       ]
-    }
+    },
+    "nearby": "Verwandte Stationen"
   },
   "pl": {
     "atlas": "Atlas historyczny",
@@ -323,6 +326,7 @@
           ]
         ]
       ]
-    }
+    },
+    "nearby": "Powiązane miejsca"
   }
 }

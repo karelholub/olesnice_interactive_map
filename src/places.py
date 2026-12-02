@@ -53,9 +53,20 @@ add('kutl','Hraniční přechod v Kutlu','Cesta mezi Olešnicí a Lewinem',(50.3
  [('Obec · Historie přechodu v Kutlu',KUTL)])
 add('cihalka','Horská bouda Číhalka','Hostinec pod Vrchmezím',(50.3751754,16.353594),[
  ('1869','Vinárna','Vzpomínky ve Frymburských ozvěnách kladou vznik vinárny do roku 1869.'),
- ('Počátek 20. století','Horská bouda','Josef Moschnitscha nechal objekt podle místního podání přestavět na horskou boudu.'),
+ ('Počátek 20. století','Horská bouda','Josef Moschnitschka nechal objekt podle místního podání přestavět na horskou boudu.'),
  ('Před druhou světovou válkou','Hosté z lázní','Boudu navštěvovali i hosté z lázní v dnešních Dusznikách.')],
  [('Frymburské ozvěny · Pohledy do olešnické historie','https://www.novy-hradek.cz/kultura/frymburske_ozveny/fo_2019_1.pdf#page=16'),('Obec · Turistické stezky',TRAIL)])
+add('hrob-moschnitschky','Hrob Josefa Moschnitschky','Les nad Číhalkou',(50.3759,16.3557),[
+ ('Počátek 20. století','Hostinský na Číhalce','Josef Moschnitschka, rolník a hostinský, nechal někdejší vinárnu přestavět na horskou boudu. Vedl ji až do roku 1945.'),
+ ('Červen 1945','Zabití v době poválečného odsunu','V době, kdy z Olešnice začal odsun německých obyvatel, byl majitel Číhalky zastřelen. Podle svědectví, které zaznamenal Jindřich Tluka, ho 11. června odvedli do lesa muži z pořádkového oddílu ubytovaného v chatě. Svědectví spojuje zabití se stížností na nezaplacenou útratu.'),
+ ('2020','Doložený lesní hrob','Frymburské ozvěny otiskly fotografii hrobu s malým křížem. Starší článek klade hrob k okraji lesa u cesty z Číhalky k Černému kříži.')],
+ [('Frymburské ozvěny 2019 · Hostinský a místo pohřbu','https://www.novy-hradek.cz/kultura/frymburske_ozveny/fo_2019_1.pdf#page=16'),('Jindřich Tluka, 2020 · Svědectví a fotografie hrobu','https://www.novy-hradek.cz/kultura/frymburske_ozveny/fo_2020_1.pdf#page=19'),('Univerzita Karlova · Poválečné násilí, s. 124','https://dspace.cuni.cz/bitstream/handle/20.500.11956/1651/DPTX_2014_1_11410_0_422743_0_162630.pdf?isAllowed=y&sequence=1#page=124')],
+ 'Značka ukazuje přibližný úsek cesty. Datum a motiv zabití pocházejí z později zaznamenaného svědectví. V jiném podání je místo zastřelení popsáno jako prostor za domem.')
+add('svedsky-kriz','Švédský kříž','Kamenný kříž u hraniční stezky nad Číhalkou',(50.3795698,16.3606612),[
+ ('1639 podle pověsti','Příběh o švédském generálovi','Jaroslava Lemfeldová zaznamenala vyprávění, že pod pískovcovým křížem leží švédský generál, který padl po prohrané bitvě roku 1639.'),
+ ('2018','Kamenný kříž v lese','Terénní průvodce zachytil kříž u česko-polské hranice a popisuje jej jako smírčí kříž neznámého stáří.')],
+ [('Kronika, s. 60 · Kříž nad Číhalkou',PDF+'59'),('Od kladských hranic · Terénní popis a fotografie','https://odkladskychhranic.wordpress.com/2018/11/18/pres-vrchmezi-k-tajemnemu-smircimu-krizi/'),('OpenStreetMap · Poloha kamenného kříže','https://www.openstreetmap.org/node/9741802922')],
+ 'Rok 1639 patří k místní pověsti. Původ kříže ani případný pohřeb pod ním nejsou doložené.')
 add('prechod-cihalka','Hraniční přechod na Číhalce','Pěší cesta do Dusznik',(50.3777498,16.3625542),[
  ('Před druhou světovou válkou','Spojení s lázněmi','Přeshraniční cesty spojovaly Olešnici s okolím lázní v dnešních Dusznikách.'),
  ('1. srpna 1992','Slavnostní otevření','Přechod se otevřel při zahájení chopinovských slavností v Dusznikách. Podle obecní zprávy přešlo asi 3 600 turistů.'),
@@ -72,6 +83,11 @@ add('horecky','Přírodní rezervace Hořečky','Drobná horská louka u hranice
  ('2003–2014','Sledování kvetení','AOPK sledovala počet kvetoucích rostlin. Jejich množství se mezi lety výrazně měnilo.'),
  ('2026–2035','Plán péče','Nový plán navazuje na péči o louku a její ohroženou květenu.')],
  [('Ústřední seznam ochrany přírody','https://drusop.aopk.gov.cz/ost/chrobjekty/zchru/brow.php?ID=1733&SHOW_ONE=1'),('AOPK · Výsledky péče','https://aopk.gov.cz/documents/20121/1095571/Rocenka_AOPK_2014.pdf/07553545-7289-cf65-0ca0-b80d2ecbb151?t=1651648666746#page=55')])
+add('hranicni-kamen-horecky','Hraniční kámen nad Hořečkami','Historický mezník u hraničního znaku 126/7',(50.3707077,16.3636529),[
+ ('1767','Kámen mezi Kladskem a Opočnem','Na obou stranách kamene je vytesán rok 1767. Kladskou stranu označují iniciály FR a GG, opočenskou FRC a HO. Nápisy odkazují na pruského krále Fridricha, Kladské hrabství, knížete Rudolfa Colloreda a opočenské panství.'),
+ ('2016','Mezník na hraniční stezce','Terénní reportáž zdokumentovala obě strany kamene a jeho polohu vedle současného hraničního znaku 126/7. Od louky Hořečky je to několik hraničních znaků směrem k Vrchmezí.')],
+ [('Ścieżką w bok · Fotografie nápisů a poloha','https://sciezkawbok.wordpress.com/2016/06/17/granica-na-orlice/'),('Treking.cz · Trasa z Číhalky na Vrchmezí','https://www.treking.cz/treky/vrchmezi.htm'),('OpenStreetMap · Sousední hraniční znak 126/7','https://www.openstreetmap.org/node/14306385585')],
+ 'Značka na mapě je umístěna u sousedního novodobého hraničního znaku 126/7.')
 add('frymburk','Hrad Frymburk','Panství spojené s Olešnicí',(50.3573207,16.2359444),[
  ('1354','Matouš z Frymburka','První známý držitel hradu je doložen v souvislosti s uvedením nového kněze do kostela v Olešnici.'),
  ('1537','Rozdělení panství','Jan Trčka z Lípy rozdělil frymburské panství se strýcem Zdeňkem.'),

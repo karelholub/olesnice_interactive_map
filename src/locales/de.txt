@@ -64,9 +64,20 @@ Nach 1945|Geschlossene Grenze|Die Schließung nach dem Krieg unterbrach den allt
 +Gemeinde · Geschichte des Grenzübergangs Kutl
 @cihalka|Bergbaude Číhalka|Ein Gasthof unterhalb des Vrchmezí
 1869|Eine Weinstube|Die in Frymburské ozvěny veröffentlichten Erinnerungen datieren die Weinstube auf 1869.
-Anfang des 20. Jahrhunderts|Eine Bergbaude|Der örtlichen Überlieferung zufolge ließ Josef Moschnitscha das Gebäude zur Bergbaude umbauen.
+Anfang des 20. Jahrhunderts|Eine Bergbaude|Der örtlichen Überlieferung zufolge ließ Josef Moschnitschka das Gebäude zur Bergbaude umbauen.
 Vor dem Zweiten Weltkrieg|Gäste aus dem Kurort|Auch Kurgäste aus dem heutigen Duszniki besuchten die Baude.
 +Frymburské ozvěny · Geschichte von Olešnice|Gemeinde · Wanderwege
+@hrob-moschnitschky|Grab von Josef Moschnitschka|Wald oberhalb von Číhalka
+Anfang des 20. Jahrhunderts|Gastwirt in Číhalka|Der Landwirt und Gastwirt Josef Moschnitschka ließ die frühere Weinstube zur Bergbaude umbauen. Er führte sie bis 1945.
+Juni 1945|Tötung während der Vertreibung|Als die Vertreibung der deutschen Einwohner aus Olešnice begann, wurde der Besitzer der Bergbaude erschossen. Einer von Jindřich Tluka aufgezeichneten Aussage zufolge führten ihn Männer einer in der Baude einquartierten Ordnungseinheit am 11. Juni in den Wald. Die Aussage bringt die Tötung mit seiner Beschwerde über eine unbezahlte Rechnung in Verbindung.
+2020|Das Waldgrab wird dokumentiert|Frymburské ozvěny veröffentlichte ein Foto des Grabes mit einem kleinen Kreuz. Ein früherer Artikel verortet es am Waldrand am Weg von Číhalka zum Černý kříž.
+!Die Markierung zeigt einen ungefähren Wegabschnitt. Datum und Motiv stammen aus einer später aufgezeichneten Aussage. Eine andere Schilderung nennt den Bereich hinter seinem Haus als Tatort.
++Frymburské ozvěny, 2019 · Der Gastwirt und sein Grab|Jindřich Tluka, 2020 · Zeugenaussage und Foto des Grabes|Karls-Universität · Gewalt nach dem Krieg, S. 124
+@svedsky-kriz|Schwedenkreuz|Steinkreuz am Grenzweg oberhalb von Číhalka
+1639, der Sage nach|Die Geschichte vom schwedischen General|Jaroslava Lemfeldová hielt die Erzählung fest, unter dem Sandsteinkreuz liege ein schwedischer General, der nach einer Niederlage im Jahr 1639 gefallen sei.
+2018|Ein Steinkreuz im Wald|Ein Wanderbericht dokumentiert das Kreuz an der tschechisch-polnischen Grenze und beschreibt es als Sühnekreuz unbekannten Alters.
+!Das Jahr 1639 stammt aus der örtlichen Sage. Die Herkunft des Kreuzes und die angebliche Bestattung darunter sind nicht belegt.
++Chronik, S. 60 · Kreuz oberhalb von Číhalka|Od kladských hranic · Beschreibung und Foto|OpenStreetMap · Standort des Steinkreuzes
 @prechod-cihalka|Grenzübergang Číhalka|Ein Fußweg nach Duszniki
 Vor dem Zweiten Weltkrieg|Verbindung zum Kurort|Grenzwege verbanden Olešnice mit den Bädern im heutigen Duszniki.
 1. August 1992|Feierliche Öffnung|Der Übergang wurde anlässlich der Chopin-Feiern in Duszniki geöffnet. Laut Gemeinde überquerten rund 3.600 Wanderer die Grenze.
@@ -82,6 +93,11 @@ Nach dem Zweiten Weltkrieg|Verschwundene Bauten|Der Gipfelgasthof und die alten 
 2003–2014|Beobachtung der Blüte|Die tschechische Naturschutzagentur erfasste die blühenden Pflanzen. Ihre Zahl schwankte von Jahr zu Jahr stark.
 2026–2035|Pflegeplan|Der neue Plan führt die Pflege der Wiese und ihrer gefährdeten Pflanzenwelt fort.
 +Zentrales Naturschutzregister|Naturschutzagentur · Ergebnisse der Pflege
+@hranicni-kamen-horecky|Grenzstein oberhalb von Hořečky|Historischer Stein neben Grenzzeichen 126/7
+1767|Die Grenze zwischen Glatz und Opočno|Auf beiden Seiten ist die Jahreszahl 1767 eingemeißelt. FR und GG stehen auf der Glatzer Seite, FRC und HO auf der Opočner. Die Kürzel verweisen auf den preußischen König Friedrich, die Grafschaft Glatz, Fürst Rudolf Colloredo und die Herrschaft Opočno.
+2016|Ein Grenzstein am Wanderweg|Ein Geländebesuch dokumentiert beide Seiten und den Standort neben dem heutigen Grenzzeichen 126/7. Von der Hořečky-Wiese aus sind es einige Grenzzeichen in Richtung Vrchmezí.
+!Die Markierung liegt am benachbarten modernen Grenzzeichen 126/7.
++Ścieżką w bok · Fotos der Inschriften und Standort|Treking.cz · Weg von Číhalka zum Vrchmezí|OpenStreetMap · Benachbartes Grenzzeichen 126/7
 @frymburk|Burg Frymburk|Eine Herrschaft mit Verbindung nach Olešnice
 1354|Matouš von Frymburk|Der früheste bekannte Burgherr wird bei der Einsetzung eines neuen Pfarrers in Olešnice erwähnt.
 1537|Teilung der Herrschaft|Jan Trčka von Lípa teilte die Herrschaft Frymburk mit seinem Onkel Zdeněk.

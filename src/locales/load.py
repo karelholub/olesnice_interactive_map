@@ -26,7 +26,6 @@ def translations():
         data[lang]['places'] = places
 
     assert data['en']['places'].keys() == data['de']['places'].keys() == data['pl']['places'].keys()
-    assert len(data['en']['places']) == 20
     for id, place in data['en']['places'].items():
         for lang in ('de', 'pl'):
             other = data[lang]['places'][id]

@@ -154,6 +154,7 @@ h2{font-size:clamp(2rem,3.1vw,3.25rem);letter-spacing:-.04em;margin:0 0 8px;over
       <h3 class="timeline-heading" data-text="timeline">Časová osa</h3>
       <ol class="timeline" id="timeline"></ol>
       <p class="story-note" id="story-note"></p>
+      <div class="sources" id="related-stops" hidden><h3 data-text="nearby">Související zastávky</h3><div id="related-links"></div></div>
       <div class="sources"><h3 data-text="sources">Prameny</h3><div id="sources"></div></div>
     </article>
   </div>
@@ -308,7 +309,16 @@ const clusterButtons = new Map();
 const clusterPanel = document.querySelector('#cluster-panel');
 const clusterItems = clusterPanel.querySelector('.cluster-items');
 const stopSearch = document.querySelector('#stop-search');
-const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku']);
+const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky']);
+const relatedStops = {
+  cihalka: ['hrob-moschnitschky', 'svedsky-kriz'],
+  'hrob-moschnitschky': ['cihalka'],
+  'svedsky-kriz': ['cihalka'],
+  horecky: ['hranicni-kamen-horecky'],
+  'hranicni-kamen-horecky': ['horecky']
+};
+const relatedPanel = document.querySelector('#related-stops');
+const relatedLinks = document.querySelector('#related-links');
 let lastCluster = null;
 
 function closeCluster(restoreFocus = false) {
@@ -367,6 +377,19 @@ function selectStop(id, { user = false, focus = false } = {}) {
     link.href = url;
     link.target = '_blank';
     link.rel = 'noopener';
+  }
+  relatedLinks.replaceChildren();
+  const neighbours = relatedStops[id] ?? [];
+  relatedPanel.hidden = !neighbours.length;
+  for (const otherId of neighbours) {
+    const other = localStop(stops.find(item => item.id === otherId));
+    const link = addText(relatedLinks, 'a', '', other.title);
+    link.href = stopAddress(otherId, lang);
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectStop(otherId, {user:true, focus:true});
+    });
   }
   for (const item of stops) {
     const pressed = String(item.id === id);
@@ -673,8 +696,12 @@ map.addEventListener('keydown', (event) => {
     else zoom(event.key === '-' ? 1 / 1.45 : 1.45);
   }
 });
+function stopAddress(id, code) {
+  return '#' + id + (code === 'cs' ? '' : '&lang=' + code);
+}
+
 function writeAddress(id, code) {
-  const hash = '#' + id + (code === 'cs' ? '' : '&lang=' + code);
+  const hash = stopAddress(id, code);
   if (location.hash === hash) return;
   try { history.pushState(null, '', hash); }
   catch { location.hash = hash; }

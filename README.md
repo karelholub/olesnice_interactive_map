@@ -1,6 +1,6 @@
 # Olešnice Historical Atlas
 
-An interactive historical map of Olešnice v Orlických horách and its surroundings. The atlas has 20 stops with timelines and source links, four paper-cut animations, and Czech, English, German and Polish editions.
+An interactive historical map of Olešnice v Orlických horách and its surroundings. The atlas has 23 stops with timelines and source links, four paper-cut animations, and Czech, English, German and Polish editions.
 
 ## Open or publish
 
@@ -11,7 +11,7 @@ For Netlify, point the publish directory at `site` and leave the build command e
 ## Edit and rebuild
 
 - `src/atlas.html` contains the interface and the four original stops.
-- `src/places.py` contains the 16 additional stops, coordinates, timelines and sources.
+- `src/places.py` contains the additional stops, coordinates, timelines and sources.
 - `src/locales/` contains the interface translations, translated stop content and video subtitles.
 - `animations/` contains the editable HyperFrames scenes, their artwork and the rendered media used in the atlas.
 

@@ -64,9 +64,20 @@ After 1945|A closed border|The post-war closure interrupted everyday travel acro
 +Municipality · History of the Kutl crossing
 @cihalka|Číhalka mountain lodge|An inn below Vrchmezí
 1869|A wine tavern|Recollections published in Frymburské ozvěny date the wine tavern to 1869.
-Early 20th century|A mountain lodge|According to local accounts, Josef Moschnitscha had the building converted into a mountain lodge.
+Early 20th century|A mountain lodge|According to local accounts, Josef Moschnitschka had the building converted into a mountain lodge.
 Before the Second World War|Visitors from the spa|Guests from the spa in what is now Duszniki also visited the lodge.
 +Frymburské ozvěny · Olešnice history|Municipality · Walking trails
+@hrob-moschnitschky|Grave of Josef Moschnitschka|Forest above Číhalka
+Early 20th century|Innkeeper at Číhalka|Josef Moschnitschka, a farmer and innkeeper, had the former wine tavern converted into a mountain lodge. He ran it until 1945.
+June 1945|Killed during the post-war expulsion|The owner of Číhalka was shot as the expulsion of German residents from Olešnice began. According to testimony recorded by Jindřich Tluka, men from a security detachment lodging at Číhalka took him into the forest on 11 June. The account links his killing to a complaint about an unpaid bill.
+2020|The forest grave documented|Frymburské ozvěny published a photograph of the grave with its small cross. An earlier article places the grave at the forest edge along the road from Číhalka towards Černý kříž.
+!The marker shows an approximate stretch of the road. The date and motive come from testimony recorded later. Another account describes the shooting as having taken place behind his house.
++Frymburské ozvěny, 2019 · The innkeeper and his grave|Jindřich Tluka, 2020 · Testimony and a photograph of the grave|Charles University · Post-war violence, p. 124
+@svedsky-kriz|Swedish Cross|Stone cross on the border trail above Číhalka
+1639, according to legend|The story of a Swedish general|Jaroslava Lemfeldová recorded a story that a Swedish general who fell after a defeat in 1639 lies beneath the sandstone cross.
+2018|A stone cross in the forest|A walking guide documented the cross near the Czech–Polish border and describes it as a conciliation cross of unknown age.
+!The year 1639 comes from local legend. The cross’s origins and the reported burial beneath it are unverified.
++Chronicle, p. 60 · Cross above Číhalka|Od kladských hranic · Field description and photograph|OpenStreetMap · Location of the stone cross
 @prechod-cihalka|Číhalka border crossing|A walking route to Duszniki
 Before the Second World War|A link to the spa|Cross-border paths linked Olešnice with the spa area around present-day Duszniki.
 1 August 1992|Ceremonial opening|The crossing opened on the occasion of the Chopin celebrations in Duszniki. The municipality reports around 3,600 walkers crossed.
@@ -82,6 +93,11 @@ After the Second World War|Buildings lost|The summit inn and the old lookout tow
 2003–2014|Monitoring the flowers|The Czech Nature Conservation Agency counted flowering plants. Their numbers varied widely from year to year.
 2026–2035|Management plan|The new plan continues care for the meadow and its threatened flora.
 +Central Nature Conservation Register|Nature Conservation Agency · Management results
+@hranicni-kamen-horecky|Boundary stone above Hořečky|Historic stone beside boundary marker 126/7
+1767|The boundary between Kłodzko and Opočno|The year 1767 is carved on both faces. FR and GG mark the Kłodzko side, FRC and HO the Opočno side. The initials refer to King Frederick of Prussia, the County of Kłodzko, Prince Rudolf Colloredo and the Opočno estate.
+2016|A boundary stone on the trail|A field report shows both faces and locates the stone beside modern boundary marker 126/7. It is several markers beyond Hořečky meadow in the direction of Vrchmezí.
+!The map pin is placed at the neighbouring modern boundary marker 126/7.
++Ścieżką w bok · Inscription photographs and location|Treking.cz · Route from Číhalka to Vrchmezí|OpenStreetMap · Adjacent boundary marker 126/7
 @frymburk|Frymburk Castle|An estate linked to Olešnice
 1354|Matouš of Frymburk|The earliest known lord of the castle appears in a record concerning the appointment of a priest in Olešnice.
 1537|The estate is divided|Jan Trčka of Lípa divided the Frymburk estate with his uncle Zdeněk.
