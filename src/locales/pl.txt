@@ -147,3 +147,33 @@ Przed 1910 rokiem|Młyn Adolfa Černego|Nad Olešenką pracował młyn Adolfa Č
 1919|Koniec mielenia|Baza podaje ten rok jako datę zakończenia mielenia, dziewięć lat po uruchomieniu tkalni.
 !Budynek jest niedostępny dla zwiedzających. Znacznik wskazuje historyczne miejsce.
 +Baza młynów wodnych · Vogelmühle, dom nr 150|Plan miejscowy, s. 80 · Młyny, tartaki i tkalnie
+@vapenka-cihalka|Wapiennik i kamieniołom nad Číhalką|Od wydobycia wapienia do wypalania wapna
+>Na zboczu nad Číhalką leży hałda kamienia z dawnych wyrobisk. W pobliżu wypalano wapień, by uzyskać wapno. Kronika łączy wapiennik z hutą w Horní Olešnicy, gdzie wapno wykorzystywano do obróbki rudy.
+Gdy działał wapiennik|Wydobycie, mielenie i wypalanie|Według kroniki koło Číhalki wydobywano, mielono i wypalano wapień. Wapno trafiało także do olešnickich kuźnic.
+1895|Koniec produkcji wapna|Według Lemfeldovej wypalanie wapna przestało się opłacać.
+Po 1950 roku|Próba ponownego uruchomienia|Antonín Pol, przewodniczący miejscowej rady narodowej, zabiegał o wznowienie działalności wapiennika. Kronika wspomina o jego staraniach w zapisie z 1952 roku.
+!Znacznik wskazuje udokumentowaną hałdę pod drogą na południowy wschód od Číhalki. Położenie samego pieca znamy w przybliżeniu.
++Kronika, s. 24 · Wypalanie wapna koło Číhalki|Kronika, s. 32 · Wapno dla kuźnic|Kronika, s. 72 · Próba uruchomienia wapiennika|Muzeum Czech Wschodnich · Położenie hałdy|Plan miejscowy, s. 80 · Wapiennik nad Číhalką
+@rudne-jamy|Wyrobiska rudy nad Číhalką|Ślady wydobycia rudy żelaza w przygranicznym lesie
+>W przygranicznym lesie zwanym Grenzwald wydobywano rudę żelaza. Według planu miejscowego od szybów w stronę drogi do przejścia granicznego prowadziła sztolnia. Rudy używały kuźnice w dolinie, które korzystały także z wody ze stawów, wapna z wapiennika i węgla drzewnego.
+1538|Górnicy z Opočna|Według planu miejscowego właściciele dóbr w Opočnie wysłali górników do Olešnicy na poszukiwanie rudy żelaza.
+W okresie wydobycia|Ruda trafia do huty|Rudę z przygranicznego lasu przerabiano w hucie w Horní Olešnicy. Woda z Górnego Stawu napędzała jej koło.
+Ślady w lesie|Zasypane szyby|Lokalny opis wspomina o większym lejkowatym dole i niewielkich zagłębieniach. Według tego opisu są to ślady zasypanych szybów.
+!Znacznik pokazuje przybliżony obszar lasu na północny zachód od Číhalki. Dokładne położenie poszczególnych wyrobisk i sztolni jest nieznane.
++Plan miejscowy, s. 80 · Wyrobiska i sztolnia w Grenzwaldzie|Kronika, s. 32 · Ruda z przygranicznego lasu|Opis Číhalki · Położenie i ślady wydobycia
+@sokolska-plovarna|Dawne kąpielisko Sokoła|Kąpielisko w parku Tyrša pod Červeným kopcem|Kąpielisko Sokoła
+>Towarzystwo gimnastyczne Sokół kupiło łąkę za tkalnią Bubeníčka. Urządzono tam boisko, plac do ćwiczeń i kąpielisko. Najwięcej pracy wymagało kąpielisko. Zdjęcie w kronice pokazuje łukowaty brzeg i rząd przebieralni.
+9 sierpnia 1933|Początek budowy|Projekt wykopu i grobli przygotował inżynier Friml. Wolontariusze przepracowali tysiąc godzin bez wynagrodzenia.
+7 października 1933|Napełnianie kąpieliska|Po niespełna dwóch miesiącach prac wpuszczono wodę do nowego zbiornika.
+Koniec 1933 roku|Woda, przebieralnie i lód|Sokół spierał się z Bubeníčkiem o wodę dla jego sąsiedniego zakładu. Kronika wspomina o przebieralniach na betonowych filarach i umowie na wycinanie lodu do sprzedaży.
+2019|Po kąpielisku został staw|Archeolog Bohumír Dragoun, omawiając dawną pocztówkę w Czeskim Radiu, przypomniał, że staw przetrwał, choć wyposażenie kąpieliska zniknęło.
++Kronika, s. 37 · Powstanie parku Tyrša|Kronika, s. 38 · Budowa kąpieliska i dawne zdjęcie|Czeskie Radio · Kąpielisko na pocztówce|Preslia · Położenie dawnego kąpieliska
+@povoden-1998|Powódź na Olešence w 1998 roku|Gwałtowna powódź i akcja miejscowych strażaków
+>Deszcz nasilił się już podczas wieczornego posiedzenia rady gminy. W kronice Zdeněk Bachura wspomina, jak przed świtem wyruszył do ujęcia wody w Ruském údolí, a potem szedł pieszo w stronę Číhalki. Tymczasem dzieci z letniego obozu przy Jurášce przeniesiono do głównego budynku schroniska.
+>Przystanek znajduje się przy moście przed szkołą, w miejscu pomiaru poziomu Olešenki. Kronika wspomina o naprawach brzegów również przy szkole.
+22–23 lipca 1998|Nocne ulewy|Silne burze wezbrały wody Olešenki i innych górskich potoków. Lasy Republiki Czeskiej odnotowały niszczycielski przepływ także na Bělidle, dopływie Olešenki.
+Lipiec 1998|Akcja we wsi|Miejscowi strażacy wypompowywali wodę z piwnic, czyścili studnie i usuwali przeszkody, które gromadziły się przy mostach.
+25–27 lipca 1998|Przywrócenie dostaw wody pitnej|Po zalaniu ujęcia w Ruském údolí gmina apelowała o oszczędzanie wody. Dostawy wody pitnej wznowiono po przebadaniu próbek.
+Marzec 2002|Lokalny system ostrzegania|Czeski Instytut Hydrometeorologiczny uruchomił w Olešnicy pilotażowy system wczesnego ostrzegania przed powodzią.
+!Doniesienia o przerwaniu grobli podczas tej powodzi wciąż nie są potwierdzone. Nie ustalono, o który staw chodzi.
++Kronika gminna, s. 514–515 · Noc powodzi i ewakuacja|Kronika gminna, s. 516–518 · Woda pitna i naprawy|Gmina · Akcja straży pożarnej podczas powodzi|Povodí Labe · Powódź na Olešence|Lasy Republiki Czeskiej · Powódź na Bělidle i w Olešnicy|Czeski Instytut Hydrometeorologiczny · System ostrzegania, 2002|Plan powodziowy · Wodowskaz na moście przy szkole

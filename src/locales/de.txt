@@ -147,3 +147,33 @@ Vor 1910|Adolf Černýs Mühle|Adolf Černý, in den Quellen auch Czerny genannt
 1919|Ende des Mahlbetriebs|Die Datenbank datiert das Ende des Mahlbetriebs auf dieses Jahr, neun Jahre nach Einrichtung der Weberei.
 !Das Gebäude ist nicht zugänglich. Die Markierung zeigt den historischen Standort.
 +Wassermühlendatenbank · Vogelmühle, Haus Nr. 150|Gemeindeplan, S. 80 · Mühlen, Sägewerke und Webereien
+@vapenka-cihalka|Kalkofen und Steinbruch oberhalb der Číhalka|Vom Kalkstein zum Branntkalk
+>Am Hang oberhalb der Číhalka liegt eine Abraumhalde aus der Zeit des Abbaus. In der Nähe brannte man Kalkstein zu Kalk. Die Chronik verbindet den Kalkofen mit der Schmelzhütte in Horní Olešnice, die den Kalk zur Erzverarbeitung nutzte.
+Zur Betriebszeit|Brechen, Mahlen und Brennen|Laut Chronik wurde der Kalkstein bei der Číhalka gebrochen, gemahlen und gebrannt. Kalk lieferte man auch an die Hammerwerke von Olešnice.
+1895|Ende der Kalkproduktion|Laut Lemfeldová lohnte sich das Kalkbrennen nicht mehr.
+Nach 1950|Versuch einer Wiederbelebung|Antonín Pol, Vorsitzender des örtlichen Nationalausschusses, setzte sich für die Wiederinbetriebnahme des Kalkofens ein. Die Chronik erwähnt seine Bemühungen im Eintrag für 1952.
+!Die Markierung zeigt eine belegte Abraumhalde unterhalb des Weges südöstlich der Číhalka. Die Lage des Kalkofens selbst ist nur ungefähr bekannt.
++Chronik, S. 24 · Kalkbrennen bei der Číhalka|Chronik, S. 32 · Kalk für die Hammerwerke|Chronik, S. 72 · Bemühungen um den Kalkofen|Ostböhmisches Museum · Lage der Abraumhalde|Gemeindeplan, S. 80 · Kalkofen oberhalb der Číhalka
+@rudne-jamy|Erzgruben oberhalb der Číhalka|Spuren des Eisenerzabbaus im Grenzwald
+>Im sogenannten Grenzwald wurde Eisenerz abgebaut. Laut Gemeindeplan führte von den Schächten ein Stollen in Richtung der Straße zum Grenzübergang. Das Erz gelangte hinunter ins Tal zu den Hammerwerken. Dort nutzte man auch Wasser aus den Teichen, Kalk aus dem Brennofen und Holzkohle.
+1538|Bergleute aus Opočno|Laut Gemeindeplan entsandte die Herrschaft Opočno Bergleute nach Olešnice, um nach Eisenerz zu suchen.
+Zur Zeit des Abbaus|Erz für die Schmelzhütte|Die Schmelzhütte in Horní Olešnice verarbeitete Erz aus dem Grenzwald. Der Obere Teich lieferte Wasser für ihr Rad.
+Spuren im Wald|Verfüllte Schächte|Eine örtliche Beschreibung erwähnt eine größere trichterförmige Grube und kleinere Vertiefungen. Sie deutet sie als Spuren verfüllter Schächte.
+!Die Markierung zeigt das ungefähre Gebiet nordwestlich der Číhalka. Die genaue Lage der einzelnen Gruben und des Stollens ist unbekannt.
++Gemeindeplan, S. 80 · Erzgruben und Stollen im Grenzwald|Chronik, S. 32 · Erz aus dem Grenzwald|Ortsbeschreibung der Číhalka · Lage und Abbauspuren
+@sokolska-plovarna|Ehemaliges Sokol-Freibad|Badeanlage im Tyrš-Park unterhalb des Červený kopec|Sokol-Freibad
+>Der Turnverein Sokol kaufte eine Wiese hinter der Weberei von Bubeníček. Dort entstanden ein Spielfeld, ein Turnplatz und ein Freibad. Das Bad machte die meiste Arbeit. Auf einem Foto in der Chronik sind das geschwungene Ufer und eine Reihe von Umkleidekabinen zu sehen.
+9. August 1933|Baubeginn|Ingenieur Friml plante den Aushub des Beckens und den Bau des Damms. Freiwillige leisteten tausend unbezahlte Arbeitsstunden.
+7. Oktober 1933|Wasser für das Freibad|Nach knapp zwei Monaten Bauzeit wurde Wasser in das neue Becken geleitet.
+Ende 1933|Wasser, Umkleiden und Eis|Sokol stritt mit Bubeníček um das Wasser für dessen benachbarte Anlage. Die Chronik erwähnt Kabinen auf Betonpfeilern und eine Vereinbarung, Eis zum Verkauf aus dem Becken zu schneiden.
+2019|Vom Freibad bleibt der Teich|Im Tschechischen Rundfunk erklärte der Archäologe Bohumír Dragoun anhand einer alten Ansichtskarte, dass der Teich erhalten blieb, während die Ausstattung des Freibads verschwand.
++Chronik, S. 37 · Entstehung des Tyrš-Parks|Chronik, S. 38 · Bau des Freibads und historisches Foto|Tschechischer Rundfunk · Das Freibad auf einer Ansichtskarte|Preslia · Lage des ehemaligen Freibads
+@povoden-1998|Das Hochwasser der Olešenka 1998|Sturzflut und Einsatz der örtlichen Feuerwehr
+>Schon während der abendlichen Gemeinderatssitzung wurde der Regen stärker. In der Gemeindechronik erinnert sich Zdeněk Bachura daran, wie er vor Tagesanbruch zur Quelle im Ruské údolí fuhr und dann zu Fuß in Richtung Číhalka weiterging. Bei der Juráška brachte man die Kinder aus dem Ferienlager ins Hauptgebäude der Hütte.
+>Diese Station liegt bei der Brücke vor der Schule, wo der Pegel der Olešenka beobachtet wird. Die Chronik erwähnt auch Uferreparaturen bei der Schule.
+22.–23. Juli 1998|Nächtlicher Starkregen|Heftige Gewitter ließen die Olešenka und weitere Gebirgsbäche anschwellen. Lesy ČR berichtet auch von zerstörerischen Abflüssen am Bělidlo, einem Zufluss der Olešenka.
+Juli 1998|Einsatz im Ort|Die örtliche Feuerwehr pumpte Keller aus, reinigte Brunnen und räumte Hindernisse an den Brücken weg.
+25.–27. Juli 1998|Trinkwasserversorgung wiederhergestellt|Nach der Überflutung des Quellgebiets im Ruské údolí rief die Gemeinde zum Wassersparen auf. Die Trinkwasserversorgung wurde nach der Prüfung von Wasserproben wieder freigegeben.
+März 2002|Örtliches Warnsystem|Das Tschechische Hydrometeorologische Institut nahm in Olešnice ein Pilotprojekt zur Hochwasserfrühwarnung in Betrieb.
+!Der berichtete Dammbruch bei diesem Hochwasser ist bislang unbelegt. Welcher Teich gemeint ist, bleibt offen.
++Gemeindechronik, S. 514–515 · Die Nacht des Hochwassers und die Evakuierung|Gemeindechronik, S. 516–518 · Trinkwasser und Reparaturen|Gemeinde · Feuerwehreinsatz beim Hochwasser|Povodí Labe · Hochwasser an der Olešenka|Lesy ČR · Hochwasser am Bělidlo und in Olešnice|Tschechisches Hydrometeorologisches Institut · Warnsystem, 2002|Hochwasserplan · Pegel an der Schulbrücke

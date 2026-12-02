@@ -156,3 +156,60 @@ add('vogeluv-mlyn','Vogelův mlýn čp. 150','Od mletí obilí k šesti tkalcovs
   'Podobný svět strojů poznal v Horní Olešnici Josef Utz. Zkušenosti z tkalcovny pak uplatnil ve svém mechanickém betlému.',
  ),
  film={'title':'Z mlýna tkalcovna','caption':'Z mlýna tkalcovna · 10 s · Stylizovaná papírová scéna'})
+
+add('vapenka-cihalka','Vápenka a lom nad Číhalkou','Od vápence v lomu k pálenému vápnu',(50.3738889,16.3598056),[
+ ('Za provozu vápenky','Lámání, mletí a pálení','U Číhalky se podle kroniky vápenec lámal, mlel a pálil. Vápno se vozilo i k olešnickým hamrům.'),
+ ('1895','Konec výroby','Podle Lemfeldové se pálení vápna přestalo vyplácet.'),
+ ('Po roce 1950','Snaha obnovit vápenku','Předseda místního národního výboru Antonín Pol se zasazoval o obnovu zaniklé vápenky. Kronika jeho snahu zaznamenala v zápisu k roku 1952.')],
+ [('Kronika, s. 24 · Pálení vápna u Číhalky',PDF+'23'),
+  ('Kronika, s. 32 · Vápno pro hamry',PDF+'31'),
+  ('Kronika, s. 72 · Snaha o obnovu vápenky',PDF+'71'),
+  ('Muzeum východních Čech · Poloha odvalu','https://www.muzeumhk.cz/images/acta-musei/acta-40/acta-musei-40-02-kucera-samkova-150dpi.pdf#page=4'),
+  ('Územní plán, s. 80 · Vápenka nad Číhalkou',PLAN)],
+ 'Značka ukazuje doložený odval pod cestou jihovýchodně od Číhalky. Poloha samotné pece je přibližná.',
+ story=(
+  'Na svahu nad Číhalkou leží odval, hromada kamene z někdejší těžby. Nedaleko odtud se z vápence pálením vyrábělo vápno. Kronika spojuje vápenku s tavírnou v Horní Olešnici, kam odtud vozili vápno ke zpracování rudy.',
+ ))
+
+add('rudne-jamy','Rudné jámy nad Číhalkou','Stopy po dolování železné rudy v hraničním lese',(50.3772,16.3532),[
+ ('1538','Horníci z Opočna','Územní plán uvádí, že opočenské panství vyslalo do Olešnice horníky hledat železnou rudu.'),
+ ('Za provozu dolů','Ruda putuje do tavírny','Rudu z hraničního lesa zpracovávala tavírna v Horní Olešnici. Pro její vodní kolo sloužil Horní rybník.'),
+ ('Stopy v lese','Zasypané šachty','Místopisný popis zmiňuje větší trychtýřovitou jámu a drobnější prohlubně. Vykládá je jako pozůstatky zasypaných šachet.')],
+ [('Územní plán, s. 80 · Rudné jámy a štola v Grenzwaldu',PLAN),
+  ('Kronika, s. 32 · Ruda z hraničního lesa',PDF+'31'),
+  ('Místopis Číhalky · Popis polohy a pozůstatků','https://severovychod.estranky.cz/clanky/orlicke-hory/cihalka.html')],
+ 'Značka vyznačuje přibližnou část lesa severozápadně od Číhalky. Polohu jednotlivých jam a štoly zatím neznáme přesně.',
+ story=(
+  'V hraničním lese, kterému se říkalo Grenzwald, se dobývala železná ruda. Podle územního plánu vedla od šachet štola směrem k cestě na hraniční přechod. Ruda putovala do údolí k hamrům, kde se využívaly také voda z rybníků, vápno z vápenky a dřevěné uhlí.',
+ ))
+
+add('sokolska-plovarna','Zaniklá sokolská plovárna','Koupaliště v Tyršově sadu pod Červeným kopcem',(50.3729917,16.3162),[
+ ('9. srpna 1933','Začátek stavby','Podle projektu inženýra Frimla se vykopalo dno a postavila hráz. Dobrovolníci odpracovali tisíc hodin bez odměny.'),
+ ('7. října 1933','Napouštění koupaliště','Po necelých dvou měsících se do nové nádrže pustila voda.'),
+ ('Konec roku 1933','Voda, kabiny a led','Sokol se přel s Bubeníčkem o vodu pro sousední vodní dílo. Kronika zmiňuje kabiny na betonových pilířích a dohodu o vysekávání ledu na prodej.'),
+ ('2019','Z plovárny zbývá rybník','V rozhlasovém rozhovoru nad starou pohlednicí připomíná archeolog Bohumír Dragoun, že voda zůstala, zatímco vybavení plovárny zmizelo.')],
+ [('Kronika, s. 37 · Vznik Tyršova sadu',PDF+'36'),
+  ('Kronika, s. 38 · Stavba plovárny a dobový snímek',PDF+'37'),
+  ('Český rozhlas · Plovárna na pohlednici','https://hradec.rozhlas.cz/jak-vypadalo-osidlovani-orlickych-hor-muzeme-ho-prirovnat-ke-kolonizaci-divokeho-7978012'),
+  ('Preslia · Poloha bývalého koupaliště','https://preslia.cz/map/pdf?id=35#page=116')],
+ story=(
+  'Sokolové koupili louku za Bubeníčkovou tkalcovnou a rozdělili ji na hřiště, cvičiště a koupaliště. Nejvíc práce dala plovárna. Na fotografii v kronice je vidět oblý břeh i řada kabin.',
+ ))
+
+add('povoden-1998','Povodeň na Olešence v roce 1998','Přívalová voda a zásah místních hasičů',(50.37209,16.31123),[
+ ('22.–23. července 1998','Noční přívalové deště','Silné bouřky rozvodnily Olešenku i další horské toky. Lesy ČR zaznamenaly ničivý průtok také na Bělidle, přítoku Olešenky.'),
+ ('Červenec 1998','Zásah v obci','Místní hasiči čerpali vodu ze sklepů, čistili studny a odstraňovali překážky, které se hromadily u mostů.'),
+ ('25.–27. července 1998','Obnova dodávek pitné vody','Po zaplavení prameniště v Ruském údolí obec vyzývala k šetření vodou. Dodávku pitné vody obnovila až po kontrole vzorků.'),
+ ('Březen 2002','Místní varovný systém','ČHMÚ uvedl v Olešnici do provozu vzorový systém včasného varování před povodněmi.')],
+ [('Obecní kronika, s. 514–515 · Noc povodně a evakuace','https://ekroniky.cz/wp-content/uploads/2025/09/2C-compressed.pdf#page=98'),
+  ('Obecní kronika, s. 516–518 · Pitná voda a opravy','https://ekroniky.cz/wp-content/uploads/2025/09/2C-compressed.pdf#page=100'),
+  ('Obec · Zásah hasičů při povodni','https://www.olesnice.net/volny-cas/hasici/historie/'),
+  ('Povodí Labe · Průběh povodně na Olešence','https://www.pla.cz/planet/public/dokumenty/publikace/Povodne_1998_po_10_let.pdf#page=4'),
+  ('Lesy ČR · Povodeň na Bělidle a v Olešnici','https://lesycr.cz/tiskova-zprava/vyroci-10-let-od-katastrofalnich-povodni-na-rychnovsku/'),
+  ('ČHMÚ · Varovný systém, 2002','https://www.chmi.cz/documents/42501/55105/Meteo-2002-05.pdf/2d9ed588-de0b-b0c8-38d0-bddb58cda2a1?t=1755527705669#page=10'),
+  ('Povodňový plán · Vodočet na mostě u školy','https://www.edpp.cz/evidencni-list/olesnice-v-orlickych-horach-olesenka-?pdf=1')],
+ 'Zprávu o protržené hrázi při této povodni se zatím nepodařilo ověřit ani přiřadit ke konkrétnímu rybníku.',
+ story=(
+  'Déšť zesílil už během večerního jednání zastupitelstva. Zdeněk Bachura v obecní kronice vzpomíná, jak před rozedněním vyrazil k prameništi v Ruském údolí a pak pokračoval pěšky směrem k Číhalce. U Jurášky mezitím děti z letního tábora převedli do hlavní budovy chaty.',
+  'Zastávka je u mostu před školou, kde se sleduje hladina Olešenky. Kronika zmiňuje opravy břehů i u školy.',
+ ))

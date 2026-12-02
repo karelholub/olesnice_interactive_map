@@ -447,17 +447,23 @@ stopIndex.addEventListener('keydown', (event) => {
 document.addEventListener('click', (event) => {
   if (stopIndex.open && !stopIndex.contains(event.target)) stopIndex.open = false;
 });
-const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky', 'horni-hamr', 'dolni-rybnik']);
+const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky', 'horni-hamr', 'dolni-rybnik', 'vapenka-cihalka', 'rudne-jamy']);
 const relatedStops = {
-  cihalka: ['hrob-moschnitschky', 'svedsky-kriz'],
+  cihalka: ['hrob-moschnitschky', 'svedsky-kriz', 'vapenka-cihalka', 'rudne-jamy'],
   'hrob-moschnitschky': ['cihalka'],
   'svedsky-kriz': ['cihalka'],
   horecky: ['hranicni-kamen-horecky'],
   'hranicni-kamen-horecky': ['horecky'],
-  'horni-hamr': ['dolni-rybnik', 'vogeluv-mlyn'],
+  'horni-hamr': ['rudne-jamy', 'vapenka-cihalka', 'dolni-rybnik', 'vogeluv-mlyn'],
   'dolni-rybnik': ['horni-hamr', 'u-svatych'],
   'u-svatych': ['dolni-rybnik', 'pivovar-agent'],
-  'vogeluv-mlyn': ['horni-hamr', 'betlem'],
+  'vogeluv-mlyn': ['horni-hamr', 'betlem', 'sokolska-plovarna'],
+  'vapenka-cihalka': ['rudne-jamy', 'horni-hamr', 'cihalka'],
+  'rudne-jamy': ['vapenka-cihalka', 'horni-hamr', 'cihalka'],
+  'sokolska-plovarna': ['vogeluv-mlyn', 'horni-hamr'],
+  'povoden-1998': ['skola', 'zbrojnice'],
+  skola: ['povoden-1998'],
+  zbrojnice: ['povoden-1998'],
   betlem: ['vogeluv-mlyn'],
   'pivovar-migula': ['pivovar-agent'],
   'pivovar-agent': ['pivovar-migula']
