@@ -17,6 +17,8 @@ Po II wojnie światowej|Pusty cokół|Po usunięciu rzeźby i tablic w fontannie
 !Szrafowanie oznacza przybliżony obszar U svatých. Dokładne położenie poszczególnych figur wymaga potwierdzenia.
 +Kronika, s. 60 · Dwie figury w dolinie|Kronika, s. 34 · Gospoda
 @betlem|Mechaniczna szopka Utza|W ratuszu przy rynku|Szopka
+>Młody Josef Utz kazał ustawić w rodzinnym domu w Horní Olešnicy dwa krosna elektryczne. Budując szopkę, wykorzystał zasadę znaną z warsztatów: wspólny wał przekazywał ruch poszczególnym mechanizmom.
+>Po śmierci Josefa i jego żony Marii pani Vlčková poprosiła rodzinę Klarów o przechowanie rozłożonej szopki. Jej części leżały na strychu do 1967 roku, kiedy trafiły do muzeum w Rychnovie nad Kněžną.
 Pierwsza połowa XX wieku|Figurki, które chodzą|Josef Utz, tkacz i rzeźbiarz z Horní Olešnice, stworzył orszak postaci niosących dary. Wózek wprawiał w ruch ich nogi. Figurki poruszały także rękami i głowami.
 1944|Niedokończona szopka|Utz zmarł po wypadku przy obróbce drewna. Scena przy żłóbku i dwa szeregi kroczących postaci już działały. Pozostałe części zostały niedokończone.
 30 kwietnia 2000|Powrót na rynek|Ponownie złożoną szopkę udostępniono w ratuszu podczas olešnickiego święta wiosny.
@@ -41,12 +43,15 @@ XX wiek|Muzeum i biblioteka|Budynek mieścił lokalne muzeum i bibliotekę. Czę
 Dziś|Szkoła pod nr 120|W budynku działają szkoła podstawowa i przedszkole.
 +Kronika, s. 93 · Kalendarium|Gmina · Kroniki szkolne|Czeska Inspekcja Szkolna · Adres
 @pivovar-migula|Browar Oskara Miguli|Miejsce dawnego browaru w centrum wsi
-1869–1870|Pierwsze piwo|Oskar Migula założył browar w 1869 roku. Uroczyste otwarcie i pierwsza sprzedaż piwa odbyły się 31 stycznia 1870 roku.
+>Oskar Migula przybył z Prus do Olešnicy w 1869 roku, poślubił Františkę Notigovą i znalazł wspólników do budowy browaru. Żeby prace szybko posuwały się naprzód, płacili robotnikom więcej niż zwykle.
+>Później Migula prowadził browar samodzielnie. Obok niego wzniósł dom i zabudowania gospodarcze, a piwo rozwoził własnymi końmi. Na stronie 33 kroniki zachował się rysunek przedstawiający ówczesny browar.
+1869|Od budowy do pierwszej warki|Budowa ruszyła 1 sierpnia. Jak podaje kronika, piwo warzono już 10 grudnia.
+31 stycznia 1870|Uroczyste otwarcie|Gościom z Olešnicy i okolicznych miasteczek podawano piwo za darmo.
 1924|Maszynownia|Dotąd większość prac wykonywano ręcznie. W browarze zainstalowano nowe maszyny.
 1945|Koniec warzenia|Produkcja ustała po II wojnie światowej.
 2004|Rozbiórka|Rozebrano znaczną część budynków nadziemnych, które groziły zawaleniem.
 !Znacznik wskazuje przybliżone miejsce dawnego browaru na wschód od rynku.
-+Olešnický list · Historia browaru|Czeskie Radio · Zachowane zabudowania
++Kronika, s. 33 · Założenie i rysunek browaru|Olešnický list · Historia browaru|Czeskie Radio · Zachowane zabudowania
 @zbrojnice|Remiza strażacka|Budynek wzniesiony przez ochotników
 1971|Pierwsze rozmowy|Miejscowy komitet narodowy zaczął omawiać budowę nowej remizy.
 1983|Początek przygotowań|Strażacy i inni ochotnicy przepracowali przy budowie ponad dziesięć tysięcy godzin.
@@ -119,3 +124,26 @@ Po pożarze|Kamienny hotel|František Jirků postawił tu kamienny dom. Późnie
 W okresie Pierwszej Republiki Czechosłowackiej|Nowa nazwa|Szyld nawiązujący do marszałka Radetzky’ego zastąpiono nazwą Hotel Jirků.
 !Znacznik wskazuje dolną część rynku na podstawie opisu w kronice i miejscowych źródłach.
 +Kronika, s. 34 · Hotel Jirků
+@horni-hamr|Górna kuźnica|Przerób żelaza zasilany wodą z Górnego Stawu
+>Do huty w Horní Olešnicy zwożono rudę z lasu przy granicy oraz wapno z pobliskiego wapiennika. Węgiel drzewny wypalano w mielerzach. Woda z Górnego Stawu napędzała koło.
+>Jaroslava Lemfeldová naszkicowała staw, kuźnicę i drogę do Číhalki. Na tej samej stronie kroniki zaznaczyła także kuźnicę w Dolní Olešnicy.
+1538|Poszukiwanie rudy żelaza|Według planu miejscowego właściciele dóbr w Opočnie wysłali górników do Olešnicy. Pracowali w lesie przy granicy.
+Po wojnie trzydziestoletniej|Rozwój hutnictwa|Zdaniem Lemfeldovej był to okres największego rozwoju olešnickich kuźnic. Wśród wyrobów wymienia gwoździe, pilniki i patelnie.
+Początek XIX wieku|Staw zamienia się w łąkę|Według planu miejscowego obniżono groblę, a na terenie Górnego Stawu powstała łąka.
+!Znacznik przy dzisiejszym domu nr 157 wskazuje przybliżone miejsce kuźnicy.
++Kronika, s. 32 · Kuźnice i szkic|Plan miejscowy, s. 80 · Urządzenia wodne i górnictwo|Od kladských hranic · Położenie Górnej Kuźnicy|Czeski rejestr adresów · Dom nr 157
+@dolni-rybnik|Dolny Staw i kuźnica|Zanikły staw nad Olešenką
+>Kuźnica stała za kuźnią przy Dolnym Stawie. Szkic w kronice pokazuje drogę wody: ze stawu płynęła przepustem pod drogą i wracała do Olešenki.
+W okresie działania kuźnicy|Woda napędza młot|Woda z Dolnego Stawu napędzała ciężki młot do obróbki żelaza.
+Późniejsze odkrycie|Fundamenty pod ziemią|Według planu miejscowego fundamenty dawnych kuźnic odsłonięto podczas kopania studni.
+Dzisiaj|Łąki przy domu nr 58|Łąki przy dzisiejszym domu nr 58 wskazują okolicę, w której znajdował się staw.
+!Znacznik przy domu nr 58 wskazuje przybliżone położenie. Dawnego zasięgu stawu nie zaznaczono na tej mapie.
++Kronika, s. 32 · Szkic Dolní Olešnicy|Plan miejscowy, s. 80 · Dolny Staw i młot|Czeski rejestr adresów · Dom nr 58
+@vogeluv-mlyn|Młyn Vogla, dom nr 150|Od mielenia ziarna do sześciu krosien|Młyn Vogla
+>Na początku XX wieku kilka młynów i tartaków w Olešnicy przekształcono w tkalnie. W wypadku tego młyna wiemy, ile krosien ustawił tu Johann Schmidt.
+>Podobne maszyny poznał w Horní Olešnicy Josef Utz. Doświadczenie z tkalni wykorzystał później przy budowie mechanicznej szopki.
+Przed 1910 rokiem|Młyn Adolfa Černego|Nad Olešenką pracował młyn Adolfa Černego, zapisywanego w źródłach także jako Czerny.
+1910|Sześć krosien|Według bazy młynów wodnych Johann Schmidt założył tu małą tkalnię z sześcioma krosnami.
+1919|Koniec mielenia|Baza podaje ten rok jako datę zakończenia mielenia, dziewięć lat po uruchomieniu tkalni.
+!Budynek jest niedostępny dla zwiedzających. Znacznik wskazuje historyczne miejsce.
++Baza młynów wodnych · Vogelmühle, dom nr 150|Plan miejscowy, s. 80 · Młyny, tartaki i tkalnie

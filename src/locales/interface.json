@@ -129,6 +129,48 @@
             "2020–2021 · A new tower on the Polish side"
           ]
         ]
+      ],
+      "horni-hamr": [
+        "Water for the upper ironworks",
+        "Water for the upper ironworks · 10 s · Stylised paper-cut scene based on the chronicle",
+        [
+          [
+            0,
+            3.25,
+            "Upper ironworks · Water from the Upper Pond"
+          ],
+          [
+            3.25,
+            6.5,
+            "Water turns the wooden wheel"
+          ],
+          [
+            6.5,
+            10,
+            "After the Thirty Years’ War · Nails, files and pans"
+          ]
+        ]
+      ],
+      "vogeluv-mlyn": [
+        "From mill to weaving workshop",
+        "From mill to weaving workshop · 10 s · Stylised paper-cut scene",
+        [
+          [
+            0,
+            3.4,
+            "Before 1910 · A mill on the Olešenka"
+          ],
+          [
+            3.4,
+            7.1,
+            "1910 · Johann Schmidt sets up six looms"
+          ],
+          [
+            7.1,
+            10,
+            "1919 · Grain milling ends"
+          ]
+        ]
       ]
     },
     "nearby": "Related stops"
@@ -231,6 +273,48 @@
             "2020–2021 · Neuer Turm auf polnischer Seite"
           ]
         ]
+      ],
+      "horni-hamr": [
+        "Wasser für das obere Hammerwerk",
+        "Wasser für das obere Hammerwerk · 10 s · Stilisierte Papierschnittszene nach der Chronik",
+        [
+          [
+            0,
+            3.25,
+            "Oberes Hammerwerk · Wasser aus dem Oberen Teich"
+          ],
+          [
+            3.25,
+            6.5,
+            "Das Wasser treibt das Holzrad an"
+          ],
+          [
+            6.5,
+            10,
+            "Nach dem Dreißigjährigen Krieg · Nägel, Feilen und Pfannen"
+          ]
+        ]
+      ],
+      "vogeluv-mlyn": [
+        "Von der Mühle zur Weberei",
+        "Von der Mühle zur Weberei · 10 s · Stilisierte Papierschnittszene",
+        [
+          [
+            0,
+            3.4,
+            "Vor 1910 · Eine Mühle an der Olešenka"
+          ],
+          [
+            3.4,
+            7.1,
+            "1910 · Johann Schmidt richtet sechs Webstühle ein"
+          ],
+          [
+            7.1,
+            10,
+            "1919 · Das Getreidemahlen endet"
+          ]
+        ]
       ]
     },
     "nearby": "Verwandte Stationen"
@@ -331,6 +415,48 @@
             7.85,
             12,
             "2020–2021 · Nowa wieża po polskiej stronie"
+          ]
+        ]
+      ],
+      "horni-hamr": [
+        "Woda dla Górnej Kuźnicy",
+        "Woda dla Górnej Kuźnicy · 10 s · Stylizowana papierowa scena na podstawie kroniki",
+        [
+          [
+            0,
+            3.25,
+            "Górna kuźnica · Woda z Górnego Stawu"
+          ],
+          [
+            3.25,
+            6.5,
+            "Woda napędza drewniane koło"
+          ],
+          [
+            6.5,
+            10,
+            "Po wojnie trzydziestoletniej · Gwoździe, pilniki i patelnie"
+          ]
+        ]
+      ],
+      "vogeluv-mlyn": [
+        "Od młyna do tkalni",
+        "Od młyna do tkalni · 10 s · Stylizowana papierowa scena",
+        [
+          [
+            0,
+            3.4,
+            "Przed 1910 rokiem · Młyn nad Olešenką"
+          ],
+          [
+            3.4,
+            7.1,
+            "1910 · Johann Schmidt ustawia sześć krosien"
+          ],
+          [
+            7.1,
+            10,
+            "1919 · Koniec mielenia ziarna"
           ]
         ]
       ]

@@ -23,15 +23,21 @@ for place in PLACES:
         round((50.373 - lat) * 111195, 1),
     ]
 
+# The three original films belong to stops defined in atlas.html.
+film_ids = ('kasna', 'kostel', 'betlem', *(place['id'] for place in PLACES if place['film']))
+film_scripts = []
+for name in film_ids:
+    scene = root / 'animations' / name
+    for kind, asset in (('poster', 'poster.jpg'), ('data', name + '.mp4')):
+        encoded = b64encode((scene / asset).read_bytes()).decode('ascii')
+        film_scripts.append(f'<script id="film-{name}-{kind}" type="text/plain">{encoded}</script>')
+
 slots = {
     '__MAP_DATA__': json.dumps(map_data, ensure_ascii=False, separators=(',', ':')),
     '__PLACES__': json.dumps(PLACES, ensure_ascii=False),
     '__LOCALES__': locale_payload,
+    '__FILM_SCRIPTS__': '\n'.join(film_scripts),
 }
-for name in ('kasna', 'kostel', 'betlem', 'vrchmezi'):
-    scene = root / 'animations' / name
-    slots[f'__{name.upper()}_POSTER__'] = b64encode((scene / 'poster.jpg').read_bytes()).decode('ascii')
-    slots[f'__{name.upper()}_FILM__'] = b64encode((scene / (name + '.mp4')).read_bytes()).decode('ascii')
 for slot, value in slots.items():
     if content.count(slot) != 1:
         raise ValueError(f'Expected one template slot for {slot}')

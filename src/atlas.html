@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Olešnice v Orlických horách | Historický atlas</title>
-<meta name="description" content="Čtyři místa v Olešnici v Orlických horách, příběhy z kroniky a papírové animace kašny, kostela a mechanického betléma.">
+<meta name="description" content="Interaktivní mapa Olešnice v Orlických horách s příběhy z kroniky, časovými osami a papírovými animacemi.">
 <style>
 :root {
   color-scheme: light;
@@ -146,6 +146,9 @@ main { max-width: 1600px; margin-inline: auto; padding: 20px var(--gutter) 24px 
 .story { min-width: 0; padding: clamp(23px, 3vw, 42px); background: var(--paper); border: 1px solid var(--line); border-radius: 12px }
 .story-tools { display: none }
 h2 { margin: 0 0 9px; font-size: clamp(1.9rem, 3vw, 3.25rem); letter-spacing: -.029em; overflow-wrap: anywhere; text-wrap: pretty }
+.story-copy { max-inline-size: 67ch; margin-top: 16px; line-height: 1.62 }
+.story-copy p { margin: 0 0 .7em }
+.story-copy p:last-child { margin-bottom: 0 }
 .subtitle { margin: 0; color: var(--muted); font-size: 1rem }
 .timeline-heading, .sources h3 { font-family: var(--serif); font-size: 1.32rem; font-weight: 600 }
 .timeline-heading { margin: 24px 0 16px; border-top: 1px solid var(--line); padding-top: 17px }
@@ -272,6 +275,7 @@ h2 { margin: 0 0 9px; font-size: clamp(1.9rem, 3vw, 3.25rem); letter-spacing: -.
       <h2 tabindex="-1" id="story-title"></h2>
       <p class="subtitle" id="story-subtitle"></p>
       <div id="story-films"></div>
+      <div class="story-copy" id="story-copy" hidden></div>
       <h3 class="timeline-heading" data-text="timeline">Časová osa</h3>
       <ol class="timeline" id="timeline"></ol>
       <p class="story-note" id="story-note"></p>
@@ -291,14 +295,7 @@ h2 { margin: 0 0 9px; font-size: clamp(1.9rem, 3vw, 3.25rem); letter-spacing: -.
         <p class="film-error" role="status" hidden>Animaci se nepodařilo přehrát. Zkuste přehrávání znovu.</p>
       </figure>
 </template>
-<script id="film-kasna-poster" type="text/plain">__KASNA_POSTER__</script>
-<script id="film-kasna-data" type="text/plain">__KASNA_FILM__</script>
-<script id="film-kostel-poster" type="text/plain">__KOSTEL_POSTER__</script>
-<script id="film-kostel-data" type="text/plain">__KOSTEL_FILM__</script>
-<script id="film-vrchmezi-poster" type="text/plain">__VRCHMEZI_POSTER__</script>
-<script id="film-vrchmezi-data" type="text/plain">__VRCHMEZI_FILM__</script>
-<script id="film-betlem-poster" type="text/plain">__BETLEM_POSTER__</script>
-<script id="film-betlem-data" type="text/plain">__BETLEM_FILM__</script>
+__FILM_SCRIPTS__
 <script id="locales-data" type="application/json">__LOCALES__</script>
 <script id="places-data" type="application/json">__PLACES__</script>
 <script id="map-data" type="application/json">
@@ -343,6 +340,10 @@ const stops = [
   {
     id: 'betlem', short: 'Utzův betlém', markerLabel: 'Betlém', title: 'Utzův mechanický betlém',
     subtitle: 'Na radnici na náměstí',
+    story: [
+      'V Horní Olešnici si mladý Josef Utz nechal v rodičovském domě zapojit dva stavy na elektrický pohon. Když začal stavět betlém, použil princip známý z dílen: společná hřídel přenášela pohyb k jednotlivým mechanismům.',
+      'Po smrti Josefa a jeho ženy Marie požádala paní Vlčková rodinu Klarových, aby rozebrané dílo uschovala. Části nejdřív přečkaly na půdě a roku 1967 je převzalo muzeum v Rychnově nad Kněžnou.'
+    ],
     film: { title: 'Kráčející daráci', caption: 'Kráčející daráci · 8 s · Papírová scéna inspirovaná Utzovým betlémem' },
     events: [
       ['První polovina 20. století','Figurky, které kráčejí','Josef Utz, tkadlec a řezbář z Horní Olešnice, sestrojil průvod postav nesoucích dary. Pohyb vozíku se přenášel na nohy figurky. Postavy hýbaly také rukama a hlavou.'],
@@ -363,8 +364,8 @@ const ui = () => locales[lang];
 function localStop(stop) {
   const translation = ui().places?.[stop.id];
   if (!translation) return stop;
-  const {title, subtitle, markerLabel, events, note, sources} = translation;
-  return { ...stop, title, short:markerLabel ?? title, subtitle, markerLabel:markerLabel ?? title, events, note,
+  const {title, subtitle, markerLabel, events, note, sources, story} = translation;
+  return { ...stop, title, short:markerLabel ?? title, subtitle, markerLabel:markerLabel ?? title, events, note, story,
     sources:stop.sources.map(([, url], index) => [sources[index], url])
   };
 }
@@ -379,6 +380,7 @@ const markers = document.querySelector('#markers');
 const nav = document.querySelector('#stops');
 const storyTitle = document.querySelector('#story-title');
 const timeline = document.querySelector('#timeline');
+const storyCopy = document.querySelector('#story-copy');
 const sources = document.querySelector('#sources');
 const filmTemplate = document.querySelector('#story-film-template');
 const filmContainer = document.querySelector('#story-films');
@@ -445,13 +447,20 @@ stopIndex.addEventListener('keydown', (event) => {
 document.addEventListener('click', (event) => {
   if (stopIndex.open && !stopIndex.contains(event.target)) stopIndex.open = false;
 });
-const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky']);
+const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky', 'horni-hamr', 'dolni-rybnik']);
 const relatedStops = {
   cihalka: ['hrob-moschnitschky', 'svedsky-kriz'],
   'hrob-moschnitschky': ['cihalka'],
   'svedsky-kriz': ['cihalka'],
   horecky: ['hranicni-kamen-horecky'],
-  'hranicni-kamen-horecky': ['horecky']
+  'hranicni-kamen-horecky': ['horecky'],
+  'horni-hamr': ['dolni-rybnik', 'vogeluv-mlyn'],
+  'dolni-rybnik': ['horni-hamr', 'u-svatych'],
+  'u-svatych': ['dolni-rybnik', 'pivovar-agent'],
+  'vogeluv-mlyn': ['horni-hamr', 'betlem'],
+  betlem: ['vogeluv-mlyn'],
+  'pivovar-migula': ['pivovar-agent'],
+  'pivovar-agent': ['pivovar-migula']
 };
 const relatedPanel = document.querySelector('#related-stops');
 const relatedLinks = document.querySelector('#related-links');
@@ -507,6 +516,10 @@ function selectStop(id, { user = false, focus = false } = {}) {
   closeCluster();
   storyTitle.textContent = stop.title;
   document.querySelector('#story-subtitle').textContent = stop.subtitle;
+  const paragraphs = stop.story ?? [];
+  storyCopy.replaceChildren();
+  storyCopy.hidden = !paragraphs.length;
+  for (const paragraph of paragraphs) addText(storyCopy, 'p', '', paragraph);
   const note = document.querySelector('#story-note');
   note.textContent = stop.note;
   note.hidden = !stop.note;

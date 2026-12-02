@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Z mlýna tkalcovna</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #563e2d }
+.scenery, svg { position: absolute; inset: 0; width: 100%; height: 100% }
+.scenery { background: url('./stage.jpg') center / cover no-repeat }
+svg { overflow: visible }
+.caption {
+  position: absolute; top: 36px; left: 36px; max-width: 430px; padding: 14px 22px 16px;
+  color: #242f22; background: #f3dfb7; box-shadow: 3px 4px 8px #2c261f66;
+  clip-path: polygon(0.1% 1.8%, 99.3% 0, 100% 97.9%, 0 100%);
+}
+.caption strong { display: block; font: 39px/1.05 Georgia, serif }
+.caption small { display: block; margin-top: 7px; font: 700 20px/1.25 Arial, sans-serif }
+.next { opacity: 0 }
+.cutout { filter: drop-shadow(4px 6px 3px #241c17a8) }
+#loom { opacity: 0 }
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="vogeluv-mlyn" data-width="960" data-height="540" data-duration="10" data-fps="24">
+  <div class="scenery"></div>
+  <svg viewBox="0 0 960 540" aria-hidden="true">
+    <g id="millstone" class="cutout">
+      <path d="M522 380h239l18 37H508z" fill="#725038"/>
+      <path d="M541 416h17v45h-22zM735 415h17l6 45h-19z" fill="#68472d"/>
+      <path d="M545 363c0-20 42-38 94-38s94 18 94 38v25c0 23-42 38-94 38s-94-15-94-38z" fill="#534d47"/>
+      <ellipse cx="639" cy="363" rx="94" ry="38" fill="#867c6e" stroke="#a29681" stroke-width="3"/>
+      <defs><clipPath id="stone-clip"><ellipse cx="639" cy="363" rx="91" ry="35"/></clipPath></defs>
+      <g clip-path="url(#stone-clip)"><g id="stone-face" fill="none" stroke="#554e44" stroke-width="3">
+        <path d="M563 363h152m-76-28v56m-55-49 110 43m0-43-110 43"/>
+      </g></g>
+      <ellipse cx="639" cy="363" rx="13" ry="8" fill="#48423a"/>
+    </g>
+    <g id="loom" class="cutout">
+      <path d="M521 451 514 207 535 194l16 256zm235 0 15-255 22 13-8 246z" fill="#5b3b24"/>
+      <path d="m509 208 293-4-2 21H510zm25 202 250-4-1 18-247 4z" fill="#ad7749"/>
+      <path d="m531 257 247-3m-251 103 260-5" fill="none" stroke="#513825" stroke-width="15" stroke-linecap="round"/>
+      <path d="m533 255 245-3m-250 102 257-5" fill="none" stroke="#b18250" stroke-width="4" stroke-linecap="round"/>
+      <g fill="none" stroke="#e9dcb6" stroke-width="2">
+      <path d="M568 257 L551 348"/>
+      <path d="M575 257 L558 348"/>
+      <path d="M582 257 L565 348"/>
+      <path d="M589 257 L572 348"/>
+      <path d="M596 257 L579 348"/>
+      <path d="M603 257 L586 348"/>
+      <path d="M610 257 L593 348"/>
+      <path d="M617 257 L600 348"/>
+      <path d="M624 257 L607 348"/>
+      <path d="M631 257 L614 348"/>
+      <path d="M638 257 L621 348"/>
+      <path d="M645 257 L628 348"/>
+      <path d="M652 257 L635 348"/>
+      <path d="M659 257 L642 348"/>
+      <path d="M666 257 L649 348"/>
+      <path d="M673 257 L656 348"/>
+      <path d="M680 257 L663 348"/>
+      <path d="M687 257 L670 348"/>
+      <path d="M694 257 L677 348"/>
+      <path d="M701 257 L684 348"/>
+      <path d="M708 257 L691 348"/>
+      <path d="M715 257 L698 348"/>
+      <path d="M722 257 L705 348"/>
+      <path d="M729 257 L712 348"/>
+      <path d="M736 257 L719 348"/>
+      <path d="M743 257 L726 348"/>
+      </g>
+      <path id="cloth" d="M552 347 727 343 749 395 538 398z" fill="#d9b786"/>
+      <path d="m550 366 185-3m-187 12 191-4m-194 14 198-4" fill="none" stroke="#9e5849" stroke-width="3" opacity=".9"/>
+      <g id="beater" fill="none" stroke-linecap="round">
+        <path d="M538 274h244" stroke="#5d402c" stroke-width="10"/>
+        <path d="M540 273h240" stroke="#b98453" stroke-width="3"/>
+      </g>
+      <path id="shuttle" d="m558 331 13-8 25-1 12 6-14 8-24 1z" fill="#9b5639" stroke="#eed5a6" stroke-width="2"/>
+    </g>
+  </svg>
+  <div class="caption" id="caption-0"><strong>Před rokem 1910</strong><small>Mlýn na Olešence</small></div>
+  <div class="caption next" id="caption-1"><strong>1910</strong><small>Johann Schmidt zřizuje šest stavů</small></div>
+  <div class="caption next" id="caption-2"><strong>1919</strong><small>Mletí obilí končí</small></div>
+</div>
+<script>
+
+const timeline = gsap.timeline({ paused: true });
+
+function changeCaption(from, to, start) {
+  timeline.to(from, { opacity: 0, x: -9, duration: .22, ease: 'steps(4)' }, start);
+  timeline.fromTo(to, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, start + .16);
+}
+
+timeline.to('#stone-face', { rotation: 55, svgOrigin: '639 363', duration: 3.2, ease: 'steps(25)' }, 0)
+  .to('#millstone', { y: 10, opacity: 0, duration: .4, ease: 'steps(6)' }, 3.1)
+  .fromTo('#loom', { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: .44, ease: 'steps(7)' }, 3.42)
+  .to('#shuttle', { x: 122, y: -3, duration: .46, repeat: 13, yoyo: true, ease: 'steps(7)' }, 3.56)
+  .to('#beater', { y: 28, duration: .22, repeat: 27, yoyo: true, ease: 'steps(4)' }, 3.62);
+changeCaption('#caption-0', '#caption-1', 3.1);
+changeCaption('#caption-1', '#caption-2', 6.9);
+
+window.__timelines = window.__timelines || {};
+window.__timelines['vogeluv-mlyn'] = timeline;
+</script>
+</body>
+</html>

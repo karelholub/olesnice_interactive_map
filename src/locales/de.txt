@@ -17,6 +17,8 @@ Nach dem Zweiten Weltkrieg|Leerer Sockel|Nach der Entfernung der Skulptur und de
 !Die Schraffur zeigt die ungefähre Lage von U svatých. Die Standorte der einzelnen Figuren sind noch nicht bestätigt.
 +Chronik, S. 60 · Zwei Statuen im Tal|Chronik, S. 34 · Der Gasthof
 @betlem|Utz’ mechanische Weihnachtskrippe|Im Rathaus am Marktplatz|Krippe
+>Der junge Josef Utz ließ im Elternhaus in Horní Olešnice zwei elektrische Webstühle aufstellen. Für seine Krippe griff er auf ein Prinzip aus der Werkstatt zurück: Eine gemeinsame Welle übertrug die Bewegung auf die einzelnen Mechanismen.
+>Nach dem Tod von Josef und seiner Frau Marie bat Frau Vlčková die Familie Klar, die zerlegte Krippe aufzubewahren. Die Teile blieben auf einem Dachboden, bis das Museum in Rychnov nad Kněžnou sie 1967 übernahm.
 Erste Hälfte des 20. Jahrhunderts|Figuren, die gehen|Josef Utz, Weber und Schnitzer aus Horní Olešnice, schuf einen Zug von Gabenträgern. Ein fahrender Wagen setzte die Beine jeder Figur in Bewegung. Auch Arme und Köpfe bewegten sich.
 1944|Die Krippe bleibt unvollendet|Utz starb nach einem Unfall bei der Holzarbeit. Die Krippenszene und zwei Züge gehender Figuren funktionierten bereits. Weitere Teile blieben unvollendet.
 30. April 2000|Zurück am Marktplatz|Die wieder zusammengesetzte Krippe wurde beim Olešnicer Frühlingsfest im Rathaus für Besucher geöffnet.
@@ -41,12 +43,15 @@ Frühbarock|Ein gemauertes Haus am Marktplatz|Der Denkmalkatalog beschreibt den 
 Heute|Schule in Haus Nr. 120|Das Gebäude beherbergt eine Grundschule und einen Kindergarten.
 +Chronik, S. 93 · Zeittafel|Gemeinde · Schulchroniken|Tschechische Schulinspektion · Adresse
 @pivovar-migula|Brauerei von Oskar Migula|Standort der ehemaligen Brauerei im Ortskern
-1869–1870|Der erste Bierausschank|Oskar Migula gründete die Brauerei 1869. Die feierliche Eröffnung mit dem ersten Ausschank fand am 31. Januar 1870 statt.
+>Oskar Migula kam 1869 aus Preußen nach Olešnice. Er heiratete Františka Notigová und gewann Teilhaber für die Brauerei. Damit der Bau schnell vorankam, zahlten sie den Arbeitern mehr als üblich.
+>Später führte Migula den Betrieb allein. Neben der Brauerei baute er ein Wohnhaus und Wirtschaftsgebäude und lieferte Bier mit eigenen Pferden aus. Auf Seite 33 zeigt die Chronik eine zeitgenössische Zeichnung des Areals.
+1869|Vom Baubeginn zum ersten Sud|Am 1. August begannen die Arbeiten. Laut Chronik wurde bereits am 10. Dezember Bier gebraut.
+31. Januar 1870|Feierliche Eröffnung|Gäste aus Olešnice und den umliegenden Städten bekamen Freibier.
 1924|Ein Maschinenraum|Bis dahin wurde der größte Teil der Arbeit von Hand erledigt. Die Brauerei erhielt neue Maschinen.
 1945|Ende des Braubetriebs|Nach dem Zweiten Weltkrieg wurde die Produktion eingestellt.
 2004|Abriss|Ein Großteil der baufälligen oberirdischen Anlagen wurde abgerissen.
 !Die Markierung zeigt die ungefähre Lage des ehemaligen Brauereigeländes östlich des Marktplatzes.
-+Olešnický list · Geschichte der Brauerei|Tschechischer Rundfunk · Verbliebene Gebäude
++Chronik, S. 33 · Gründung und Zeichnung der Brauerei|Olešnický list · Geschichte der Brauerei|Tschechischer Rundfunk · Verbliebene Gebäude
 @zbrojnice|Feuerwehrhaus|Ein Bau von Freiwilligen
 1971|Erste Beratungen|Der örtliche Nationalausschuss beriet über den Bau eines neuen Feuerwehrhauses.
 1983|Beginn der Vorbereitungen|Mitglieder der Feuerwehr und weitere Freiwillige leisteten beim Bau mehr als zehntausend Arbeitsstunden.
@@ -119,3 +124,26 @@ Nach dem Brand|Ein steinernes Hotel|František Jirků baute hier ein steinernes 
 Erste Tschechoslowakische Republik|Ein neuer Name|Das Schild mit dem Namen Feldmarschall Radetzkys wurde durch den Namen Hotel Jirků ersetzt.
 !Die Markierung zeigt entsprechend der Chronik und örtlichen Quellen den unteren Teil des Marktplatzes.
 +Chronik, S. 34 · Hotel Jirků
+@horni-hamr|Oberes Hammerwerk|Eisenverarbeitung mit Wasserkraft aus dem Oberen Teich
+>Erz aus dem Grenzwald und Kalk aus einem nahen Kalkofen gelangten zur Schmelzhütte in Horní Olešnice. Die Holzkohle brannte man in Meilern. Das Wasser aus dem Oberen Teich trieb das Rad an.
+>Jaroslava Lemfeldová zeichnete den Teich, das Hammerwerk und den Weg nach Číhalka. Auf derselben Chronikseite ist auch das Hammerwerk in Dolní Olešnice eingezeichnet.
+1538|Suche nach Eisenerz|Laut Gemeindeplan entsandte die Herrschaft Opočno Bergleute nach Olešnice. Sie arbeiteten im Grenzwald.
+Nach dem Dreißigjährigen Krieg|Blüte der Eisenverarbeitung|Lemfeldová sieht in dieser Zeit die größte Blüte der Hammerwerke von Olešnice. Sie nennt Nägel, Feilen und Pfannen als Erzeugnisse.
+Anfang des 19. Jahrhunderts|Vom Teich zur Wiese|Laut Gemeindeplan wurde der Damm abgesenkt. Auf der Fläche des Oberen Teichs entstand eine Wiese.
+!Die Markierung beim heutigen Haus Nr. 157 zeigt die ungefähre Lage des Hammerwerks.
++Chronik, S. 32 · Hammerwerke und Skizze|Gemeindeplan, S. 80 · Wasseranlagen und Bergbau|Od kladských hranic · Lage des oberen Hammerwerks|Tschechisches Adressregister · Haus Nr. 157
+@dolni-rybnik|Unterer Teich und Hammerwerk|Ein verschwundener Teich an der Olešenka
+>Das Hammerwerk lag hinter der Schmiede am Unteren Teich. Die Skizze in der Chronik zeigt den Weg des Wassers: Es floss durch einen Durchlass unter der Straße zurück in die Olešenka.
+Zur Betriebszeit|Wasser treibt den Hammer an|Wasser aus dem Unteren Teich trieb einen schweren Hammer zur Eisenverarbeitung an.
+Späterer Fund|Fundamente unter der Erde|Laut Gemeindeplan wurden beim Graben eines Brunnens die Fundamente der einstigen Hammerwerke freigelegt.
+Heute|Wiesen bei Haus Nr. 58|Die Wiesen beim heutigen Haus Nr. 58 geben einen Anhaltspunkt für die Lage des früheren Teichs.
+!Die Markierung bei Haus Nr. 58 zeigt die ungefähre Lage. Der frühere Umriss des Teichs ist auf dieser Karte nicht eingezeichnet.
++Chronik, S. 32 · Skizze von Dolní Olešnice|Gemeindeplan, S. 80 · Unterer Teich und Hammer|Tschechisches Adressregister · Haus Nr. 58
+@vogeluv-mlyn|Vogelmühle, Haus Nr. 150|Vom Getreidemahlen zu sechs Webstühlen|Vogelmühle
+>Zu Beginn des 20. Jahrhunderts wurden in Olešnice mehrere Mühlen und Sägewerke zu Webereien. Bei dieser Mühle ist die Zahl der von Johann Schmidt aufgestellten Webstühle überliefert.
+>In Horní Olešnice lernte Josef Utz ähnliche Maschinen kennen. Was er in der Weberei lernte, nutzte er später für seine mechanische Krippe.
+Vor 1910|Adolf Černýs Mühle|Adolf Černý, in den Quellen auch Czerny genannt, betrieb eine Mühle an der Olešenka.
+1910|Sechs Webstühle|Laut Wassermühlendatenbank richtete Johann Schmidt hier eine kleine Weberei mit sechs Webstühlen ein.
+1919|Ende des Mahlbetriebs|Die Datenbank datiert das Ende des Mahlbetriebs auf dieses Jahr, neun Jahre nach Einrichtung der Weberei.
+!Das Gebäude ist nicht zugänglich. Die Markierung zeigt den historischen Standort.
++Wassermühlendatenbank · Vogelmühle, Haus Nr. 150|Gemeindeplan, S. 80 · Mühlen, Sägewerke und Webereien

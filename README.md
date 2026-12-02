@@ -1,6 +1,6 @@
 # Olešnice Historical Atlas
 
-An interactive historical map of Olešnice v Orlických horách and its surroundings. The atlas has 23 stops with timelines and source links, four paper-cut animations, and Czech, English, German and Polish editions.
+An interactive historical map of Olešnice v Orlických horách and its surroundings. The atlas has 26 stops with timelines and source links, six paper-cut animations, and Czech, English, German and Polish editions.
 
 ## Open or publish
 

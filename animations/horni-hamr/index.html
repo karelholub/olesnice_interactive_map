@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Voda pro horní hamr</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #563e2d }
+.scenery, svg { position: absolute; inset: 0; width: 100%; height: 100% }
+.scenery { background: url('./stage.jpg') center / cover no-repeat }
+svg { overflow: visible }
+.caption {
+  position: absolute; top: 36px; left: 36px; max-width: 430px; padding: 14px 22px 16px;
+  color: #242f22; background: #f3dfb7; box-shadow: 3px 4px 8px #2c261f66;
+  clip-path: polygon(0.1% 1.8%, 99.3% 0, 100% 97.9%, 0 100%);
+}
+.caption strong { display: block; font: 39px/1.05 Georgia, serif }
+.caption small { display: block; margin-top: 7px; font: 700 20px/1.25 Arial, sans-serif }
+.next { opacity: 0 }
+.cutout { filter: drop-shadow(4px 6px 3px #241c17a8) }
+#tools { opacity: 0 }
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="horni-hamr" data-width="960" data-height="540" data-duration="10" data-fps="24">
+  <div class="scenery"></div>
+  <svg viewBox="0 0 960 540" aria-hidden="true">
+    <g class="cutout" id="wheel">
+      <circle cx="470" cy="349" r="77" fill="none" stroke="#43281c" stroke-width="15"/>
+      <circle cx="470" cy="349" r="77" fill="none" stroke="#a56535" stroke-width="9"/>
+      <g fill="none" stroke="#8b512e" stroke-width="10" stroke-linecap="round">
+      <path d="M470 349 L546.0 349.0"/>
+      <path d="M470 349 L523.7 402.7"/>
+      <path d="M470 349 L470.0 425.0"/>
+      <path d="M470 349 L416.3 402.7"/>
+      <path d="M470 349 L394.0 349.0"/>
+      <path d="M470 349 L416.3 295.3"/>
+      <path d="M470 349 L470.0 273.0"/>
+      <path d="M470 349 L523.7 295.3"/>
+      </g>
+      <g fill="#b87945" stroke="#51301d" stroke-width="2">
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(0 470 349)"/>
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(45 470 349)"/>
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(90 470 349)"/>
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(135 470 349)"/>
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(180 470 349)"/>
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(225 470 349)"/>
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(270 470 349)"/>
+      <rect x="453" y="258" width="34" height="13" rx="2" transform="rotate(315 470 349)"/>
+      </g>
+      <circle cx="470" cy="349" r="20" fill="#9e673e" stroke="#53311d" stroke-width="4"/>
+      <circle cx="470" cy="349" r="7" fill="#4a463d"/>
+    </g>
+    <g id="ripples" fill="none" stroke="#d6e5cb" stroke-width="4" stroke-linecap="round" opacity=".8">
+      <path d="M435 441q18 5 38 1M464 455q27 6 50 0M516 438q16 4 28 1"/>
+    </g>
+    <g id="tools" class="cutout">
+      <path d="m641 424 254-2 12 88-276 1z" fill="#dfc197"/>
+      <path d="m678 455 43 18-3 6-46-17zM692 442l39 13-2 6-42-13zM675 475l44 16-2 5-45-14z" fill="#423e37"/>
+      <path d="m756 480 48-39 9 10-48 38z" fill="#534d42"/>
+      <path d="m763 479 30-26m-27 30 31-26" fill="none" stroke="#b09b7d" stroke-width="2"/>
+      <circle cx="857" cy="472" r="25" fill="#423f37"/>
+      <circle cx="857" cy="472" r="19" fill="#746454" stroke="#a58e78" stroke-width="2"/>
+      <path d="m876 456 23-19" fill="none" stroke="#423f37" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <div class="caption" id="caption-0"><strong>Horní hamr</strong><small>Voda z Horního rybníka</small></div>
+  <div class="caption next" id="caption-1"><strong>Vodní kolo</strong><small>Voda roztáčí dřevěné kolo</small></div>
+  <div class="caption next" id="caption-2"><strong>Po třicetileté válce</strong><small>Hřebíky, pilníky a pánve</small></div>
+</div>
+<script>
+
+const timeline = gsap.timeline({ paused: true });
+
+function changeCaption(from, to, start) {
+  timeline.to(from, { opacity: 0, x: -9, duration: .22, ease: 'steps(4)' }, start);
+  timeline.fromTo(to, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, start + .16);
+}
+
+timeline.to('#wheel', { rotation: -306, svgOrigin: '470 349', duration: 10, ease: 'steps(120)' }, 0)
+  .to('#ripples', { x: 14, opacity: .3, duration: .55, repeat: 16, yoyo: true, ease: 'steps(6)' }, 0)
+  .fromTo('#tools', { y: 16, rotation: 2, opacity: 0 },
+    { y: 0, rotation: 0, opacity: 1, duration: .5, ease: 'steps(8)' }, 6.45);
+changeCaption('#caption-0', '#caption-1', 3.05);
+changeCaption('#caption-1', '#caption-2', 6.3);
+
+window.__timelines = window.__timelines || {};
+window.__timelines['horni-hamr'] = timeline;
+</script>
+</body>
+</html>

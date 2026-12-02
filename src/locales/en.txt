@@ -17,6 +17,8 @@ After the Second World War|Empty pedestal|After the sculpture and plaques were r
 !Hatching marks the approximate area around U svatých. The positions of the individual statues are still unverified.
 +Chronicle, p. 60 · Two statues in the valley|Chronicle, p. 34 · The inn
 @betlem|Utz’s mechanical nativity|In the town hall on the square|Nativity
+>In Horní Olešnice, the young Josef Utz had two electric looms installed in his parents’ home. When he built the nativity, he drew on a workshop principle: a single shaft transmitted motion to the different mechanisms.
+>After Josef and his wife Marie died, Mrs Vlčková asked the Klar family to look after the dismantled nativity. Its parts stayed in an attic until the museum in Rychnov nad Kněžnou took them in in 1967.
 First half of the 20th century|Figurines that walk|Josef Utz, a weaver and carver from Horní Olešnice, built a procession of gift-bearers. A moving trolley set each figure’s legs in motion. They also moved their arms and heads.
 1944|An unfinished nativity|Utz died after a woodworking accident. The manger scene and two lines of walking figures were already working. Other sections remained unfinished.
 30 April 2000|Back on the square|The reassembled nativity opened to visitors at the town hall during the Olešnice spring festival.
@@ -41,12 +43,15 @@ Early Baroque period|A masonry house on the square|The national heritage catalog
 Today|School at no. 120|The building houses a primary school and a nursery school.
 +Chronicle, p. 93 · Timeline|Municipality · School chronicles|Czech School Inspectorate · Address
 @pivovar-migula|Oskar Migula’s brewery|Site of the former brewery in the village centre
-1869–1870|First beer released|Oskar Migula founded the brewery in 1869. The ceremonial opening and first beer release took place on 31 January 1870.
+>Oskar Migula came to Olešnice from Prussia in 1869, married Františka Notigová, and found partners to start the brewery. To get it built quickly, they paid the workers above the usual rate.
+>Migula later went into business on his own. He built a house and farm buildings next to the brewery and delivered beer with his own horses. Page 33 of the chronicle shows a period drawing of the site.
+1869|From construction to the first brew|Work began on 1 August. The chronicle records that beer was already being brewed on 10 December.
+31 January 1870|Opening day|Guests from Olešnice and nearby towns were served beer for free.
 1924|An engine room|Most work had been done by hand. The brewery installed new machinery.
 1945|Brewing ends|Production ended after the Second World War.
 2004|Demolition|Much of the unsafe above-ground structure was demolished.
 !The marker shows the approximate site of the former brewery east of the square.
-+Olešnický list · Brewery history|Czech Radio · The surviving site
++Chronicle, p. 33 · Founding and drawing of the brewery|Olešnický list · Brewery history|Czech Radio · The surviving site
 @zbrojnice|Fire station|A building built by volunteers
 1971|The first discussions|The local council began discussing the construction of a new fire station.
 1983|Work begins|Brigade members and other volunteers went on to put more than ten thousand hours into the project.
@@ -119,3 +124,26 @@ After the fire|A stone hotel|František Jirků built a stone house here. He late
 First Czechoslovak Republic|A new name|The sign referring to Field Marshal Radetzky was replaced by the name Hotel Jirků.
 !The marker indicates the lower part of the square, as described in the chronicle and local sources.
 +Chronicle, p. 34 · Hotel Jirků
+@horni-hamr|Upper ironworks|Ironworking powered by the Upper Pond
+>Ore from the forest by the border and lime from a nearby kiln came to the smelter in Horní Olešnice. Charcoal was made in earth-covered stacks. Water from the Upper Pond drove the wheel.
+>Jaroslava Lemfeldová drew the pond, the ironworks and the road to Číhalka. The same chronicle page shows the ironworks in Dolní Olešnice.
+1538|The search for iron ore|The municipal plan records that the Opočno estate sent miners to Olešnice. They worked in the forest by the border.
+After the Thirty Years’ War|Ironworking expands|Lemfeldová identifies this as the most prosperous period for the Olešnice ironworks. She lists nails, files and pans among their products.
+Early 19th century|A pond becomes a meadow|According to the municipal plan, the dam was lowered and the area of the Upper Pond became a meadow.
+!The pin by today’s house no. 157 marks the approximate site of the ironworks.
++Chronicle, p. 32 · Ironworks and sketch map|Municipal plan, p. 80 · Waterworks and mining|Od kladských hranic · Site of the upper ironworks|Czech address register · House no. 157
+@dolni-rybnik|Lower Pond and ironworks|A vanished pond beside the Olešenka
+>The ironworks stood behind the smithy by the Lower Pond. The chronicle’s sketch shows how water left the pond, passed beneath the road through a culvert and returned to the Olešenka.
+When the ironworks was active|Water drives the hammer|Water from the Lower Pond powered a heavy hammer used to work iron.
+A later discovery|Foundations underground|The municipal plan records that the foundations of the former ironworks were uncovered while a well was being dug.
+Today|Meadows near house no. 58|The meadows near today’s house no. 58 indicate the former pond site.
+!The pin near house no. 58 gives an approximate location. The former extent of the pond is unknown on this map.
++Chronicle, p. 32 · Sketch of Dolní Olešnice|Municipal plan, p. 80 · Lower Pond and hammer|Czech address register · House no. 58
+@vogeluv-mlyn|Vogel Mill, house no. 150|From milling grain to six looms|Vogel Mill
+>In the early 20th century, several mills and sawmills in Olešnice became weaving workshops. At this mill we know how many looms Johann Schmidt installed.
+>Josef Utz got to know similar machinery in Horní Olešnice. He later applied what he had learnt in the weaving shop to his mechanical nativity.
+Before 1910|Adolf Černý’s mill|Adolf Černý, also recorded as Czerny, ran a mill on the Olešenka.
+1910|Six looms|The watermill database records that Johann Schmidt set up a small weaving workshop here with six looms.
+1919|Milling ends|The database dates the end of milling to this year, nine years after the weaving workshop opened.
+!The building is closed to visitors. The pin identifies the historic site.
++Watermill database · Vogelmühle, house no. 150|Municipal plan, p. 80 · Mills, sawmills and weaving workshops

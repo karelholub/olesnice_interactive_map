@@ -5,11 +5,13 @@ KUTL = MUNI + 'volny-cas/kultura/z-tisku/krusna-historie-hranicniho-prechodu-v-k
 TRAIL = MUNI + 'volny-cas/sport/turisticke-stezky/'
 BREW = 'https://pivoagent.cz/cz/historie'
 ATLAS = 'https://archmap.cz/cs/ulice/11021'
+PLAN = 'https://www.mestodobruska.cz/e_download.php?file=data%2Feditor%2F149cs_2.pdf&original=sea_zmena_1.pdf#page=80'
+RUIAN_ADDRESS = 'https://vdp.cuzk.gov.cz/vdp/ruian/adresnimista/'
 PLACES = []
 
-def add(id, title, subtitle, location, events, sources, note=''):
+def add(id, title, subtitle, location, events, sources, note='', *, story=(), film=None):
     PLACES.append(dict(id=id, short=title, title=title, subtitle=subtitle, location=location,
-                       events=events, sources=sources, note=note))
+                       events=events, sources=sources, note=note, story=story, film=film))
 
 add('zamecek','Zámeček čp. 1','Proměny rohového domu na náměstí',(50.37325,16.30983),[
  ('Rané baroko','Zděný dům na náměstí','Památkový katalog popisuje zámeček jako původní hospodu a vzácný doklad raně barokní maloměstské zástavby.'),
@@ -30,12 +32,17 @@ add('skola','Škola čp. 120','Od školních kronik k dnešní škole',(50.37178
  ('Dnes','Škola na čp. 120','V budově působí základní a mateřská škola.')],
  [('Kronika, s. 93 · Přehled',PDF+'92'),('Obec · Školní kroniky',MUNI+'obec-7/historie/kronika-zs/'),('Česká školní inspekce · Adresa','https://portal.csicr.cz/School/691005346')])
 add('pivovar-migula','Pivovar Oskara Miguly','Místo bývalého pivovaru v centru',(50.3732,16.3120),[
- ('1869–1870','První výstav','Oskar Migula založil pivovar roku 1869. Slavnostní otevření s prvním výstavem se konalo 31. ledna 1870.'),
+ ('1869','Od stavby k první várce','Stavba začala 1. srpna. Podle kroniky se už 10. prosince vařilo pivo.'),
+ ('31. ledna 1870','Slavnostní otevření','Hostům z Olešnice i okolních měst čepovali při otevření zdarma.'),
  ('1924','Strojovna','Do té doby byla většina práce ruční. Pivovar dostal nové strojní vybavení.'),
  ('1945','Konec vaření','Výroba skončila po druhé světové válce.'),
  ('2004','Demolice','Nadzemní části v havarijním stavu byly z velké části zbourány.')],
- [('Olešnický list · Historie pivovaru',MUNI+'e_download.php?file=data%2Feditor%2F191cs_18.pdf&original=ole%C5%A1nicky_list_102019-web.pdf#page=3'),('Český rozhlas · Dochovaný areál','https://www.irozhlas.cz/regiony/v-olesnici-chteji-ozivit-zchatraly-pivovar-z-19-stoleti_201307291331_aholusova')],
- 'Značka ukazuje přibližnou polohu bývalého areálu východně od náměstí.')
+ [('Kronika, s. 33 · Založení a vyobrazení pivovaru',PDF+'32'),('Olešnický list · Historie pivovaru',MUNI+'e_download.php?file=data%2Feditor%2F191cs_18.pdf&original=ole%C5%A1nicky_list_102019-web.pdf#page=3'),('Český rozhlas · Dochovaný areál','https://www.irozhlas.cz/regiony/v-olesnici-chteji-ozivit-zchatraly-pivovar-z-19-stoleti_201307291331_aholusova')],
+ 'Značka ukazuje přibližnou polohu bývalého areálu východně od náměstí.',
+ story=(
+  'Když Oskar Migula v roce 1869 přišel z Pruska do Olešnice, oženil se s Františkou Notigovou a našel společníky pro založení pivovaru. Aby byl podnik rychle hotový, platili dělníkům víc, než bývalo zvykem.',
+  'Migula se později osamostatnil. Vedle pivovaru postavil obytné i hospodářské stavení a s vlastními koňmi rozvážel pivo. Na straně 33 kroniky je dobová kresba celého areálu.',
+ ))
 add('zbrojnice','Hasičská zbrojnice','Dům postavený vlastníma rukama',(50.3722693,16.3076551),[
  ('1971','Začátek jednání','Místní národní výbor začal projednávat výstavbu nové zbrojnice.'),
  ('1983','Přípravné práce','Na stavbě pak odpracovali členové sboru a další dobrovolníci přes deset tisíc hodin.'),
@@ -76,8 +83,8 @@ add('vrchmezi','Vrchmezí / Orlica','Rozhledny na společném hřebeni',(50.3532
  ('Konec 19. století','Hostinec a rozhledna','Heinrich Rübartsch za podpory Kladského horského spolku zřídil turistický hostinec. Poblíž stála také dřevěná rozhledna.'),
  ('Po druhé světové válce','Zaniklé stavby','Brzy po válce zmizel vrcholový hostinec i staré rozhledny.'),
  ('2020–2021','Rozhledna se vrací','Na polské straně v roce 2020 vyrostla nová rozhledna odkazující na dřívější věž. Slavnostní otevření následovalo v roce 2021.')],
- [('Obec · Historie Vrchmezí',MUNI+'infocentrum/turistika/vrchmezi/'),('Duszniki-Zdrój · Rozhledna na Orlici','https://visitduszniki.pl/wieza-na-orlicy/'),('Polské státní lesy · Otevření rozhledny','https://zdroje.wroclaw.lasy.gov.pl/widget/aktualnosci/-/asset_publisher/1M8a/content/wieza-widokowa-na-orlicy-oficjalnie-otwarta/pop_up')])
-PLACES[-1]['film'] = {'title':'Rozhledny na Vrchmezí','caption':'Rozhledny na Vrchmezí · 12 s · Papírová ilustrace podle historických pramenů'}
+ [('Obec · Historie Vrchmezí',MUNI+'infocentrum/turistika/vrchmezi/'),('Duszniki-Zdrój · Rozhledna na Orlici','https://visitduszniki.pl/wieza-na-orlicy/'),('Polské státní lesy · Otevření rozhledny','https://zdroje.wroclaw.lasy.gov.pl/widget/aktualnosci/-/asset_publisher/1M8a/content/wieza-widokowa-na-orlicy-oficjalnie-otwarta/pop_up')],
+ film={'title':'Rozhledny na Vrchmezí','caption':'Rozhledny na Vrchmezí · 12 s · Papírová ilustrace podle historických pramenů'})
 add('horecky','Přírodní rezervace Hořečky','Drobná horská louka u hranice',(50.3726455,16.3636473),[
  ('1994','Vyhlášení rezervace','Louka u hranice byla vyhlášena přírodní rezervací k ochraně stanoviště hořečku českého.'),
  ('2003–2014','Sledování kvetení','AOPK sledovala počet kvetoucích rostlin. Jejich množství se mezi lety výrazně měnilo.'),
@@ -109,3 +116,43 @@ add('hotel-jirku','Bývalý hotel Jirků','Hostinec na dolní straně náměstí
  ('Za první republiky','Nové jméno','Nápis připomínající maršála Radeckého vystřídalo označení Hotel Jirků.')],
  [('Kronika, s. 34 · Hotel Jirků',PDF+'33')],
  'Značka ukazuje dolní část náměstí podle popisu v kronice a místopisných pramenech.')
+
+add('horni-hamr','Horní hamr','Železárna poháněná vodou z Horního rybníka',(50.3725789,16.317245),[
+ ('1538','Hledání železné rudy','Podle územního plánu vyslalo opočenské panství do Olešnice horníky. Rudu dobývali v lese u hranice.'),
+ ('Po třicetileté válce','Rozmach železářství','Lemfeldová do tohoto období klade největší rozvoj olešnických hamrů. Mezi výrobky uvádí hřebíky, pilníky a pánve.'),
+ ('Začátek 19. století','Z rybníka louka','Hráz Horního rybníka se podle územního plánu snížila a plocha rybníka se změnila v louku.')],
+ [('Kronika, s. 32 · Hamry a plánek',PDF+'31'),
+  ('Územní plán, s. 80 · Vodní díla a těžba',PLAN),
+  ('Od kladských hranic · Poloha horního hamru','https://odkladskychhranic.wordpress.com/2018/04/10/olesnice-v-orlickych-horach/'),
+  ('RÚIAN · Čp. 157',RUIAN_ADDRESS+'21539731')],
+ 'Značka u dnešního čp. 157 vyznačuje přibližné místo hamru.',
+ story=(
+  'Do Horní Olešnice se k tavírně svážela železná ruda z lesa při hranici a vápno z nedaleké vápenky. Dřevěné uhlí se pálilo v milířích. Vodu k pohonu kola dodával Horní rybník.',
+  'Kronika Jaroslavy Lemfeldové obsahuje plánek s rybníkem, hamry a cestou k Číhalce. Na téže straně je i plánek hamru v Dolní Olešnici.',
+ ),
+ film={'title':'Voda pro horní hamr','caption':'Voda pro horní hamr · 10 s · Stylizovaná papírová scéna podle kroniky'})
+
+add('dolni-rybnik','Dolní rybník a hamr','Zaniklý rybník u Olešenky',(50.3699742,16.2919992),[
+ ('Za provozu hamru','Rybník pohání buchar','Voda z Dolního rybníka poháněla těžké kladivo na zpracování železa.'),
+ ('Pozdější nález','Základy pod zemí','Územní plán připomíná, že se při kopání studny odkrylo základové zdivo někdejších hamrů.'),
+ ('Dnes','Louky u čp. 58','Místo bývalého rybníka připomíná poloha luk u dnešního domu čp. 58.')],
+ [('Kronika, s. 32 · Plánek Dolní Olešnice',PDF+'31'),
+  ('Územní plán, s. 80 · Dolní rybník a buchar',PLAN),
+  ('RÚIAN · Čp. 58',RUIAN_ADDRESS+'21538883')],
+ 'Značka u čp. 58 ukazuje přibližnou polohu. Rozsah bývalého rybníka v mapě vyznačený není.',
+ story=(
+  'Hamry stály za kovárnou u Dolního rybníka. Na plánku v kronice se dá sledovat cesta vody: z rybníka vedla propustí pod silnicí a vracela se do Olešenky.',
+ ))
+
+add('vogeluv-mlyn','Vogelův mlýn čp. 150','Od mletí obilí k šesti tkalcovským stavům',(50.3707778,16.3197778),[
+ ('Před rokem 1910','Mlýn Adolfa Černého','U Olešenky pracoval mlýn Adolfa Černého, v pramenech psaného také Czerny.'),
+ ('1910','Šest tkalcovských stavů','Johann Schmidt tu podle databáze vodních mlýnů zřídil malou tkalcovnu se šesti stavy.'),
+ ('1919','Konec mletí','Databáze klade ukončení mletí až do tohoto roku. Zřízení tkalcovny a konec mletí tak dělilo devět let.')],
+ [('Vodní mlýny · Vogelmühle čp. 150','https://www.vodnimlyny.cz/mlyny/objekty/detail/6079-vogelmuhle'),
+  ('Územní plán, s. 80 · Mlýny, pily a tkalcovny',PLAN)],
+ 'Budova je nepřístupná. Značka ukazuje historické místo.',
+ story=(
+  'Začátkem 20. století se v Olešnici několik mlýnů a pil proměnilo v tkalcovny. U tohoto mlýna známe i počet stavů, které tu Johann Schmidt zřídil.',
+  'Podobný svět strojů poznal v Horní Olešnici Josef Utz. Zkušenosti z tkalcovny pak uplatnil ve svém mechanickém betlému.',
+ ),
+ film={'title':'Z mlýna tkalcovna','caption':'Z mlýna tkalcovna · 10 s · Stylizovaná papírová scéna'})

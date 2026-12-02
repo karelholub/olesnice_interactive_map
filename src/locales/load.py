@@ -11,10 +11,12 @@ def translations():
             if line.startswith('@'):
                 id, title, subtitle, *marker = line[1:].split('|')
                 assert id not in places
-                stop = dict(title=title, subtitle=subtitle, events=[], note='')
+                stop = dict(title=title, subtitle=subtitle, events=[], note='', story=[])
                 if marker:
                     stop['markerLabel'], = marker
                 places[id] = stop
+            elif line.startswith('>'):
+                stop['story'].append(line[1:])
             elif line.startswith('!'):
                 stop['note'] = line[1:]
             elif line.startswith('+'):
@@ -29,7 +31,7 @@ def translations():
     for id, place in data['en']['places'].items():
         for lang in ('de', 'pl'):
             other = data[lang]['places'][id]
-            for field in ('events', 'sources'):
+            for field in ('events', 'sources', 'story'):
                 assert len(place[field]) == len(other[field]), (lang, id, field)
             assert bool(place['note']) == bool(other['note']), (lang, id, 'note')
     return json.dumps(data, ensure_ascii=False, separators=(',', ':'))
