@@ -82,11 +82,11 @@ add('skutina','Tvrz Skutina','Od nedokončené tvrze k muzeu',(50.35496,16.29615
  ('1999','Práce dobrovolníků','Klub přátel tvrze začal obnovovat jeden z dochovaných objektů a vyklízet ho pro expozici.'),
  ('2001','Otevření muzea','Obnovený objekt byl zpřístupněn jako muzeum místní historie opevnění.')],
  [('Muzeum tvrze Skutina · Historie','https://www.skutina.cz/cs/tvrz-skutina/'),('Muzeum · Obnova a zpřístupnění','https://www.skutina.cz/cs/srub-n-s-48/')])
-add('pivovar-agent','Pivovar v Zeleném údolí','Nová kapitola starého hostince',(50.3669259,16.2825948),[
- ('1902','Zájezdní hostinec','Oskar Migula zde nechal postavit hostinec, ke kterému později přibyl taneční sál.'),
- ('2004–2014','Opuštěná budova','Podle historie dnešního pivovaru byl objekt přibližně deset let bez využití.'),
- ('Říjen 2019','Pivo se vrací do Olešnice','V opraveném areálu uvařil pivovar Agent své první pivo.')],
- [('Kronika, s. 34 · Hostinec',PDF+'33'),('Pivovar Agent · Historie domu',BREW),('Obec · Pivovar',MUNI+'volny-cas/pivovar/')])
+add('pivovar-agent','Pivovar Agent','Nový pivovar v Zeleném údolí u čp. 63',(50.3669259,16.2825948),[
+ ('1902','Zájezdní hostinec U svatých','Oskar Migula nechal v Zeleném údolí postavit hostinec, ke kterému později přibyl taneční sál. Jeho tehdejší pivovar stál v centru Olešnice.'),
+ ('2004–2014','Opuštěný hostinec','Podle historie areálu byl bývalý hostinec přibližně deset let bez využití.'),
+ ('Říjen 2019','První várka pivovaru Agent','Agent uvařil první pivo v nově vybudovaném pivovaru v Zeleném údolí, mimo centrum obce.')],
+ [('Kronika, s. 34 · Hostinec',PDF+'33'),('Pivovar Agent · Historie obou míst',BREW),('Obec · Pivovar Agent',MUNI+'volny-cas/pivovar/')])
 add('hotel-jirku','Bývalý hotel Jirků','Hostinec na dolní straně náměstí',(50.37308,16.31032),[
  ('1861','Požár dřevěného domu','Podle kroniky shořelo starší dřevěné stavení s podloubím na místě pozdějšího hotelu.'),
  ('Po požáru','Kamenný hotel','František Jirků zde postavil kamenný dům. Později přidal patro s osmi pokoji.'),

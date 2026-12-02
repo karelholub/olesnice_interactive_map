@@ -92,11 +92,11 @@ Po II wojnie światowej|Zanik dawnych budowli|Gospoda i dawne wieże widokowe zn
 1999|Prace ochotników|Miłośnicy twierdzy zaczęli porządkować i odnawiać jeden z zachowanych obiektów na potrzeby wystawy.
 2001|Otwarcie muzeum|Odnowiony obiekt udostępniono jako muzeum lokalnej historii fortyfikacji.
 +Muzeum twierdzy Skutina · Historia|Muzeum · Odnowa i otwarcie
-@pivovar-agent|Browar w Zeleném údolí|Nowy rozdział w dziejach gospody
-1902|Gospoda zajezdna|Oskar Migula zlecił budowę gospody. Później dobudowano do niej salę taneczną.
-2004–2014|Opuszczony budynek|Według historii dzisiejszego browaru budynek stał nieużywany przez około dziesięć lat.
-Październik 2019|Warzenie wraca do Olešnicy|Browar Agent uwarzył pierwsze piwo w odnowionym obiekcie.
-+Kronika, s. 34 · Gospoda|Browar Agent · Historia budynku|Gmina · Browar
+@pivovar-agent|Browar Agent|Nowy browar w Zeleném údolí pod nr 63
+1902|Gospoda zajezdna U svatých|Oskar Migula zlecił budowę gospody w Zeleném údolí. Później dobudowano salę taneczną. Jego ówczesny browar stał w centrum Olešnicy.
+2004–2014|Opuszczona gospoda|Według historii tego miejsca dawna gospoda stała nieużywana przez około dziesięć lat.
+Październik 2019|Pierwsza warka browaru Agent|Agent uwarzył pierwsze piwo w nowo wybudowanym browarze w Zeleném údolí, poza centrum miejscowości.
++Kronika, s. 34 · Gospoda|Browar Agent · Historia obu miejsc|Gmina · Browar Agent
 @hotel-jirku|Dawny hotel Jirků|Gospoda w dolnej części rynku
 1861|Pożar drewnianego domu|Według kroniki na miejscu późniejszego hotelu spłonął starszy drewniany dom z podcieniami.
 Po pożarze|Kamienny hotel|František Jirků postawił tu kamienny dom. Później dobudował piętro z ośmioma pokojami.

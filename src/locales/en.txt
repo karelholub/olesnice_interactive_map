@@ -92,11 +92,11 @@ After the Second World War|Buildings lost|The summit inn and the old lookout tow
 1999|Volunteers begin work|Friends of the fortress began restoring one surviving structure and clearing it for an exhibition.
 2001|Museum opens|The restored structure opened as a museum of local fortification history.
 +Skutina Fortress Museum · History|Museum · Restoration and opening
-@pivovar-agent|Brewery in Zelené údolí|A new chapter for an old inn
-1902|A coaching inn|Oskar Migula had an inn built here. A dance hall was added later.
-2004–2014|An empty building|According to the present brewery’s history, the building stood unused for about ten years.
-October 2019|Brewing returns to Olešnice|The Agent brewery brewed its first beer on the restored site.
-+Chronicle, p. 34 · The inn|Agent Brewery · Building history|Municipality · Brewery
+@pivovar-agent|Agent Brewery|A new brewery in Zelené údolí at no. 63
+1902|The U svatých coaching inn|Oskar Migula had an inn built in Zelené údolí, and a dance hall was added later. His brewery at the time stood in the centre of Olešnice.
+2004–2014|The inn stands empty|According to the site’s history, the former inn stood unused for about ten years.
+October 2019|Agent Brewery’s first batch|Agent brewed its first beer at its newly built brewery in Zelené údolí, outside the village centre.
++Chronicle, p. 34 · The inn|Agent Brewery · History of both sites|Municipality · Agent Brewery
 @hotel-jirku|Former Hotel Jirků|An inn at the lower end of the square
 1861|A timber house burns|The chronicle says an older timber building with an arcade burned on the site of the later hotel.
 After the fire|A stone hotel|František Jirků built a stone house here. He later added a storey with eight rooms.

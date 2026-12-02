@@ -92,11 +92,11 @@ Nach dem Zweiten Weltkrieg|Verschwundene Bauten|Der Gipfelgasthof und die alten 
 1999|Freiwillige beginnen mit der Arbeit|Der Freundeskreis räumte eines der erhaltenen Bauwerke aus und setzte es für eine Ausstellung instand.
 2001|Das Museum öffnet|Das restaurierte Bauwerk wurde als Museum zur örtlichen Befestigungsgeschichte zugänglich.
 +Festungsmuseum Skutina · Geschichte|Museum · Instandsetzung und Eröffnung
-@pivovar-agent|Brauerei im Zelené údolí|Ein neues Kapitel für den alten Gasthof
-1902|Ein Gasthof|Oskar Migula ließ hier einen Gasthof errichten. Später kam ein Tanzsaal hinzu.
-2004–2014|Leerstand|Nach Angaben der heutigen Brauerei stand das Gebäude rund zehn Jahre leer.
-Oktober 2019|Olešnice braut wieder|Die Brauerei Agent braute ihr erstes Bier in der wiederhergestellten Anlage.
-+Chronik, S. 34 · Gasthof|Brauerei Agent · Geschichte des Gebäudes|Gemeinde · Brauerei
+@pivovar-agent|Brauerei Agent|Eine neue Brauerei im Zelené údolí bei Haus Nr. 63
+1902|Der Gasthof U svatých|Oskar Migula ließ im Zelené údolí einen Gasthof errichten. Später kam ein Tanzsaal hinzu. Seine damalige Brauerei stand im Ortskern von Olešnice.
+2004–2014|Der Gasthof steht leer|Der Geschichte des Standorts zufolge stand der ehemalige Gasthof rund zehn Jahre leer.
+Oktober 2019|Der erste Sud der Brauerei Agent|Agent braute sein erstes Bier in der neu errichteten Brauerei im Zelené údolí außerhalb des Ortskerns.
++Chronik, S. 34 · Gasthof|Brauerei Agent · Geschichte beider Standorte|Gemeinde · Brauerei Agent
 @hotel-jirku|Ehemaliges Hotel Jirků|Gasthof am unteren Ende des Marktplatzes
 1861|Brand eines Holzhauses|Laut Chronik brannte an der Stelle des späteren Hotels ein älteres Holzhaus mit Laubengang ab.
 Nach dem Brand|Ein steinernes Hotel|František Jirků baute hier ein steinernes Haus. Später ergänzte er ein Stockwerk mit acht Gästezimmern.
