@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Rozhledny na Vrchmezí</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#36514d}
+#ridge{width:100%;height:100%;position:relative;overflow:hidden;background:#36514d url('./stage.jpg') center/cover no-repeat}
+.era{position:absolute;left:34px;top:31px;max-width:355px;padding:13px 20px 14px 18px;background:#f2dec0;color:#253f3b;clip-path:polygon(0 1%,98.8% 0,100% 96%,0.6% 100%);transform-origin:5% 50%}
+.era strong{display:block;font:normal 37px/1 Georgia,serif;letter-spacing:-.04em}
+.era span{display:block;margin-top:8px;font:700 14px/1.1 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+#second{background:#e2e4cf;opacity:0}
+#third{background:#edd9b7;opacity:0}
+.site{position:absolute;inset:0;pointer-events:none}
+.cutout{position:absolute;object-fit:contain;object-position:center bottom;transform-origin:50% 100%;filter:drop-shadow(4px 5px 3px #25352464)}
+#old{width:358px;height:304px;left:390px;bottom:112px}
+#new{width:205px;height:366px;left:519px;bottom:112px;opacity:0}
+#old-shadow,#new-shadow{position:absolute;left:413px;bottom:102px;width:318px;height:19px;border-radius:50%;background:#203b3066;filter:blur(5px)}
+#new-shadow{left:554px;width:134px;opacity:0}
+.winter{position:absolute;inset:0;background:#c4cbd0;mix-blend-mode:color;opacity:0}
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div id="ridge" data-composition-id="ridge" data-start="0" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <div class="winter"></div>
+  <div class="site">
+    <div id="old-shadow"></div>
+    <img id="old" class="cutout" src="./old.png" alt="">
+    <div id="new-shadow"></div>
+    <img id="new" class="cutout" src="./new.png" alt="">
+  </div>
+  <div class="era" id="first"><strong>Konec 19. století</strong><span>Hostinec a rozhledna</span></div>
+  <div class="era" id="second"><strong>Po válce</strong><span>Stavby zanikají</span></div>
+  <div class="era" id="third"><strong>2020–2021</strong><span>Nová věž na polské straně</span></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused:true });
+timeline.to('#first',{x:-14, rotation:-2, opacity:0, duration:.36, ease:'steps(6)'},3.62)
+  .to('#old',{y:15, rotation:3, opacity:0, duration:.66, ease:'steps(10)'},3.63)
+  .to('#old-shadow',{opacity:0, duration:.58},3.67)
+  .to('.winter',{opacity:.36, duration:1.04,ease:'sine.inOut'},3.78)
+  .fromTo('#second',{x:-11,rotation:-3,opacity:0},{x:0,rotation:0,opacity:1,duration:.43,ease:'steps(7)'},4.06)
+  .to('#second',{x:-14,rotation:-2,opacity:0,duration:.36,ease:'steps(6)'},7.49)
+  .to('.winter',{opacity:0,duration:.9,ease:'sine.inOut'},7.52)
+  .fromTo('#new',{y:26,rotation:-3,opacity:0,clipPath:'inset(100% 0 0)'},{y:0,rotation:0,opacity:1,clipPath:'inset(0% 0 0)',duration:.95,ease:'steps(13)'},7.85)
+  .to('#new-shadow',{opacity:1,duration:.4},8.04)
+  .fromTo('#third',{x:-11,rotation:-3,opacity:0},{x:0,rotation:0,opacity:1,duration:.43,ease:'steps(7)'},7.87);
+window.__timelines = window.__timelines || {};
+window.__timelines.ridge = timeline;
+</script>
+</body>
+</html>

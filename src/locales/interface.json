@@ -1,0 +1,328 @@
+{
+  "cs": {
+    "atlas": "Historický atlas",
+    "intro": "Vyberte místo na mapě a otevřete jeho příběh v kronice.",
+    "language": "Jazyk",
+    "all": "Všechny zastávky",
+    "find": "Najít místo",
+    "count": "{found} z {total}",
+    "stops": "Zastávky historického atlasu",
+    "map": "Interaktivní mapa Olešnice a okolí",
+    "cluster": "Zastávky na tomto místě",
+    "openCluster": "Zobrazit skupinu zastávek",
+    "closeCluster": "Zavřít výběr zastávek",
+    "north": "Sever je nahoře",
+    "northLetter": "S",
+    "tools": "Ovládání mapy",
+    "zoomIn": "Přiblížit",
+    "zoomOut": "Oddálit",
+    "reset": "Zobrazit všechny zastávky",
+    "area": "Přibližná oblast",
+    "approximate": "přibližná poloha",
+    "country": "POLSKO",
+    "story": "Příběh místa",
+    "timeline": "Časová osa",
+    "sources": "Prameny",
+    "play": "Přehrát animaci",
+    "video": "Papírová animace",
+    "error": "Animaci se nepodařilo přehrát. Zkuste přehrávání znovu.",
+    "footer": "Podklad z OpenStreetMap zobrazuje současnou krajinu. Příběhy vycházejí z knihy Historie městečka Olešnice od Jaroslavy Lemfeldové."
+  },
+  "en": {
+    "atlas": "Historical atlas",
+    "intro": "Choose a place on the map to discover its story in the chronicle.",
+    "language": "Language",
+    "all": "All stops",
+    "find": "Find a place",
+    "count": "{found} of {total}",
+    "stops": "Historical atlas stops",
+    "map": "Interactive map of Olešnice and the surrounding area",
+    "cluster": "Stops at this location",
+    "openCluster": "Show group of stops",
+    "closeCluster": "Close stop selection",
+    "north": "North is up",
+    "northLetter": "N",
+    "tools": "Map controls",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "reset": "Show all stops",
+    "area": "Approximate area",
+    "approximate": "approximate location",
+    "country": "POLAND",
+    "story": "The story of this place",
+    "timeline": "Timeline",
+    "sources": "Sources",
+    "play": "Play animation",
+    "video": "Paper-cut animation",
+    "error": "The animation could not be played. Try playing it again.",
+    "footer": "The OpenStreetMap basemap shows the present-day landscape. The stories draw on Jaroslava Lemfeldová’s history of Olešnice, Historie městečka Olešnice.",
+    "films": {
+      "kasna": [
+        "Three faces of the fountain",
+        "Three faces of the fountain · 12 s · Stylised interpretation based on historical sources",
+        [
+          [
+            0,
+            3.44,
+            "1819 · Stone fountain"
+          ],
+          [
+            3.44,
+            7.99,
+            "1925 · Memorial to the fallen"
+          ],
+          [
+            8,
+            12,
+            "After the war · Empty pedestal"
+          ]
+        ]
+      ],
+      "kostel": [
+        "Fire and restoration",
+        "Fire and restoration · 12 s · Paper-cut scene based on the chronicle",
+        [
+          [
+            0,
+            4.65,
+            "21 October 1861 · Fire in Olešnice"
+          ],
+          [
+            4.65,
+            7.82,
+            "21 October 1861 · The stone rectory survived"
+          ],
+          [
+            8,
+            12,
+            "1863 · The church is restored"
+          ]
+        ]
+      ],
+      "betlem": [
+        "The walking gift-bearers",
+        "The walking gift-bearers · 8 s · Paper-cut scene inspired by Utz’s nativity",
+        []
+      ],
+      "vrchmezi": [
+        "Lookout towers on Orlica",
+        "Lookout towers on Orlica · 12 s · Paper-cut illustration based on historical sources",
+        [
+          [
+            0,
+            4.05,
+            "Late 19th century · Inn and lookout tower"
+          ],
+          [
+            4.05,
+            7.85,
+            "After the war · Buildings lost"
+          ],
+          [
+            7.85,
+            12,
+            "2020–2021 · A new tower on the Polish side"
+          ]
+        ]
+      ]
+    }
+  },
+  "de": {
+    "atlas": "Historischer Atlas",
+    "intro": "Wählen Sie einen Ort auf der Karte und entdecken Sie seine Geschichte in der Chronik.",
+    "language": "Sprache",
+    "all": "Alle Stationen",
+    "find": "Ort suchen",
+    "count": "{found} von {total}",
+    "stops": "Stationen des historischen Atlas",
+    "map": "Interaktive Karte von Olešnice und Umgebung",
+    "cluster": "Stationen an diesem Ort",
+    "openCluster": "Gruppe von Stationen anzeigen",
+    "closeCluster": "Stationsauswahl schließen",
+    "north": "Norden ist oben",
+    "northLetter": "N",
+    "tools": "Kartensteuerung",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "reset": "Alle Stationen anzeigen",
+    "area": "Ungefährer Bereich",
+    "approximate": "ungefähre Lage",
+    "country": "POLEN",
+    "story": "Geschichte dieses Ortes",
+    "timeline": "Zeittafel",
+    "sources": "Quellen",
+    "play": "Animation abspielen",
+    "video": "Papierschnittanimation",
+    "error": "Die Animation konnte nicht abgespielt werden. Versuchen Sie es erneut.",
+    "footer": "Die Grundkarte von OpenStreetMap zeigt die heutige Landschaft. Die Geschichten stützen sich auf Jaroslava Lemfeldovás Ortsgeschichte Historie městečka Olešnice.",
+    "films": {
+      "kasna": [
+        "Drei Ansichten des Brunnens",
+        "Drei Ansichten des Brunnens · 12 s · Stilisierte Darstellung nach historischen Quellen",
+        [
+          [
+            0,
+            3.44,
+            "1819 · Steinbrunnen"
+          ],
+          [
+            3.44,
+            7.99,
+            "1925 · Gefallenendenkmal"
+          ],
+          [
+            8,
+            12,
+            "Nach dem Krieg · Leerer Sockel"
+          ]
+        ]
+      ],
+      "kostel": [
+        "Brand und Wiederaufbau",
+        "Brand und Wiederaufbau · 12 s · Papierschnittszene nach der Chronik",
+        [
+          [
+            0,
+            4.65,
+            "21. Oktober 1861 · Brand in Olešnice"
+          ],
+          [
+            4.65,
+            7.82,
+            "21. Oktober 1861 · Das steinerne Pfarrhaus blieb verschont"
+          ],
+          [
+            8,
+            12,
+            "1863 · Die Kirche ist wiederhergestellt"
+          ]
+        ]
+      ],
+      "betlem": [
+        "Die gehenden Gabenträger",
+        "Die gehenden Gabenträger · 8 s · Papierschnittszene nach Utz’ Krippe",
+        []
+      ],
+      "vrchmezi": [
+        "Aussichtstürme auf der Orlica",
+        "Aussichtstürme auf der Orlica · 12 s · Papierschnitt nach historischen Quellen",
+        [
+          [
+            0,
+            4.05,
+            "Ende des 19. Jahrhunderts · Gasthof und Aussichtsturm"
+          ],
+          [
+            4.05,
+            7.85,
+            "Nach dem Krieg · Die Bauten verschwinden"
+          ],
+          [
+            7.85,
+            12,
+            "2020–2021 · Neuer Turm auf polnischer Seite"
+          ]
+        ]
+      ]
+    }
+  },
+  "pl": {
+    "atlas": "Atlas historyczny",
+    "intro": "Wybierz miejsce na mapie i poznaj jego historię zapisaną w kronice.",
+    "language": "Język",
+    "all": "Wszystkie miejsca",
+    "find": "Znajdź miejsce",
+    "count": "{found} z {total}",
+    "stops": "Miejsca w atlasie historycznym",
+    "map": "Interaktywna mapa Olešnicy i okolic",
+    "cluster": "Miejsca w tej okolicy",
+    "openCluster": "Pokaż grupę miejsc",
+    "closeCluster": "Zamknij wybór miejsc",
+    "north": "Północ jest u góry",
+    "northLetter": "N",
+    "tools": "Sterowanie mapą",
+    "zoomIn": "Powiększ",
+    "zoomOut": "Pomniejsz",
+    "reset": "Pokaż wszystkie miejsca",
+    "area": "Przybliżony obszar",
+    "approximate": "przybliżone położenie",
+    "country": "POLSKA",
+    "story": "Historia tego miejsca",
+    "timeline": "Oś czasu",
+    "sources": "Źródła",
+    "play": "Odtwórz animację",
+    "video": "Animacja z papieru",
+    "error": "Nie udało się odtworzyć animacji. Spróbuj ponownie.",
+    "footer": "Podkład OpenStreetMap przedstawia współczesny krajobraz. Opowieści opierają się na książce Jaroslavy Lemfeldovej Historie městečka Olešnice.",
+    "films": {
+      "kasna": [
+        "Trzy odsłony fontanny",
+        "Trzy odsłony fontanny · 12 s · Stylizowana scena na podstawie źródeł historycznych",
+        [
+          [
+            0,
+            3.44,
+            "1819 · Kamienna fontanna"
+          ],
+          [
+            3.44,
+            7.99,
+            "1925 · Pomnik poległych"
+          ],
+          [
+            8,
+            12,
+            "Po wojnie · Pusty cokół"
+          ]
+        ]
+      ],
+      "kostel": [
+        "Pożar i odbudowa",
+        "Pożar i odbudowa · 12 s · Papierowa scena na podstawie kroniki",
+        [
+          [
+            0,
+            4.65,
+            "21 października 1861 · Pożar w Olešnicy"
+          ],
+          [
+            4.65,
+            7.82,
+            "21 października 1861 · Kamienna plebania ocalała"
+          ],
+          [
+            8,
+            12,
+            "1863 · Kościół odbudowany"
+          ]
+        ]
+      ],
+      "betlem": [
+        "Kroczący darczyńcy",
+        "Kroczący darczyńcy · 8 s · Papierowa scena inspirowana szopką Utza",
+        []
+      ],
+      "vrchmezi": [
+        "Wieże widokowe na Orlicy",
+        "Wieże widokowe na Orlicy · 12 s · Papierowa ilustracja na podstawie źródeł",
+        [
+          [
+            0,
+            4.05,
+            "Koniec XIX wieku · Gospoda i wieża widokowa"
+          ],
+          [
+            4.05,
+            7.85,
+            "Po wojnie · Zanik dawnej zabudowy"
+          ],
+          [
+            7.85,
+            12,
+            "2020–2021 · Nowa wieża po polskiej stronie"
+          ]
+        ]
+      ]
+    }
+  }
+}

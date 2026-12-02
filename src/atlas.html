@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olešnice v Orlických horách | Historický atlas</title>
+<meta name="description" content="Čtyři místa v Olešnici v Orlických horách, příběhy z kroniky a papírové animace kašny, kostela a mechanického betléma.">
+<style>
+:root{color-scheme:light;--ink:#24382e;--muted:#526257;--green:#204a3a;--paper:#f8f6ef;--line:#d9dbcc;--rust:#8b492f;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#edece2;color:var(--ink);font:1rem/1.5 var(--sans)}
+button,a{-webkit-tap-highlight-color:transparent}
+button{color:inherit;font:inherit;cursor:pointer}
+a{color:var(--green);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #aa5a2e;outline-offset:3px}
+.masthead{background:#193c30;color:#f5f3e7;padding:23px clamp(18px,4vw,62px) 25px;display:flex;align-items:end;justify-content:space-between;gap:12px 32px}
+.kicker,.eyebrow,.timeline time{font-weight:750;font-size:.81rem;letter-spacing:.13em;text-transform:uppercase}
+.kicker{color:#d5ddbc;margin:0 0 5px}
+h1,h2,.event-title{font-family:var(--serif);font-weight:500;line-height:1.04}
+h1{font-size:clamp(2rem,4.2vw,3.8rem);margin:0;letter-spacing:-.043em}
+.masthead-side{display:grid;gap:12px;justify-items:end}
+.language-picker{display:flex;align-items:center;gap:8px;font-size:.81rem;font-weight:700;color:#e8ecdb}
+.language-picker select{font:inherit;color:#223a2e;background:#f8f6ef;border:1px solid #aeb8a4;border-radius:4px;padding:6px 9px}
+@media(max-width:850px){.masthead-side{justify-items:start}}
+.intro{font-size:.92rem;color:#dfe6d7;max-width:290px;margin:0 0 3px}
+main{max-width:1600px;margin:auto;padding:20px clamp(14px,3vw,44px) 26px}
+.stop-index{margin-bottom:12px;border:1px solid #cdd1c2;border-radius:4px;background:var(--paper)}
+.stop-index summary{padding:10px 14px;cursor:pointer;font-size:.92rem;font-weight:700}
+.stop-index summary #stop-total{color:var(--muted);font-weight:500;margin-left:7px}
+.stop-search{display:grid;grid-template-columns:auto minmax(0,320px) 1fr;align-items:center;gap:9px;padding:0 12px 9px;font-size:.85rem}
+.stop-search input{font:inherit;min-width:0;padding:7px 8px;border:1px solid #aeb8a4;border-radius:4px;background:white;color:var(--ink)}
+.stops{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,185px),1fr));gap:5px;padding:0 12px 12px}
+.stops button[hidden]{display:none}
+.cluster-button{position:absolute;min-width:38px;min-height:38px;transform:translate(-50%,-50%);border:2px solid #fff9e9;border-radius:50%;background:#285941;color:white;pointer-events:auto;font-weight:750;box-shadow:0 2px 6px #20382c70}
+.cluster-button.has-selected{background:#a25134}
+.cluster-panel{position:absolute;z-index:4;top:14px;left:64px;right:58px;max-width:330px;max-height:calc(100% - 55px);overflow:auto;background:var(--paper);border:1px solid #aeb8a4;border-radius:4px;box-shadow:0 4px 14px #25352440;cursor:default}
+.cluster-panel h3{margin:0;padding:10px 42px 9px 12px;font-size:.92rem;border-bottom:1px solid var(--line)}
+.cluster-panel button{background:transparent;border:0}
+.cluster-close{position:absolute;top:0;right:0;width:40px;height:40px;font-size:1.35rem}
+.cluster-items{display:grid;gap:1px;padding:4px}
+.cluster-items button{text-align:left;padding:7px;min-height:38px;font-size:.86rem}
+.cluster-items button:hover{background:#e2e8d8}
+@media(max-width:550px){.stop-search{grid-template-columns:auto minmax(0,1fr)}.stop-search output{grid-column:2}}
+.stops button{display:inline-flex;align-items:center;gap:9px;min-height:44px;background:var(--paper);border:1px solid #cdd1c2;border-radius:4px;padding:8px 13px;font-size:.88rem;font-weight:650}
+.stops button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.dot{width:9px;height:9px;border-radius:50%;background:#687e56;display:inline-block}
+.stops button[aria-pressed=true] .dot{background:#d6ddbd}
+.dot.area{background:transparent;border:1.5px dashed currentColor}
+.layout{display:grid;grid-template-columns:minmax(0,1.67fr) minmax(345px,1fr);align-items:stretch;min-height:630px;border:1px solid #cdd1c2;border-radius:6px;overflow:hidden;background:var(--paper)}
+.map{position:relative;min-width:0;min-height:590px;background:#eae8d6;overflow:hidden;touch-action:none;isolation:isolate;cursor:grab}
+.map.is-dragging{cursor:grabbing}.map canvas,.markers{position:absolute;inset:0;width:100%;height:100%}.markers{pointer-events:none}
+.marker{position:absolute;pointer-events:auto;min-width:44px;min-height:44px;border:0;background:none;padding:0;transform:translate(-50%,-50%);white-space:nowrap;display:grid;place-items:center}
+.marker[hidden]{display:none}
+.marker::before{content:"";width:13px;height:13px;background:#285941;border:2px solid #fff9e9;border-radius:50%;box-shadow:0 1px 5px #223a3455;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);}
+.marker[aria-pressed=true]::before{background:#a25134;width:17px;height:17px;box-shadow:0 0 0 3px #a2513440}
+.marker[data-id=u-svatych]::before{display:none}
+.marker[data-approximate]::before{border:2px dashed #8b492f;background:#f2dec0}
+.marker .marker-label{visibility:hidden}
+.marker:is(:hover,:focus-visible,[aria-pressed=true],[data-id=u-svatych]) .marker-label{visibility:visible}
+.marker[data-side=left]:not([data-id=betlem],[data-id=u-svatych]) .marker-label{left:auto;right:calc(50% + 13px)}
+.marker-label{position:absolute;top:50%;left:calc(50% + 13px);transform:translateY(-50%);background:#faf8ee;border:1px solid #aeb8a4;border-radius:3px;padding:4px 8px;box-shadow:0 2px 6px #21352815;font-size:.83rem;font-weight:740}
+.marker[data-id=kostel] .marker-label{left:auto;right:calc(50% + 13px)}
+.marker[data-id=betlem] .marker-label{top:auto;bottom:calc(50% + 13px);left:50%;transform:translateX(-50%)}
+.marker[data-id=u-svatych] .marker-label{left:50%;transform:translate(-50%,-50%)}
+.marker[aria-pressed=true] .marker-label{background:#204a3a;color:#fff;border-color:#204a3a}
+.map-tools{position:absolute;top:14px;left:14px;display:grid;gap:5px}
+.map-tools button{border:1px solid #aeb8a4;background:var(--paper);border-radius:4px;width:43px;height:43px;font-weight:650;font-size:1.33rem;box-shadow:0 2px 5px #31493312}
+.map-tools button:hover,.stops button:not([aria-pressed=true]):hover{background:#e4e9d8}
+.north{position:absolute;top:14px;right:15px;text-align:center;border-radius:4px;padding:5px 10px 6px;background:#f8f6efe8;font-size:.74rem;font-weight:750;line-height:1.1;pointer-events:none}
+.north span{display:block;font-size:1.1rem;margin-top:3px}
+.map-foot{position:absolute;bottom:0;left:0;right:0;display:flex;align-items:end;justify-content:space-between;gap:10px;padding:0 10px 8px;pointer-events:none}
+.scale,.credit,.area-key{background:#f8f6efe8;color:#34473a;border-radius:3px;padding:3px 6px;font-size:.74rem}
+.credit{pointer-events:auto}
+.scale-line{height:5px;border:1px solid currentColor;border-top:0;display:block;margin-bottom:1px}
+.map-meta{display:grid;gap:4px;justify-items:end}
+.area-key{display:flex;align-items:center;gap:6px}
+.area-key i{display:block;width:12px;height:9px;border:1px dashed #8b492f;background:#d3a07566}
+.story{min-width:0;border-left:1px solid var(--line);padding:clamp(20px,3vw,37px);background:var(--paper)}
+.eyebrow{color:var(--rust);margin:0 0 12px}
+h2{font-size:clamp(2rem,3.1vw,3.25rem);letter-spacing:-.04em;margin:0 0 8px;overflow-wrap:break-word}
+.subtitle{margin:0;color:var(--muted);font-size:.88rem}
+.timeline-heading{font-size:.83rem;letter-spacing:.1em;text-transform:uppercase;margin:23px 0 13px;border-top:1px solid var(--line);padding-top:16px}
+.timeline{list-style:none;padding:0 0 0 17px;margin:0 0 0 4px;border-left:1px solid #b6c1ab}
+.timeline li{position:relative;padding-bottom:15px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-22px;top:6px;background:#647a55;border:2px solid var(--paper);width:9px;height:9px;border-radius:50%}
+.timeline time{color:var(--rust);letter-spacing:.085em}
+.event-title{font-size:1.2rem;margin:2px 0 4px}
+.event-text{margin:0;font-size:.95rem;line-height:1.5}
+.story-film{margin:18px 0 0}
+.story-film[hidden],.film-play[hidden],.film-error[hidden]{display:none}
+.film-frame{position:relative;overflow:hidden;border:1px solid #b6bca9;border-radius:4px;background:#21372f;aspect-ratio:16/9}
+.film-frame video{display:block;width:100%;height:100%;object-fit:contain}
+.film-play{position:absolute;inset:auto auto 12px 12px;min-height:44px;background:var(--paper);border:1px solid #d5dac8;border-radius:4px;font-size:.88rem;font-weight:750;padding:8px 12px;box-shadow:0 2px 6px #15251c60}
+.film-play:hover{background:#e8eddc}
+.film-play span{margin-right:5px;font-size:.77em}
+.film-caption,.film-error{color:var(--muted);font-size:.84rem;margin:6px 0 0}
+.story-note{background:#eeeee3;border-left:2px solid #9a6a4e;padding:9px 11px;margin:17px 0 0;color:#415345;font-size:.84rem}
+.sources{border-top:1px solid var(--line);margin-top:19px;padding-top:12px}
+.sources h3{margin:0 0 5px;font-size:.83rem;letter-spacing:.1em;text-transform:uppercase}
+.sources a{display:block;width:fit-content;font-size:.86rem;padding:3px 0}
+.footer{font-size:.81rem;color:var(--muted);margin:12px 0 0}
+@media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr) minmax(310px,.95fr)}.masthead{align-items:start;flex-direction:column}.intro{max-width:none}}
+@media(max-width:680px){main{padding-top:14px}.layout{grid-template-columns:1fr}.story{border-left:0;border-top:1px solid var(--line);scroll-margin-top:12px}.map{min-height:420px}.marker[data-id=kasna] .marker-label{left:50%;top:calc(50% + 13px);transform:translateX(-50%)}.masthead{padding:18px 17px}.stops button{padding-inline:9px}.map-foot{padding-inline:6px}.story{min-height:0}}
+@media(prefers-reduced-motion:no-preference){.stops button,.map-tools button{transition:background .15s ease}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div><p class="kicker" data-text="atlas">Historický atlas</p><h1>Olešnice v Orlických horách</h1></div>
+  <div class="masthead-side">
+    <label class="language-picker"><span data-text="language">Jazyk</span>
+      <select id="language">
+        <option value="cs" lang="cs">Čeština</option>
+        <option value="en" lang="en">English</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="pl" lang="pl">Polski</option>
+      </select>
+    </label>
+    <p class="intro" data-text="intro">Vyberte místo na mapě a otevřete jeho příběh v kronice.</p>
+  </div>
+</header>
+<main>
+  <details class="stop-index" id="stop-index">
+    <summary><span class="stop-index-label" data-text="all">Všechny zastávky</span> <span id="stop-total"></span></summary>
+    <div class="stop-search"><label for="stop-search" data-text="find">Najít místo</label><input id="stop-search" type="search" autocomplete="off"><output id="stop-count" aria-live="polite"></output></div>
+    <nav class="stops" id="stops" aria-label="Zastávky historického atlasu" data-label="stops"></nav>
+  </details>
+  <div class="layout">
+    <section class="map" id="map" aria-label="Interaktivní mapa Olešnice a okolí" data-label="map" tabindex="0">
+      <canvas id="canvas" aria-hidden="true"></canvas>
+      <div class="markers" id="markers"></div>
+      <section id="cluster-panel" class="cluster-panel" aria-labelledby="cluster-heading" hidden>
+        <h3 id="cluster-heading" tabindex="-1" data-text="cluster">Zastávky na tomto místě</h3>
+        <button type="button" class="cluster-close" aria-label="Zavřít výběr zastávek" data-label="closeCluster">×</button>
+        <div class="cluster-items"></div>
+      </section>
+      <div class="north" aria-label="Sever je nahoře" data-label="north"><b data-text="northLetter">S</b><span aria-hidden="true">▲</span></div>
+      <div class="map-tools" aria-label="Ovládání mapy" data-label="tools">
+        <button type="button" id="zoom-in" aria-label="Přiblížit" data-label="zoomIn" title="Přiblížit">+</button>
+        <button type="button" id="zoom-out" aria-label="Oddálit" data-label="zoomOut" title="Oddálit">−</button>
+        <button type="button" id="reset" aria-label="Zobrazit všechny zastávky" data-label="reset" title="Zobrazit všechny zastávky">⌂</button>
+      </div>
+      <div class="map-foot">
+        <div class="scale"><span class="scale-line" id="scale-line"></span><span id="scale-label"></span></div>
+        <div class="map-meta"><div class="area-key"><i aria-hidden="true"></i><span data-text="area">Přibližná oblast</span></div><a class="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+      </div>
+    </section>
+    <article class="story" id="story" aria-labelledby="story-title">
+      <p class="eyebrow" data-text="story">Příběh místa</p>
+      <h2 tabindex="-1" id="story-title"></h2>
+      <p class="subtitle" id="story-subtitle"></p>
+      <div id="story-films"></div>
+      <h3 class="timeline-heading" data-text="timeline">Časová osa</h3>
+      <ol class="timeline" id="timeline"></ol>
+      <p class="story-note" id="story-note"></p>
+      <div class="sources"><h3 data-text="sources">Prameny</h3><div id="sources"></div></div>
+    </article>
+  </div>
+  <p class="footer" data-text="footer">Podklad z OpenStreetMap zobrazuje současnou krajinu. Příběhy vycházejí z knihy <i>Historie městečka Olešnice</i> od Jaroslavy Lemfeldové.</p>
+</main>
+<template id="story-film-template">
+  <figure class="story-film" hidden>
+        <div class="film-frame">
+          <video playsinline preload="none"></video>
+          <button type="button" class="film-play"><span aria-hidden="true">▶</span> Přehrát animaci</button>
+        </div>
+        <figcaption class="film-caption"></figcaption>
+        <p class="film-error" role="status" hidden>Animaci se nepodařilo přehrát. Zkuste přehrávání znovu.</p>
+      </figure>
+</template>
+<script id="film-kasna-poster" type="text/plain">__KASNA_POSTER__</script>
+<script id="film-kasna-data" type="text/plain">__KASNA_FILM__</script>
+<script id="film-kostel-poster" type="text/plain">__KOSTEL_POSTER__</script>
+<script id="film-kostel-data" type="text/plain">__KOSTEL_FILM__</script>
+<script id="film-vrchmezi-poster" type="text/plain">__VRCHMEZI_POSTER__</script>
+<script id="film-vrchmezi-data" type="text/plain">__VRCHMEZI_FILM__</script>
+<script id="film-betlem-poster" type="text/plain">__BETLEM_POSTER__</script>
+<script id="film-betlem-data" type="text/plain">__BETLEM_FILM__</script>
+<script id="locales-data" type="application/json">__LOCALES__</script>
+<script id="places-data" type="application/json">__PLACES__</script>
+<script id="map-data" type="application/json">
+__MAP_DATA__
+</script>
+<script>
+'use strict';
+const pdf = 'https://www.olesnice.net/e_download.php?file=data/editor/109cs_1.pdf&original=kronika.pdf#page=';
+const stops = [
+  {
+    id: 'kasna', short: 'Náměstí a kašna', title: 'Náměstí a kašna', subtitle: 'Od kamenné kašny k památníku padlých',
+    film: { title: 'Tři podoby kašny', caption: 'Tři podoby kašny · 12 s · Stylizovaná podoba podle historických pramenů' },
+    events: [
+      ['1819','Kamenná kašna','Uprostřed náměstí vznikla kamenná kašna.'],
+      ['26. srpna 1925','Pomník padlým','V obnovené kašně odhalili dílo sochaře Emila Schwantnera. Sousoší znázorňovalo vojáky v objetí smrti. Na čtyřech měděných deskách byla jména padlých.'],
+      ['Po druhé světové válce','Prázdný podstavec','Po odstranění sochy a pamětních desek zůstal v kašně žulový podstavec.']
+    ],
+    note: 'Prameny uvádějí různé datum odstranění pomníku. Lemfeldová píše 28. října 1946, novější práce uvádí říjen 1945.',
+    sources: [['Kronika, s. 59 · Kašna a pomník', pdf + 58], ['Srovnávací práce, s. 55–56','https://dspace.cuni.cz/bitstream/handle/20.500.11956/206975/120532048.pdf?isAllowed=y&sequence=1#page=56']]
+  },
+  {
+    id: 'kostel', short: 'Kostel', title: 'Kostel sv. Máří Magdalény', subtitle: 'Velký požár a obnova kostela',
+    film: { title: 'Požár a obnova kostela', caption: 'Požár a obnova kostela · 12 s · Papírová scéna podle kroniky' },
+    events: [
+      ['1832','Kryté schody','Podle chronologického přehledu kroniky postavili nové kryté schody ke kostelu.'],
+      ['21. října 1861','Požár náměstí','Oheň vypukl ve stodole Josefa Šrůtka poblíž školy. Vítr ho roznesl na náměstí. Vyhořel i kostel a kamenná fara požár přečkala.'],
+      ['1863','Obnova kostela','Podle Lemfeldové byl poničený kostel opraven včetně vnitřního vybavení.']
+    ],
+    note: 'V kronice je u vyprávění o požáru také plánek náměstí.',
+    sources: [['Kronika, s. 41 · Požár v Olešnici', pdf + 40], ['Kronika, s. 93 · Schody a obnova', pdf + 92]]
+  },
+  {
+    id: 'u-svatych', short: 'U svatých', title: 'U svatých', subtitle: 'Zelené údolí u Olešenky',
+    events: [
+      ['1722','Svatý Josef u vody','Kronika zaznamenává sochu svatého Josefa při Olešence s letopočtem 1722.'],
+      ['1726','Druhá socha přes cestu','Na protější straně silnice stála Bolestná Panna Marie s Kristem na klíně. Podle Lemfeldové obě sochy zaplatil hospodář Bedřich Klimeš na památku narození svých synů.'],
+      ['1902','Hostinec v Zeleném údolí','Oskar Migula postavil v lokalitě U svatých hostinec V zeleném údolí. Později k němu přibyl taneční sál.']
+    ],
+    note: 'Šrafování označuje přibližnou oblast kolem místního názvu U svatých. Polohy jednotlivých soch zatím nemáme ověřené.',
+    sources: [['Kronika, s. 60 · Dvě sochy v údolí', pdf + 59], ['Kronika, s. 34 · Hostinec', pdf + 33]]
+  },
+  {
+    id: 'betlem', short: 'Utzův betlém', markerLabel: 'Betlém', title: 'Utzův mechanický betlém',
+    subtitle: 'Na radnici na náměstí',
+    film: { title: 'Kráčející daráci', caption: 'Kráčející daráci · 8 s · Papírová scéna inspirovaná Utzovým betlémem' },
+    events: [
+      ['První polovina 20. století','Figurky, které kráčejí','Josef Utz, tkadlec a řezbář z Horní Olešnice, sestrojil průvod postav nesoucích dary. Pohyb vozíku se přenášel na nohy figurky. Postavy hýbaly také rukama a hlavou.'],
+      ['1944','Nedokončený betlém','Utz zemřel po úrazu při práci se dřevem. Jesličky a dva proudy kráčejících postav už fungovaly. Další části zůstaly rozpracované.'],
+      ['30. dubna 2000','Návrat na náměstí','Znovu sestavený betlém se při olešnickém majálesu otevřel návštěvníkům na radnici.'],
+      ['2014–2016','Restaurování','Betlém restauroval Kamil Andres z Třebechovic. Při opravách vznikla dokumentace mechanismu.']
+    ],
+    note: '',
+    sources: [['Kronika, s. 78 · Josef Utz a jeho betlém', pdf + 77], ['Obec Olešnice · Příběh betléma a mechanismus','https://www.olesnice.net/infocentrum/betlem/']]
+  }
+];
+stops.push(...JSON.parse(document.querySelector('#places-data').textContent));
+const locales = JSON.parse(document.querySelector('#locales-data').textContent);
+const languagePicker = document.querySelector('#language');
+let lang = 'cs';
+const ui = () => locales[lang];
+
+function localStop(stop) {
+  const translation = ui().places?.[stop.id];
+  if (!translation) return stop;
+  const {title, subtitle, markerLabel, events, note, sources} = translation;
+  return { ...stop, title, short:markerLabel ?? title, subtitle, markerLabel:markerLabel ?? title, events, note,
+    sources:stop.sources.map(([, url], index) => [sources[index], url])
+  };
+}
+
+const data = JSON.parse(document.querySelector('#map-data').textContent);
+const map = document.querySelector('#map');
+const canvas = document.querySelector('#canvas');
+const ctx = canvas.getContext('2d');
+const markers = document.querySelector('#markers');
+const nav = document.querySelector('#stops');
+const storyTitle = document.querySelector('#story-title');
+const timeline = document.querySelector('#timeline');
+const sources = document.querySelector('#sources');
+const filmTemplate = document.querySelector('#story-film-template');
+const filmContainer = document.querySelector('#story-films');
+const films = new Map();
+for (const stop of stops.filter(stop => stop.film)) {
+  const figure = filmTemplate.content.firstElementChild.cloneNode(true);
+  const video = figure.querySelector('video');
+  const play = figure.querySelector('.film-play');
+  const error = figure.querySelector('.film-error');
+  figure.dataset.stop = stop.id;
+  const captions = new Map();
+  for (const [code, locale] of Object.entries(locales)) {
+    const cues = locale.films?.[stop.id]?.[2];
+    if (!cues?.length || typeof VTTCue !== 'function') continue;
+    const label = languagePicker.querySelector('option[value="' + code + '"]').textContent;
+    const track = video.addTextTrack('subtitles', label, code);
+    for (const [start, end, text] of cues) track.addCue(new VTTCue(start, end, text));
+    captions.set(code, track);
+  }
+  video.poster = 'data:image/jpeg;base64,' + document.querySelector('#film-' + stop.id + '-poster').textContent.trim();
+  play.addEventListener('click', async () => {
+    play.disabled = true;
+    error.hidden = true;
+    if (!video.getAttribute('src')) {
+      video.src = 'data:video/mp4;base64,' + document.querySelector('#film-' + stop.id + '-data').textContent.trim();
+    }
+    try {
+      await video.play();
+      if (figure.hidden) {
+        video.pause();
+      } else {
+        const restoreFocus = document.activeElement === play || document.activeElement === document.body;
+        play.hidden = true;
+        video.controls = true;
+        if (restoreFocus) video.focus();
+      }
+    } catch {
+      video.removeAttribute('src');
+      video.load();
+      error.hidden = false;
+    } finally {
+      play.disabled = false;
+    }
+  });
+  filmContainer.append(figure);
+  films.set(stop.id, {figure, video, play, error, captions});
+}
+const mapButtons = new Map();
+const navButtons = new Map();
+const clusterButtons = new Map();
+const clusterPanel = document.querySelector('#cluster-panel');
+const clusterItems = clusterPanel.querySelector('.cluster-items');
+const stopSearch = document.querySelector('#stop-search');
+const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku']);
+let lastCluster = null;
+
+function closeCluster(restoreFocus = false) {
+  clusterPanel.hidden = true;
+  if (restoreFocus && lastCluster?.isConnected) lastCluster.focus();
+}
+clusterPanel.querySelector('.cluster-close').onclick = () => closeCluster(true);
+clusterPanel.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeCluster(true);
+});
+const areaRadius = 215;
+const bounds = {left:-4550, right:4850, top:-2900, bottom:3700};
+let selected = 'kasna';
+let width = 0;
+let height = 0;
+let pixelRatio = 1;
+let center = [0,0];
+let scale = .32;
+let minScale = .2;
+let initial = true;
+let drag = null;
+
+function addText(parent, tag, className, value) {
+  const element = document.createElement(tag);
+  element.className = className;
+  element.textContent = value;
+  parent.append(element);
+  return element;
+}
+function selectStop(id, { user = false, focus = false } = {}) {
+  const original = stops.find((item) => item.id === id);
+  if (!original) return;
+  const stop = localStop(original);
+  selected = id;
+  closeCluster();
+  storyTitle.textContent = stop.title;
+  document.querySelector('#story-subtitle').textContent = stop.subtitle;
+  const note = document.querySelector('#story-note');
+  note.textContent = stop.note;
+  note.hidden = !stop.note;
+  for (const [stopId, {figure, video}] of films) {
+    figure.hidden = stopId !== id;
+    if (figure.hidden) video.pause();
+  }
+  timeline.replaceChildren();
+  sources.replaceChildren();
+  for (const [date, title, description] of stop.events) {
+    const entry = document.createElement('li');
+    timeline.append(entry);
+    addText(entry, 'time', '', date);
+    addText(entry, 'h4', 'event-title', title);
+    addText(entry, 'p', 'event-text', description);
+  }
+  for (const [label, url] of stop.sources) {
+    const link = addText(sources, 'a', '', label);
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener';
+  }
+  for (const item of stops) {
+    const pressed = String(item.id === id);
+    mapButtons.get(item.id).setAttribute('aria-pressed', pressed);
+    navButtons.get(item.id).setAttribute('aria-pressed', pressed);
+  }
+  if (user) {
+    writeAddress(id, lang);
+    const position = project(data.anchors[id]);
+    if (position[0] < 65 || position[0] > width - 65 || position[1] < 75 || position[1] > height - 38) {
+      center = [...data.anchors[id]];
+    }
+    if (focus || matchMedia('(max-width:680px)').matches) storyTitle.focus();
+  }
+  draw();
+}
+for (const stop of stops) {
+  const navButton = document.createElement('button');
+  navButton.type = 'button';
+  navButton.setAttribute('aria-controls', 'story');
+  addText(navButton, 'span', 'dot' + (stop.id === 'u-svatych' ? ' area' : ''), '').setAttribute('aria-hidden', 'true');
+  addText(navButton, 'span', 'nav-title', stop.short);
+  nav.append(navButton);
+  navButtons.set(stop.id, navButton);
+  const marker = document.createElement('button');
+  marker.type = 'button';
+  marker.className = 'marker';
+  marker.dataset.id = stop.id;
+  if (approximateStops.has(stop.id)) marker.dataset.approximate = '';
+  marker.setAttribute('aria-controls', 'story');
+  marker.setAttribute('aria-label', stop.title + (approximateStops.has(stop.id) ? ', přibližná poloha' : ''));
+  addText(marker, 'span', 'marker-label', stop.markerLabel ?? (stop.id === 'kasna' ? 'Kašna' : stop.short));
+  markers.append(marker);
+  mapButtons.set(stop.id, marker);
+  for (const button of [navButton, marker]) {
+    button.addEventListener('click', (event) => selectStop(stop.id, { user: true, focus: event.detail === 0 }));
+  }
+}
+function searchable(value) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ł/g, 'l');
+}
+document.querySelector('#stop-total').textContent = '(' + stops.length + ')';
+stopSearch.addEventListener('input', filterStops);
+function filterStops() {
+  const query = searchable(stopSearch.value.trim());
+  let matches = 0;
+  for (const stop of stops) {
+    const current = localStop(stop);
+    const found = searchable([current.title, current.subtitle, stop.title, stop.subtitle].join(' ')).includes(query);
+    navButtons.get(stop.id).hidden = !found;
+    if (found) matches++;
+  }
+  document.querySelector('#stop-count').textContent = query
+    ? ui().count.replace('{found}', matches).replace('{total}', stops.length) : '';
+}
+function project([x,y]) {
+  return [(x - center[0]) * scale + width / 2, (y - center[1]) * scale + height / 2];
+}
+function constrain() {
+  center[0] = Math.max(bounds.left, Math.min(bounds.right, center[0]));
+  center[1] = Math.max(bounds.top, Math.min(bounds.bottom, center[1]));
+}
+function resetMap() {
+  const points = Object.values(data.anchors);
+  const xs = points.map(p => p[0]);
+  const ys = points.map(p => p[1]);
+  center = [(Math.min(...xs) + Math.max(...xs)) / 2,
+            (Math.min(...ys) + Math.max(...ys)) / 2];
+  scale = Math.min((width - 100) / (Math.max(...xs) - Math.min(...xs)),
+                   (height - 145) / (Math.max(...ys) - Math.min(...ys)), .4);
+  constrain();
+  draw();
+}
+function zoom(factor, x = width / 2, y = height / 2) {
+  const next = Math.max(minScale, Math.min(3.1, scale * factor));
+  center[0] += (x - width / 2) * (1 / scale - 1 / next);
+  center[1] += (y - height / 2) * (1 / scale - 1 / next);
+  scale = next;
+  constrain();
+  draw();
+}
+function path(rings, closed) {
+  ctx.beginPath();
+  for (const ring of rings) {
+    for (let i = 0; i < ring.length; i++) {
+      const [x,y] = project(ring[i]);
+      if (i === 0) ctx.moveTo(x,y);
+      else ctx.lineTo(x,y);
+    }
+    if (closed) ctx.closePath();
+  }
+}
+function areas(key, fill, stroke) {
+  ctx.fillStyle = fill;
+  if (stroke) {
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = .55;
+  }
+  for (const rings of data.layers[key]) {
+    path(rings, true);
+    ctx.fill('evenodd');
+    if (stroke) ctx.stroke();
+  }
+}
+function lines(key, color, size, dash = []) {
+  ctx.strokeStyle = color;
+  ctx.lineWidth = size;
+  ctx.setLineDash(dash);
+  for (const rings of data.layers[key]) {
+    path(rings, false);
+    ctx.stroke();
+  }
+  ctx.setLineDash([]);
+}
+function drawArea() {
+  const [x,y] = project(data.anchors['u-svatych']);
+  const radius = Math.max(areaRadius * scale, 26);
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(x,y,radius,0,Math.PI * 2);
+  ctx.fillStyle = '#bf813e36';
+  ctx.fill();
+  ctx.clip();
+  ctx.strokeStyle = '#98604455';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  for (let offset = -radius * 2; offset < radius * 2; offset += 7) {
+    ctx.moveTo(x + offset, y + radius);
+    ctx.lineTo(x + offset + radius * 2, y - radius);
+  }
+  ctx.stroke();
+  ctx.restore();
+  ctx.beginPath();
+  ctx.arc(x,y,radius,0,Math.PI * 2);
+  ctx.strokeStyle = '#8b492f';
+  ctx.lineWidth = selected === 'u-svatych' ? 2.5 : 1.5;
+  ctx.setLineDash([5,4]);
+  ctx.stroke();
+  ctx.setLineDash([]);
+}
+function drawLabels() {
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  for (const [name, position, type] of data.labels) {
+    if (width < 550 && ['place','country'].includes(type)) continue;
+    const [x,y] = project(position);
+    const town = type === 'town';
+    const river = type === 'river';
+    ctx.font = town ? 'bold 16px Georgia' : river ? 'italic 14px Georgia' : '600 12px system-ui';
+    ctx.strokeStyle = '#eeeddd';
+    ctx.lineWidth = 3.5;
+    const compactTown = town && width < 550;
+    const label = compactTown ? 'Olešnice' : type === 'country' ? ui().country : name;
+    const labelX = town ? Math.max(50, Math.min(width - (compactTown ? 45 : 118), x)) : x;
+    const labelY = y + (compactTown ? 57 : town ? 37 : river ? 10 : 0);
+    ctx.strokeText(label, labelX, labelY);
+    ctx.fillStyle = river ? '#355d61' : '#43544a';
+    ctx.fillText(label, labelX, labelY);
+  }
+}
+function draw() {
+  if (!width || !height || !ctx) return;
+  ctx.setTransform(pixelRatio,0,0,pixelRatio,0,0);
+  ctx.fillStyle = '#ebe9d8';
+  ctx.fillRect(0,0,width,height);
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  areas('meadow', '#e0e6ca');
+  areas('woods', '#b9c9a6', '#9eb38b');
+  areas('waterArea', '#a8c9cd');
+  lines('trail', '#a9a887', scale > .48 ? 1 : .65, [3,3]);
+  lines('stream', '#76a3aa', scale > .55 ? 1.8 : 1.25);
+  lines('border', '#7c796f', 1.35, [6,4]);
+  lines('street', '#beb89f', 2.7);
+  lines('street', '#f7f3e5', 1.5);
+  lines('road', '#a59b7e', 4.5);
+  lines('road', '#fff8e6', 3.1);
+  areas('buildings','#8b8b79');
+  drawArea();
+  drawLabels();
+  drawMarkers();
+  const meters = [20,50,100,200,500,1000,2000].find(value => value * scale >= 45) ?? 2000;
+  document.querySelector('#scale-line').style.width = (meters * scale) + 'px';
+  document.querySelector('#scale-label').textContent = meters >= 1000 ? meters/1000 + ' km' : meters + ' m';
+}
+function drawMarkers() {
+  const groups = [];
+  for (const [id, button] of mapButtons) {
+    const [x,y] = project(data.anchors[id]);
+    button.hidden = x < 12 || x > width - 12 || y < 12 || y > height - 12;
+    if (button.hidden) continue;
+    button.style.left = x + 'px';
+    button.style.top = y + 'px';
+    button.dataset.side = x > width * .63 ? 'left' : 'right';
+    if (id === 'u-svatych') continue;
+    const group = groups.find(item => Math.hypot(item.x - x, item.y - y) < 44);
+    if (group) group.ids.push(id);
+    else groups.push({x,y,ids:[id]});
+  }
+  const visibleClusters = new Set();
+  for (const {x,y,ids} of groups) {
+    if (ids.length < 2) continue;
+    const key = ids.join(' ');
+    visibleClusters.add(key);
+    for (const id of ids) mapButtons.get(id).hidden = true;
+    let button = clusterButtons.get(key);
+    if (!button) {
+      button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'cluster-button';
+      button.textContent = ids.length;
+        button.setAttribute('aria-controls', 'cluster-panel');
+      button.addEventListener('click', () => {
+        clusterItems.replaceChildren();
+        for (const id of ids) {
+          const item = addText(clusterItems, 'button', '', localStop(stops.find(stop => stop.id === id)).title);
+          item.type = 'button';
+          item.addEventListener('click', () => selectStop(id, {user:true, focus:true}));
+        }
+        lastCluster = button;
+        clusterPanel.hidden = false;
+        document.querySelector('#cluster-heading').focus();
+      });
+      markers.append(button);
+      clusterButtons.set(key, button);
+    }
+    button.style.left = x + 'px';
+    button.style.top = y + 'px';
+    button.classList.toggle('has-selected', ids.includes(selected));
+    button.setAttribute('aria-label', ui().openCluster + ' (' + ids.length + ')');
+  }
+  for (const [key, button] of clusterButtons) {
+    if (visibleClusters.has(key)) continue;
+    if (lastCluster === button && !clusterPanel.hidden) closeCluster();
+    button.remove();
+    clusterButtons.delete(key);
+  }
+}
+function resize() {
+  const priorWidth = width;
+  width = map.clientWidth;
+  height = map.clientHeight;
+  pixelRatio = Math.min(devicePixelRatio || 1, 2);
+  canvas.width = Math.round(width * pixelRatio);
+  canvas.height = Math.round(height * pixelRatio);
+  minScale = Math.min(width / 11200, height / 6800);
+  if (initial) {
+    initial = false;
+    resetMap();
+  } else {
+    scale = Math.max(minScale, Math.min(3.1, scale * width / priorWidth));
+    draw();
+  }
+}
+document.querySelector('#zoom-in').onclick = () => zoom(1.45);
+document.querySelector('#zoom-out').onclick = () => zoom(1 / 1.45);
+document.querySelector('#reset').onclick = resetMap;
+map.addEventListener('wheel', (event) => {
+  if (!event.ctrlKey && document.activeElement !== map) return;
+  event.preventDefault();
+  const rect = map.getBoundingClientRect();
+  zoom(Math.exp(-Math.max(-110,Math.min(110,event.deltaY)) * .004),event.clientX - rect.left,event.clientY - rect.top);
+}, { passive:false });
+map.addEventListener('pointerdown', (event) => {
+  if (!event.isPrimary || event.button !== 0 || event.target.closest('button,a,.cluster-panel')) return;
+  closeCluster();
+  drag = { id:event.pointerId, x:event.clientX, y:event.clientY, center:[...center] };
+  map.setPointerCapture(event.pointerId);
+  map.classList.add('is-dragging');
+});
+map.addEventListener('pointermove', (event) => {
+  if (!drag || drag.id !== event.pointerId) return;
+  center = [drag.center[0] - (event.clientX - drag.x) / scale, drag.center[1] - (event.clientY - drag.y) / scale];
+  constrain();
+  draw();
+});
+for (const type of ['pointerup','pointercancel','lostpointercapture']) {
+  map.addEventListener(type, (event) => {
+    if (!drag || drag.id !== event.pointerId) return;
+    const withinTapDistance = Math.hypot(event.clientX - drag.x, event.clientY - drag.y) < 6;
+    if (type === 'pointerup' && withinTapDistance) {
+      const [x,y] = project(data.anchors['u-svatych']);
+      const rect = map.getBoundingClientRect();
+      if (Math.hypot(event.clientX - rect.left - x, event.clientY - rect.top - y) <= Math.max(areaRadius * scale, 26)) {
+        selectStop('u-svatych', { user:true });
+      }
+    }
+    drag = null;
+    map.classList.remove('is-dragging');
+  });
+}
+map.addEventListener('keydown', (event) => {
+  if (event.target !== map) return;
+  const directions = {ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};
+  const direction = directions[event.key];
+  if (direction) {
+    event.preventDefault();
+    center = center.map((value, i) => value + direction[i] * 60 / scale);
+    constrain();
+    draw();
+  } else if (['+','=','-','Home'].includes(event.key)) {
+    event.preventDefault();
+    if (event.key === 'Home') resetMap();
+    else zoom(event.key === '-' ? 1 / 1.45 : 1.45);
+  }
+});
+function writeAddress(id, code) {
+  const hash = '#' + id + (code === 'cs' ? '' : '&lang=' + code);
+  if (location.hash === hash) return;
+  try { history.pushState(null, '', hash); }
+  catch { location.hash = hash; }
+}
+
+function applyLanguage(code) {
+  lang = Object.hasOwn(locales, code) ? code : 'cs';
+  const words = ui();
+  languagePicker.value = lang;
+  document.documentElement.lang = lang;
+  document.title = 'Olešnice v Orlických horách | ' + words.atlas;
+  document.querySelector('meta[name=description]').content = words.map + ' · ' + words.intro;
+  for (const element of document.querySelectorAll('[data-text]')) {
+    element.textContent = words[element.dataset.text];
+  }
+  for (const element of document.querySelectorAll('[data-label]')) {
+    const text = words[element.dataset.label];
+    element.setAttribute('aria-label', text);
+    if (element.hasAttribute('title')) element.title = text;
+  }
+  for (const stop of stops) {
+    const current = localStop(stop);
+    navButtons.get(stop.id).querySelector('.nav-title').textContent = current.short;
+    const marker = mapButtons.get(stop.id);
+    marker.querySelector('.marker-label').textContent =
+      current.markerLabel ?? (stop.id === 'kasna' ? 'Kašna' : current.short);
+    marker.setAttribute('aria-label', current.title + (approximateStops.has(stop.id) ? ', ' + words.approximate : ''));
+  }
+  for (const [id, {figure, video, play, error, captions}] of films) {
+    const [title, caption] = words.films?.[id] ?? [stops.find(stop => stop.id === id).film.title, stops.find(stop => stop.id === id).film.caption];
+    video.setAttribute('aria-label', words.video + ' · ' + title);
+    figure.querySelector('figcaption').textContent = caption;
+    play.lastChild.textContent = ' ' + words.play;
+    error.textContent = words.error;
+    for (const [code, track] of captions) track.mode = code === lang ? 'showing' : 'disabled';
+  }
+  filterStops();
+}
+
+function selectFromUrl() {
+  const [id, code = 'cs'] = location.hash.slice(1).split('&lang=');
+  if (lang !== code || !document.documentElement.hasAttribute('data-localized')) {
+    applyLanguage(code);
+    document.documentElement.dataset.localized = '';
+  }
+  selectStop(stops.some(stop => stop.id === id) ? id : 'kasna');
+}
+new ResizeObserver(resize).observe(map);
+window.addEventListener('hashchange', selectFromUrl);
+languagePicker.addEventListener('change', () => {
+  applyLanguage(languagePicker.value);
+  writeAddress(selected, lang);
+  selectStop(selected);
+});
+selectFromUrl();
+</script>
+</body>
+</html>

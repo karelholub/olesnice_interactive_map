@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Kráčející daráci</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#d49e57}
+#nativity{width:100%;height:100%;position:relative;overflow:hidden;background:#d49e57 url('./stage.jpg') center/cover no-repeat}
+.carriage{position:absolute;left:var(--left);top:var(--top);width:var(--width);height:var(--height)}
+.foot-shadow{position:absolute;bottom:-4px;left:5%;width:92%;height:12px;border-radius:50%;background:#74502762;filter:blur(4px)}
+.puppet,.paper{position:absolute;inset:0}
+.paper{background:var(--asset) left top/100% 100% no-repeat}
+.man{--left:238px;--top:233px;--width:86px;--height:204px;--asset:url('./man.png')}
+.man .body{clip-path:polygon(0 0,100% 0,100% 76%,0 76%)}
+.man .back{clip-path:polygon(0 69%,49% 69%,49% 100%,0 100%);transform-origin:32% 75%}
+.man .front{clip-path:polygon(48% 69%,100% 69%,100% 100%,48% 100%);transform-origin:62% 75%}
+.woman{--left:104px;--top:245px;--width:93px;--height:192px;--asset:url('./woman.png')}
+.woman .body{clip-path:polygon(0 0,100% 0,100% 90%,0 90%)}
+.woman .back{clip-path:polygon(0 85%,50% 85%,50% 100%,0 100%);transform-origin:25% 88%}
+.woman .front{clip-path:polygon(50% 85%,100% 85%,100% 100%,50% 100%);transform-origin:69% 88%}
+.sheep{--left:13px;--top:345px;--width:99px;--height:94px;--asset:url('./sheep.png')}
+.sheep .body{clip-path:polygon(0 0,100% 0,100% 77%,0 77%)}
+.sheep .back{clip-path:polygon(0 67%,45% 67%,45% 100%,0 100%);transform-origin:19% 73%}
+.sheep .front{clip-path:polygon(45% 67%,100% 67%,100% 100%,45% 100%);transform-origin:67% 73%}
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div id="nativity" data-composition-id="nativity" data-start="0" data-width="960" data-height="540" data-duration="8" data-fps="24">
+  <div class="carriage man"><div class="foot-shadow"></div><div class="puppet"><div class="paper back"></div><div class="paper front"></div><div class="paper body"></div></div></div>
+  <div class="carriage woman"><div class="foot-shadow"></div><div class="puppet"><div class="paper back"></div><div class="paper front"></div><div class="paper body"></div></div></div>
+  <div class="carriage sheep"><div class="foot-shadow"></div><div class="puppet"><div class="paper back"></div><div class="paper front"></div><div class="paper body"></div></div></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+const walkers = [
+  { selector: '.man', start: .5, distance: 351, duration: 5.6, swing: 12, phase: 0 },
+  { selector: '.woman', start: .78, distance: 350, duration: 5.55, swing: 19, phase: .2 },
+  { selector: '.sheep', start: 1.04, distance: 306, duration: 5.44, swing: 15, phase: .48 }
+];
+const poses = [0,.62,1,.62,0,-.62,-1,-.62];
+for (const walker of walkers) {
+  const carriage = document.querySelector(walker.selector);
+  const puppet = carriage.querySelector('.puppet');
+  const front = puppet.querySelector('.front');
+  const back = puppet.querySelector('.back');
+  const clock = { seconds: 0 };
+  const maxSteps = Math.round(walker.duration * 9);
+  timeline.to(clock, {
+    seconds: walker.duration,
+    duration: walker.duration,
+    ease: 'none',
+    onUpdate() {
+      const t = Math.floor(clock.seconds * 9 + .001);
+      const step = Math.min(t, maxSteps);
+      const progress = Math.min(1, step / (maxSteps - 1));
+      const envelope = Math.min(1, step / 3, Math.max(0, (maxSteps - step - 1) / 4));
+      const swing = poses[(step + Math.round(walker.phase * 8)) % 8] * envelope;
+      const hip = (step % 4 === 2 ? -3.4 : step % 4 === 1 ? -2.2 : -1) * envelope;
+      const lean = swing * 2.4;
+      carriage.style.transform = 'translateX(' + (progress * walker.distance) + 'px)';
+      puppet.style.transform = 'translateY(' + hip + 'px) rotate(' + lean + 'deg)';
+      front.style.transform = 'rotate(' + (swing * walker.swing) + 'deg)';
+      back.style.transform = 'rotate(' + (-swing * walker.swing) + 'deg)';
+    }
+  }, walker.start);
+}
+timeline.to('.man .puppet', { rotation: 6, duration: .32, ease:'steps(3)', transformOrigin: '50% 82%' }, 6.62);
+timeline.to('.man .puppet', { rotation: 0, duration: .37, ease:'steps(4)' }, 7.24);
+window.__timelines = window.__timelines || {};
+window.__timelines.nativity = timeline;
+</script>
+</body>
+</html>

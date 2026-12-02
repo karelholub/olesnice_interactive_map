@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Požár a obnova kostela</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#36514d}
+#church{width:100%;height:100%;position:relative;overflow:hidden}
+.scenery,.fire-tone,.aftermath,.renewal,.fire-scene{position:absolute;inset:0}
+.scenery,.aftermath,.renewal{background:url('./stage.jpg') center/960px 540px no-repeat}
+.fire-tone{background:#57281c;mix-blend-mode:multiply;opacity:0}
+.aftermath{filter:grayscale(.83) brightness(.53);mask-image:radial-gradient(ellipse 308px 259px at 398px 259px,#000 45%,transparent 98%);opacity:0}
+.renewal{clip-path:inset(85% 0 0);opacity:0;filter:saturate(1.04) brightness(1.05)}
+.fire-scene,.smoke,.rectory-arrow,.rectory-dot,#rectory,#restored{opacity:0}
+.flame{position:absolute;object-fit:contain;object-position:center bottom;transform-origin:50% 100%;filter:drop-shadow(2px 3px 1px #57261677)}
+.flame-one{width:222px;height:143px;left:273px;top:101px}
+.flame-two{width:198px;height:148px;left:431px;top:130px}
+.flame-three{width:125px;height:85px;left:-13px;top:258px}
+.smoke{position:absolute;background:linear-gradient(24deg,#484741,#737369 65%,#7b7a71);clip-path:polygon(0 53%,9% 34%,19% 34%,24% 17%,38% 20%,49% 2%,65% 3%,72% 21%,87% 14%,99% 38%,96% 60%,81% 75%,67% 72%,54% 92%,37% 81%,29% 92%,15% 80%,5% 72%);box-shadow:inset 0 -12px 0 #34353155}
+.smoke-one{left:343px;top:120px;width:248px;height:108px}
+.smoke-two{left:451px;top:68px;width:248px;height:111px}
+.smoke-three{left:62px;top:272px;width:174px;height:82px}
+.era{position:absolute;left:34px;top:32px;max-width:330px;padding:13px 20px 15px 18px;background:#f2dec0;color:#253f3b;clip-path:polygon(0 1%,98.8% 0,100% 96%,0.6% 100%);transform-origin:5% 50%}
+.era strong{display:block;font:normal 43px/1 Georgia,serif;letter-spacing:-.043em}
+.era span{display:block;margin-top:8px;font:700 15px/1.1 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+#restored{background:#e8e5ce}
+#rectory{position:absolute;left:663px;top:105px;background:#eaddc1;color:#293d36;padding:13px 15px 14px;min-width:239px;clip-path:polygon(0 0,99% 2%,100% 100%,1% 97%)}
+#rectory strong{display:block;font:normal 28px/1 Georgia,serif}
+#rectory span{display:block;font:700 14px/1.1 Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;margin-top:6px}
+.rectory-arrow{position:absolute;left:798px;top:175px;width:1px;height:120px;background:#f8eaca;transform-origin:50% 0}
+.rectory-dot{position:absolute;top:289px;left:793px;width:11px;height:11px;border:2px solid #f8eaca;border-radius:50%;background:#3e6452}
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div id="church" data-composition-id="church" data-start="0" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <div class="scenery"></div>
+  <div class="fire-tone"></div>
+  <div class="aftermath"></div>
+  <div class="renewal"></div>
+  <div class="fire-scene" aria-hidden="true">
+    <img class="flame flame-three" src="./flame.png" alt="">
+    <img class="flame flame-two" src="./flame.png" alt="">
+    <img class="flame flame-one" src="./flame.png" alt="">
+  </div>
+  <div class="smoke smoke-one" aria-hidden="true"></div>
+  <div class="smoke smoke-two" aria-hidden="true"></div>
+  <div class="smoke smoke-three" aria-hidden="true"></div>
+  <div class="era" id="fire-date"><strong>21. října 1861</strong><span>Požár v Olešnici</span></div>
+  <div class="rectory-arrow" aria-hidden="true"></div>
+  <div class="rectory-dot" aria-hidden="true"></div>
+  <div id="rectory"><strong>Kamenná fara</strong><span>Požár přečkala</span></div>
+  <div class="era" id="restored"><strong>1863</strong><span>Kostel je opraven</span></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused:true });
+timeline.to('.fire-tone', { opacity:.4, duration:.85, ease:'sine.inOut' }, .3)
+  .fromTo('.fire-scene', { opacity:0 }, { opacity:1, duration:.85, ease:'steps(9)' }, .52)
+  .fromTo('.flame-one', {scaleX:.89, scaleY:.88, rotation:-5}, {scaleX:1.04, scaleY:1.09, rotation:3, duration:.31, repeat:12, yoyo:true, ease:'steps(4)'}, .43)
+  .fromTo('.flame-two', {scaleX:.8, scaleY:.94, rotation:-3}, {scaleX:1.08, scaleY:1.1, rotation:5, duration:.37, repeat:10, yoyo:true, ease:'steps(4)'}, .53)
+  .fromTo('.flame-three', {scale:.79, rotation:-3}, {scale:1.03, rotation:7, duration:.41, repeat:9, yoyo:true, ease:'steps(4)'}, .7)
+  .to('.smoke', { opacity:.89, stagger:.21, duration:.95, ease:'power1.inOut' }, 1.08)
+  .to('.smoke-one', { x:60, y:-47, scale:1.21, duration:5.7, ease:'steps(35)' }, 1)
+  .to('.smoke-two', { x:108, y:-82, scale:1.2, duration:5.8, ease:'steps(36)' }, 1.3)
+  .to('.smoke-three', { x:84, y:-65, scale:1.24, duration:5.2, ease:'steps(32)' }, 1.57)
+  .to('.aftermath', { opacity:.82, duration:1.4, ease:'power1.inOut' }, 3.2)
+  .to('.fire-scene', { opacity:0, duration:.72, ease:'steps(8)' }, 4.12)
+  .to('.fire-tone', { opacity:.13, duration:.9, ease:'sine.inOut' }, 4.08)
+  .fromTo('#rectory', { x:15, opacity:0 }, { x:0, opacity:1, duration:.4, ease:'steps(7)' }, 4.65)
+  .fromTo('.rectory-arrow', { scaleY:0, opacity:1 }, { scaleY:1, opacity:1, duration:.32, ease:'steps(7)' }, 4.99)
+  .to('.rectory-dot', { opacity:1, duration:.2 }, 5.24)
+  .to('.smoke', { opacity:.1, duration:1.6, ease:'sine.inOut' }, 5.18)
+  .to('#rectory,.rectory-arrow,.rectory-dot', { opacity:0, duration:.4, ease:'steps(7)' }, 7.3)
+  .to('#fire-date', { x:-13, rotation:-2, opacity:0, duration:.35, ease:'steps(6)' }, 7.51)
+  .to('.aftermath,.fire-tone,.smoke', { opacity:0, duration:1.4, ease:'sine.inOut' }, 7.68)
+  .set('.renewal', { opacity:1 }, 7.81)
+  .to('.renewal', { clipPath:'inset(0% 0 0)', duration:1.23, ease:'steps(17)' }, 7.81)
+  .fromTo('#restored', { x:-11, rotation:-3, opacity:0 }, { x:0, rotation:0, opacity:1, duration:.43, ease:'steps(7)' }, 8.53);
+window.__timelines = window.__timelines || {};
+window.__timelines.church = timeline;
+</script>
+</body>
+</html>

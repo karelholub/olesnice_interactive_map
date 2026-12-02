@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Tři podoby kašny</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#314f50}
+#fountain{width:100%;height:100%;position:relative;overflow:hidden;background:#314f50 url('./stage.jpg') center/cover no-repeat}
+.era{position:absolute;left:34px;top:31px;min-width:219px;padding:13px 20px 14px 18px;background:#f2dec0;color:#253f3b;box-shadow:0 6px 6px #19353545;clip-path:polygon(0 1%,98.8% 0,100% 96%,0.6% 100%);transform-origin:5% 50%}
+.era strong{display:block;font:normal 47px/1 Georgia,serif;letter-spacing:-.04em}
+.era span{display:block;margin-top:8px;font:700 15px/1.1 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+#second{background:#ead2ad}
+#third{background:#e2e4cf}
+#base,#statue,#plates,#reflection,#second,#third{opacity:0}
+#memorial{position:absolute;inset:0}
+#statue{position:absolute;left:391px;top:101px;width:164px;height:264px;filter:drop-shadow(5px 5px 3px #25352445);transform-origin:50% 100%}
+#base{position:absolute;left:384px;top:356px;width:179px;height:61px}
+#base::before,#base::after{content:"";position:absolute;background-image:url('./stage.jpg')}
+#base::before{inset:0;background-position:-248px -443px;clip-path:polygon(9% 1%,91% 0,99% 21%,93% 25%,92% 84%,100% 96%,0 100%,6% 83%,8% 24%,0 22%);filter:contrast(.92) brightness(.95);box-shadow:inset 0 8px 0 #f1dbc355}
+#base::after{inset:0 3px auto;height:13px;background-position:-248px -470px;clip-path:polygon(9% 0,91% 0,100% 100%,0 100%);filter:brightness(1.43) saturate(.76)}
+#plates{position:absolute;display:flex;gap:6px;left:405px;top:380px}
+#plates span{width:29px;height:17px;border-radius:1px;background:linear-gradient(130deg,#896447,#886043 20%,#685140 65%,#7d6049);border:1px solid #9a7b60;box-shadow:1px 2px 2px #1c242070}
+#reflection{position:absolute;left:402px;top:409px;width:142px;height:9px;border-radius:50%;background:#102e33a0;filter:blur(3px)}
+.glints{position:absolute;top:401px;left:225px;width:490px;height:14px;opacity:.65}
+.glint{position:absolute;width:60px;height:2px;border-radius:50%;background:#9fc6b199}
+.glint:nth-child(2){left:90px;top:8px;width:41px}
+.glint:nth-child(3){left:386px;top:3px;width:78px}
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div id="fountain" data-composition-id="fountain" data-start="0" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <div class="glints" aria-hidden="true"><div class="glint"></div><div class="glint"></div><div class="glint"></div></div>
+  <div id="memorial" aria-hidden="true">
+    <div id="reflection"></div>
+    <div id="base"></div>
+    <img id="statue" src="./statue.png" alt="">
+    <div id="plates"><span></span><span></span><span></span><span></span></div>
+  </div>
+  <div class="era" id="first"><strong>1819</strong><span>Kamenná kašna</span></div>
+  <div class="era" id="second"><strong>1925</strong><span>Pomník padlým</span></div>
+  <div class="era" id="third"><strong>Po válce</strong><span>Prázdný podstavec</span></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+timeline.to('.glints', { x: 14, opacity:.82, duration:1.55, ease:'sine.inOut', repeat:6, yoyo:true }, 0)
+  .to('#first', {x:-14, rotation:-2, opacity:0, duration:.36, ease:'steps(6)'}, 3.08)
+  .fromTo('#second', {x:-11, rotation:-3, opacity:0}, {x:0, rotation:0, opacity:1, duration:.43, ease:'steps(7)'}, 3.38)
+  .fromTo('#base', {y:26, opacity:0}, {y:0, opacity:1, duration:.55, ease:'steps(9)'}, 3.34)
+  .to('#reflection', {opacity:.85, duration:.35}, 3.45)
+  .fromTo('#statue', {y:-32, rotation:-8, opacity:0}, {y:0, rotation:0, opacity:1, duration:.63, ease:'steps(10)'}, 3.72)
+  .fromTo('#plates', {y:4, opacity:0}, {y:0, opacity:1, duration:.34, ease:'steps(5)'}, 4.12)
+  .to('#second', {x:-14, rotation:-2, opacity:0, duration:.36, ease:'steps(6)'}, 7.64)
+  .to('#statue', {y:-27, rotation:5, opacity:0, duration:.61, ease:'steps(10)'}, 7.73)
+  .to('#plates', {y:11, opacity:0, duration:.4, ease:'steps(7)'}, 7.88)
+  .fromTo('#third', {x:-11, rotation:-3, opacity:0}, {x:0, rotation:0, opacity:1, duration:.43, ease:'steps(7)'}, 8.13);
+window.__timelines = window.__timelines || {};
+window.__timelines.fountain = timeline;
+</script>
+</body>
+</html>
