@@ -119,11 +119,17 @@ After the Second World War|Buildings lost|The summit inn and the old lookout tow
 October 2019|Agent Brewery’s first batch|Agent brewed its first beer at its newly built brewery in Zelené údolí, outside the village centre.
 +Chronicle, p. 34 · The inn|Agent Brewery · History of both sites|Municipality · Agent Brewery
 @hotel-jirku|Former Hotel Jirků|An inn at the lower end of the square
+>At an early Sokol festival, the procession set out from the small bridge by Mařík’s weaving mill. It paused on the square for speeches. A band played, and after the exercises the participants had dinner and danced at Hotel Jirků.
+>The Národní dům hosted meetings and indoor exercises. Outdoors, Sokol used a horizontal bar in Soumar’s courtyard, borrowed from the Nový Hrádek branch.
 1861|A timber house burns|The chronicle says an older timber building with an arcade burned on the site of the later hotel.
 After the fire|A stone hotel|František Jirků built a stone house here. He later added a storey with eight rooms.
 First Czechoslovak Republic|A new name|The sign referring to Field Marshal Radetzky was replaced by the name Hotel Jirků.
-!The marker indicates the lower part of the square, as described in the chronicle and local sources.
-+Chronicle, p. 34 · Hotel Jirků
+May 1921|The first Sokol members|Thirty-six people from Olešnice signed up with the Nový Hrádek Sokol.
+1922|Founding meeting at the Národní dům|The new branch elected Josef Velinský its first chair and Adolf Soumar Jr. its head of gymnastics.
+12 October 1922|Fügner evening at Hotel Jirků|Sokol held an evening at the hotel in honour of Jindřich Fügner, one of the movement’s founders.
+27 September 1945|Return to the Národní dům|After liberation, the re-established branch held its founding meeting at the Národní dům.
+!The pin shows the approximate hotel site at the lower end of the square. The exact location of the Národní dům remains unverified.
++Chronicle, p. 34 · Hotel Jirků|Chronicle, pp. 35–37 · Národní dům and Sokol’s early years|Chronicle, p. 39 · The branch is re-established
 @horni-hamr|Upper ironworks|Ironworking powered by the Upper Pond
 >Ore from the forest by the border and lime from a nearby kiln came to the smelter in Horní Olešnice. Charcoal was made in earth-covered stacks. Water from the Upper Pond drove the wheel.
 >Jaroslava Lemfeldová drew the pond, the ironworks and the road to Číhalka. The same chronicle page shows the ironworks in Dolní Olešnice.
@@ -177,3 +183,34 @@ July 1998|The village response|Local firefighters pumped water out of cellars, c
 March 2002|Local warning system|The Czech Hydrometeorological Institute launched a pilot early flood warning system in Olešnice.
 !The reported dam breach during this flood remains unverified, and the pond has yet to be identified.
 +Municipal chronicle, pp. 514–515 · The night of the flood and evacuation|Municipal chronicle, pp. 516–518 · Drinking water and repairs|Municipality · Firefighters’ flood response|Povodí Labe · Flooding on the Olešenka|Lesy ČR · Flooding on the Bělidlo and in Olešnice|Czech Hydrometeorological Institute · Warning system, 2002|Flood plan · Gauge at the bridge by the school
+@pomnik-ruske-udoli|Sokol memorial in Ruské údolí|A stone where an unknown soldier was found|Ruské údolí memorial
+>The boulder and plaque in Ruské údolí were one of two memorials to the same man. According to the village newsletter, the valley used to be known as Kohlagraben. Its current name recalls the events of 1920.
+>The Olešenka flows through the wooded valley. Ruské údolí is in the first zone of the Protected Landscape Area and part of the Orlické hory–North Natura 2000 site.
+Early 1920|A discovery in the valley|Border guards and woodcutters found a dead man by the forest road. The chronicle describes him as an unknown Russian prisoner of war who froze to death.
+After the local Sokol branch was founded|Two memorials|At the suggestion of member Šťovíček, Sokol put up one memorial where the man was found and another in the cemetery where he was buried.
+31 August 2007|The plaque is restored|The village newsletter reported that Milan Tuček had a replacement plaque made from the original mould that had been found.
++Chronicle, p. 37 · Two Sokol memorials|Association for Military Memorial Sites · Record and location|Nature Conservation Agency · Orlické hory–North|Village newsletter, pp. 18–19 · Discovery and plaque restoration
+@hrbitov-sokol|Sokol memorial site in the cemetery|Recorded burial place by the church|Sokol cemetery memorial
+>Sokol commemorated the unknown man where he was found and where he was buried. The stone and plaque in the forest have their own stop in the atlas.
+1920|Burial of the unknown soldier|According to the chronicle, the man found in Ruské údolí was buried in the local cemetery.
+After the local Sokol branch was founded|A memorial by the grave|The chronicle mentions a memorial erected by Sokol in the cemetery. The Association for Military Memorial Sites records an unmarked burial place here.
+!The pin gives the approximate location by the church according to the register. The exact site of the grave and the survival of the original memorial remain unverified.
++Chronicle, p. 37 · Burial and cemetery memorial|Association for Military Memorial Sites · Grave record
+@pod-vrchmezim|Pod Vrchmezím Nature Reserve|Mixed mountain forest on the northern slope|Pod Vrchmezím
+>Beech and sycamore grow alongside spruce below the Vrchmezí ridge. The Nature Conservation Agency identifies the hardy local mountain spruce as a source of seed.
+8 July 1960|The reserve is established|The reserve protects over 15 hectares of native mixed mountain forest.
+1962|Early reserve inventory|The inventory described the woodland as an old mixed beech forest with sycamore.
+2024–2032|Management plan|The plan describes past forestry and the condition of stands where mountain spruce grows alongside beech and sycamore.
+!The map pin indicates the location of the reserve.
++Nature Conservation Agency · Reserve profile|Nature Conservation Agency · Management plan and forest history
+@pansky-vrch|Panský vrch meadows|A Natura 2000 site above the Olešenka
+>The slopes of Panský vrch hold the largest expanse of mat-grass grassland in the Orlické Mountains. Springs, scattered trees and piles of stones cleared from the land dot the meadows. Down by the Olešenka, drier grasslands give way to wet meadows.
+15 April 2005|First designation|The roughly 69-hectare area was designated a site of Community importance.
+Meadow management|Grazing and mowing|The Nature Conservation Agency says occasional sheep grazing helped maintain the mat-grass grasslands. Low-intensity hay meadows and moisture-loving plant communities are also protected.
+!The pin gives the approximate location of the protected site. Its boundaries are available through the Nature Conservation Agency link.
++Nature Conservation Agency · Panský vrch|Natura 2000 · Area and coordinates
+@jasan-olesnice|Protected ash tree in Olešnice|A common ash by house no. 191|Olešnice ash
+>A protected common ash grows in the upper part of Olešnice. The municipal plan records a trunk circumference of 550 centimetres.
+3 January 1996|The tree is protected|The designation protecting the ash on the slope above house no. 191 took effect.
+2025|Inventory of protected trees|The draft management plan for the Orlické Mountains Protected Landscape Area lists the tree as no. 101428.
++Municipal plan, p. 81 · Protected ash|Environment Ministry · Draft management plan, protected trees appendix|East Bohemia tourism portal · Location of the tree

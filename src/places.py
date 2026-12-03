@@ -113,9 +113,19 @@ add('pivovar-agent','Pivovar Agent','Nový pivovar v Zeleném údolí u čp. 63'
 add('hotel-jirku','Bývalý hotel Jirků','Hostinec na dolní straně náměstí',(50.37308,16.31032),[
  ('1861','Požár dřevěného domu','Podle kroniky shořelo starší dřevěné stavení s podloubím na místě pozdějšího hotelu.'),
  ('Po požáru','Kamenný hotel','František Jirků zde postavil kamenný dům. Později přidal patro s osmi pokoji.'),
- ('Za první republiky','Nové jméno','Nápis připomínající maršála Radeckého vystřídalo označení Hotel Jirků.')],
- [('Kronika, s. 34 · Hotel Jirků',PDF+'33')],
- 'Značka ukazuje dolní část náměstí podle popisu v kronice a místopisných pramenech.')
+ ('Za první republiky','Nové jméno','Nápis připomínající maršála Radeckého vystřídalo označení Hotel Jirků.'),
+ ('Květen 1921','První členové Sokola','Ke spolku v Novém Hrádku se přihlásilo 36 lidí z Olešnice.'),
+ ('1922','Ustavující schůze v Národním domě','Při vzniku místní odbočky byl prvním starostou zvolen Josef Velinský a náčelníkem Adolf Soumar mladší.'),
+ ('12. října 1922','Fügnerův večer u Jirků','Sokol v hotelu uspořádal večer na počest Jindřicha Fügnera, jednoho ze zakladatelů Sokola.'),
+ ('27. září 1945','Návrat do Národního domu','Po osvobození se v Národním domě konala ustavující schůze obnovené jednoty.')],
+ [('Kronika, s. 34 · Hotel Jirků',PDF+'33'),
+  ('Kronika, s. 35–37 · Národní dům a první roky Sokola',PDF+'34'),
+  ('Kronika, s. 39 · Obnovení jednoty',PDF+'38')],
+ 'Značka ukazuje přibližnou polohu hotelu na dolní straně náměstí. Přesná poloha Národního domu zatím není ověřená.',
+ story=(
+  'Při jedné z prvních sokolských slavností vyšel průvod od můstku u Maříkovy tkalcovny. Na náměstí se průvod zastavil k proslovům. Po cvičení hrála kapela a v hotelu Jirků následovala společná večeře a taneční večer.',
+  'V Národním domě se konaly schůze a cvičilo se tu uvnitř. Venku měli Sokolové na Soumarově dvoře hrazdu vypůjčenou od jednoty z Nového Hrádku.',
+ ))
 
 add('horni-hamr','Horní hamr','Železárna poháněná vodou z Horního rybníka',(50.3725789,16.317245),[
  ('1538','Hledání železné rudy','Podle územního plánu vyslalo opočenské panství do Olešnice horníky. Rudu dobývali v lese u hranice.'),
@@ -212,4 +222,58 @@ add('povoden-1998','Povodeň na Olešence v roce 1998','Přívalová voda a zás
  story=(
   'Déšť zesílil už během večerního jednání zastupitelstva. Zdeněk Bachura v obecní kronice vzpomíná, jak před rozedněním vyrazil k prameništi v Ruském údolí a pak pokračoval pěšky směrem k Číhalce. U Jurášky mezitím děti z letního tábora převedli do hlavní budovy chaty.',
   'Zastávka je u mostu před školou, kde se sleduje hladina Olešenky. Kronika zmiňuje opravy břehů i u školy.',
+ ))
+
+add('pomnik-ruske-udoli','Sokolský pomník v Ruském údolí','Kámen na místě nálezu neznámého vojáka',(50.3589167,16.3346667),[
+ ('Začátek roku 1920','Nález v údolí','Pohraniční stráž a dřevaři našli u lesní cesty mrtvého muže. Kronika ho označuje za neznámého ruského zajatce, který umrzl.'),
+ ('Po vzniku místního Sokola','Dvě pamětní místa','Na návrh člena Šťovíčka zřídili Sokolové jednu připomínku na místě nálezu a druhou na hřbitově, kde byl muž pohřben.'),
+ ('31. srpna 2007','Obnova pamětní desky','Obecní zpravodaj zaznamenal osazení nové desky, kterou podle nalezené matrice nechal zhotovit Milan Tuček.')],
+ [('Kronika, s. 37 · Dva sokolské pomníky',PDF+'36'),
+  ('Spolek pro vojenská pietní místa · Evidence a poloha','https://www.vets.cz/vpm/mista/obec/2749-olesnice-v-orlickych-horach/'),
+  ('AOPK · Orlické hory – sever','https://portal.nature.cz/cs/web/cz/w/uzemi-2705'),
+  ('Olešnický zpravodaj, s. 18–19 · Nález a obnova desky',MUNI+'modules/file_storage/download.php?file=9138097e%7C33#page=18')],
+ story=(
+  'Balvan s deskou v Ruském údolí byl jednou ze dvou připomínek téhož člověka. Podle obecního zpravodaje se údolí dříve říkalo Kohlagraben. Dnešní název připomíná událost z roku 1920.',
+  'Lesnatým údolím teče Olešenka. Ruské údolí patří do první zóny CHKO a do evropsky významné lokality Orlické hory – sever.',
+ ))
+
+add('hrbitov-sokol','Sokolská připomínka na hřbitově','Evidované místo pohřbu u kostela',(50.3739139,16.3092667),[
+ ('1920','Pohřeb neznámého vojáka','Podle kroniky byl muž nalezený v Ruském údolí pohřben na místním hřbitově.'),
+ ('Po vzniku místního Sokola','Připomínka u hrobu','Kronika zmiňuje pomník, který Sokolové zřídili na hřbitově. Spolek pro vojenská pietní místa zde eviduje neoznačené místo pohřbu.')],
+ [('Kronika, s. 37 · Pohřeb a hřbitovní pomník',PDF+'36'),
+  ('Spolek pro vojenská pietní místa · Evidence hrobu','https://www.vets.cz/vpm/mista/obec/2749-olesnice-v-orlickych-horach/')],
+ 'Značka ukazuje přibližné místo u kostela podle evidence. Přesnou polohu hrobu ani dochování původního pomníku nemáme ověřené.',
+ story=(
+  'Sokolové připomněli neznámého muže v místě, kde ho lidé našli, i tam, kde ho pohřbili. Lesní kámen s deskou najdete v atlasu na samostatné zastávce.',
+ ))
+
+add('pod-vrchmezim','Přírodní rezervace Pod Vrchmezím','Horský smíšený les na severním svahu',(50.357671,16.361786),[
+ ('8. července 1960','Vyhlášení rezervace','Rezervace o rozloze přes 15 hektarů chrání původní smíšený horský les.'),
+ ('1962','První soupis rezervací','Soupis popsal zdejší porost jako starou smíšenou klenovou bučinu.'),
+ ('2024–2032','Plán péče','Plán péče popisuje dřívější lesní hospodaření a stav porostů, kde vedle buku a klenu roste horský smrk.')],
+ [('AOPK · Charakteristika rezervace','https://portal.nature.cz/cs/web/cz/w/uzemi-237'),
+  ('AOPK · Plán péče a historie lesa','https://aopk.gov.cz/data1/web/uredni_deska/attachments/85EE82D90E3E29E4C12589B2004D4764/Pl%C3%A1n%20p%C3%A9%C4%8De%20PR%20Pod%20Vrchmez%C3%ADm.pdf#page=15')],
+ 'Bod v mapě označuje polohu rezervace.',
+ story=(
+  'Pod hřebenem Vrchmezí rostou vedle smrků také buky a javory kleny. AOPK uvádí místní horské smrky jako zdroj osiva pro jejich odolnost v horském prostředí.',
+ ))
+
+add('pansky-vrch','Louky na Panském vrchu','Evropsky významná lokalita nad Olešenkou',(50.377778,16.326667),[
+ ('15. dubna 2005','První vyhlášení','Území o rozloze zhruba 69 hektarů bylo vyhlášeno evropsky významnou lokalitou.'),
+ ('Péče o louky','Pastva a seč','Podle AOPK pomáhala občasná pastva ovcí udržovat smilkové trávníky. Předmětem ochrany jsou také extenzivně sečené louky a vlhkomilné porosty.')],
+ [('AOPK · Panský vrch','https://portal.nature.cz/w/uzemi-2706'),
+  ('Natura 2000 · Rozloha a souřadnice','https://eur-lex.europa.eu/eli/dec_impl/2021/161/oj/pol/pdf#page=34')],
+ 'Značka ukazuje orientační polohu chráněného území. Hranice jsou v odkazu na AOPK.',
+ story=(
+  'Na svazích Panského vrchu leží největší celek smilkových trávníků v Orlických horách. Mezi loukami jsou prameniště, jednotlivé stromy a hromady kamení, které lidé sesbírali z okolní půdy. Dole u Olešenky přecházejí sušší trávníky do vlhkých luk.',
+ ))
+
+add('jasan-olesnice','Památný jasan v Olešnici','Jasan ztepilý u čp. 191',(50.3755556,16.3282417),[
+ ('3. ledna 1996','Ochrana památného stromu','Nabylo účinnosti rozhodnutí o ochraně jasanu ve stráni nad čp. 191.'),
+ ('2025','Přehled památných stromů','Návrh plánu péče o CHKO Orlické hory uvádí strom pod číslem 101428.')],
+ [('Územní plán, s. 81 · Památný jasan',PLAN.rsplit('#',1)[0]+'#page=81'),
+  ('MŽP · Návrh plánu péče o CHKO, příloha k památným stromům','https://mzp.gov.cz/cz/system/files?file=2025-05%2FOUOPK_Navrh_Planu_pece_o_CHKO_Orlicke_hory_26052025.pdf#page=145'),
+  ('Východní Čechy · Poloha stromu','https://www.vychodni-cechy.info/olesnice-v-orlickych-horach/13_49981_jasan-v-olesnici-pamatny-strom/')],
+ story=(
+  'V horní části Olešnice stojí chráněný jasan ztepilý. Územní plán u něj uvádí obvod kmene 550 centimetrů.',
  ))

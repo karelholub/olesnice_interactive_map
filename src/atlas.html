@@ -447,12 +447,22 @@ stopIndex.addEventListener('keydown', (event) => {
 document.addEventListener('click', (event) => {
   if (stopIndex.open && !stopIndex.contains(event.target)) stopIndex.open = false;
 });
-const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky', 'horni-hamr', 'dolni-rybnik', 'vapenka-cihalka', 'rudne-jamy']);
+const approximateStops = new Set(['u-svatych', 'pivovar-migula', 'hotel-jirku', 'hrob-moschnitschky', 'horni-hamr', 'dolni-rybnik', 'vapenka-cihalka', 'rudne-jamy', 'hrbitov-sokol', 'pansky-vrch']);
 const relatedStops = {
   cihalka: ['hrob-moschnitschky', 'svedsky-kriz', 'vapenka-cihalka', 'rudne-jamy'],
   'hrob-moschnitschky': ['cihalka'],
   'svedsky-kriz': ['cihalka'],
-  horecky: ['hranicni-kamen-horecky'],
+  horecky: ['hranicni-kamen-horecky', 'pod-vrchmezim'],
+  vrchmezi: ['pod-vrchmezim', 'pomnik-ruske-udoli'],
+  'pod-vrchmezim': ['vrchmezi', 'horecky', 'pomnik-ruske-udoli'],
+  'pansky-vrch': ['jasan-olesnice', 'feistuv-kopec'],
+  'jasan-olesnice': ['pansky-vrch'],
+  'feistuv-kopec': ['pansky-vrch'],
+  kasna: ['hotel-jirku'],
+  kostel: ['hrbitov-sokol'],
+  'hotel-jirku': ['kasna', 'sokolska-plovarna', 'hrbitov-sokol'],
+  'hrbitov-sokol': ['kostel', 'pomnik-ruske-udoli', 'hotel-jirku'],
+  'pomnik-ruske-udoli': ['hrbitov-sokol', 'pod-vrchmezim', 'povoden-1998'],
   'hranicni-kamen-horecky': ['horecky'],
   'horni-hamr': ['rudne-jamy', 'vapenka-cihalka', 'dolni-rybnik', 'vogeluv-mlyn'],
   'dolni-rybnik': ['horni-hamr', 'u-svatych'],
@@ -460,8 +470,8 @@ const relatedStops = {
   'vogeluv-mlyn': ['horni-hamr', 'betlem', 'sokolska-plovarna'],
   'vapenka-cihalka': ['rudne-jamy', 'horni-hamr', 'cihalka'],
   'rudne-jamy': ['vapenka-cihalka', 'horni-hamr', 'cihalka'],
-  'sokolska-plovarna': ['vogeluv-mlyn', 'horni-hamr'],
-  'povoden-1998': ['skola', 'zbrojnice'],
+  'sokolska-plovarna': ['hotel-jirku', 'vogeluv-mlyn', 'horni-hamr'],
+  'povoden-1998': ['skola', 'zbrojnice', 'pomnik-ruske-udoli'],
   skola: ['povoden-1998'],
   zbrojnice: ['povoden-1998'],
   betlem: ['vogeluv-mlyn'],

@@ -119,11 +119,17 @@ Nach dem Zweiten Weltkrieg|Verschwundene Bauten|Der Gipfelgasthof und die alten 
 Oktober 2019|Der erste Sud der Brauerei Agent|Agent braute sein erstes Bier in der neu errichteten Brauerei im Zelené údolí außerhalb des Ortskerns.
 +Chronik, S. 34 · Gasthof|Brauerei Agent · Geschichte beider Standorte|Gemeinde · Brauerei Agent
 @hotel-jirku|Ehemaliges Hotel Jirků|Gasthof am unteren Ende des Marktplatzes
+>Bei einem der ersten Sokol-Feste zog der Festzug von der kleinen Brücke bei Maříks Weberei los. Auf dem Marktplatz hielt er für Ansprachen an. Eine Kapelle spielte, und nach den Turnübungen folgten im Hotel Jirků ein gemeinsames Abendessen und ein Tanzabend.
+>Im Národní dům fanden Versammlungen und Turnübungen statt. Im Freien turnte der Sokol in Soumars Hof an einem Reck, das ihm die Ortsgruppe von Nový Hrádek geliehen hatte.
 1861|Brand eines Holzhauses|Laut Chronik brannte an der Stelle des späteren Hotels ein älteres Holzhaus mit Laubengang ab.
 Nach dem Brand|Ein steinernes Hotel|František Jirků baute hier ein steinernes Haus. Später ergänzte er ein Stockwerk mit acht Gästezimmern.
 Erste Tschechoslowakische Republik|Ein neuer Name|Das Schild mit dem Namen Feldmarschall Radetzkys wurde durch den Namen Hotel Jirků ersetzt.
-!Die Markierung zeigt entsprechend der Chronik und örtlichen Quellen den unteren Teil des Marktplatzes.
-+Chronik, S. 34 · Hotel Jirků
+Mai 1921|Die ersten Sokol-Mitglieder|36 Menschen aus Olešnice schlossen sich dem Sokol in Nový Hrádek an.
+1922|Gründungsversammlung im Národní dům|Die neue Ortsgruppe wählte Josef Velinský zum ersten Vorsitzenden und Adolf Soumar junior zum Turnwart.
+12. Oktober 1922|Fügner-Abend im Hotel Jirků|Der Sokol veranstaltete im Hotel einen Abend zu Ehren von Jindřich Fügner, einem der Gründer der Bewegung.
+27. September 1945|Rückkehr in den Národní dům|Nach der Befreiung fand im Národní dům die Gründungsversammlung der wiederbelebten Ortsgruppe statt.
+!Die Markierung zeigt die ungefähre Lage des Hotels am unteren Ende des Marktplatzes. Der genaue Standort des Národní dům ist noch ungeklärt.
++Chronik, S. 34 · Hotel Jirků|Chronik, S. 35–37 · Národní dům und die frühen Jahre des Sokols|Chronik, S. 39 · Wiedergründung der Ortsgruppe
 @horni-hamr|Oberes Hammerwerk|Eisenverarbeitung mit Wasserkraft aus dem Oberen Teich
 >Erz aus dem Grenzwald und Kalk aus einem nahen Kalkofen gelangten zur Schmelzhütte in Horní Olešnice. Die Holzkohle brannte man in Meilern. Das Wasser aus dem Oberen Teich trieb das Rad an.
 >Jaroslava Lemfeldová zeichnete den Teich, das Hammerwerk und den Weg nach Číhalka. Auf derselben Chronikseite ist auch das Hammerwerk in Dolní Olešnice eingezeichnet.
@@ -177,3 +183,34 @@ Juli 1998|Einsatz im Ort|Die örtliche Feuerwehr pumpte Keller aus, reinigte Bru
 März 2002|Örtliches Warnsystem|Das Tschechische Hydrometeorologische Institut nahm in Olešnice ein Pilotprojekt zur Hochwasserfrühwarnung in Betrieb.
 !Der berichtete Dammbruch bei diesem Hochwasser ist bislang unbelegt. Welcher Teich gemeint ist, bleibt offen.
 +Gemeindechronik, S. 514–515 · Die Nacht des Hochwassers und die Evakuierung|Gemeindechronik, S. 516–518 · Trinkwasser und Reparaturen|Gemeinde · Feuerwehreinsatz beim Hochwasser|Povodí Labe · Hochwasser an der Olešenka|Lesy ČR · Hochwasser am Bělidlo und in Olešnice|Tschechisches Hydrometeorologisches Institut · Warnsystem, 2002|Hochwasserplan · Pegel an der Schulbrücke
+@pomnik-ruske-udoli|Sokol-Gedenkstein im Ruské údolí|Stein am Fundort eines unbekannten Soldaten|Gedenkstein im Ruské údolí
+>Der Felsblock mit der Tafel im Ruské údolí war eines von zwei Erinnerungszeichen für denselben Mann. Laut Gemeindeblatt hieß das Tal früher Kohlagraben. Der heutige Name erinnert an das Geschehen von 1920.
+>Durch das bewaldete Tal fließt die Olešenka. Das Ruské údolí liegt in der ersten Zone des Landschaftsschutzgebiets und gehört zum Natura-2000-Gebiet Orlické hory–Nord.
+Anfang 1920|Ein Fund im Tal|Grenzwachen und Holzfäller fanden einen toten Mann am Waldweg. Die Chronik bezeichnet ihn als unbekannten russischen Kriegsgefangenen, der erfroren war.
+Nach Gründung der örtlichen Sokol-Gruppe|Zwei Gedenkorte|Auf Vorschlag des Mitglieds Šťovíček errichtete der Sokol ein Erinnerungszeichen am Fundort und ein zweites auf dem Friedhof, auf dem der Mann bestattet wurde.
+31. August 2007|Die Tafel wird erneuert|Laut Gemeindeblatt ließ Milan Tuček anhand der wiedergefundenen Gussform eine neue Tafel herstellen.
++Chronik, S. 37 · Zwei Sokol-Gedenkorte|Verein für militärische Gedenkstätten · Eintrag und Lage|Naturschutzagentur · Orlické hory–Nord|Gemeindeblatt, S. 18–19 · Fund und Erneuerung der Tafel
+@hrbitov-sokol|Sokol-Gedenkort auf dem Friedhof|Verzeichnete Grabstätte an der Kirche|Sokol-Gedenkort am Friedhof
+>Der Sokol erinnerte an den unbekannten Mann am Fundort und an seiner Grabstätte. Der Gedenkstein im Wald hat eine eigene Station im Atlas.
+1920|Bestattung des unbekannten Soldaten|Laut Chronik wurde der im Ruské údolí gefundene Mann auf dem örtlichen Friedhof bestattet.
+Nach Gründung der örtlichen Sokol-Gruppe|Ein Gedenkzeichen am Grab|Die Chronik erwähnt ein Gedenkzeichen des Sokols auf dem Friedhof. Der Verein für militärische Gedenkstätten verzeichnet hier eine unmarkierte Grabstätte.
+!Die Markierung zeigt die ungefähre Lage an der Kirche laut Verzeichnis. Die genaue Lage des Grabes und der Verbleib des ursprünglichen Gedenkzeichens sind noch ungeklärt.
++Chronik, S. 37 · Bestattung und Gedenkzeichen|Verein für militärische Gedenkstätten · Grabeintrag
+@pod-vrchmezim|Naturschutzgebiet Pod Vrchmezím|Bergmischwald am Nordhang|Pod Vrchmezím
+>Unterhalb des Kamms von Vrchmezí wachsen neben Fichten auch Buchen und Bergahorne. Die Naturschutzagentur führt die widerstandsfähigen heimischen Bergfichten als Saatgutquelle.
+8. Juli 1960|Ausweisung des Schutzgebiets|Das über 15 Hektar große Gebiet schützt ursprünglichen Bergmischwald.
+1962|Frühes Schutzgebietsverzeichnis|Das Verzeichnis beschrieb den Bestand als alten Buchenmischwald mit Bergahorn.
+2024–2032|Pflegeplan|Der Plan beschreibt die frühere Forstwirtschaft und den Zustand der Bestände, in denen Bergfichten neben Buchen und Bergahornen wachsen.
+!Der Kartenpunkt zeigt die Lage des Naturschutzgebiets.
++Naturschutzagentur · Beschreibung des Schutzgebiets|Naturschutzagentur · Pflegeplan und Waldgeschichte
+@pansky-vrch|Wiesen am Panský vrch|Natura-2000-Gebiet oberhalb der Olešenka
+>Die Hänge des Panský vrch tragen die größten zusammenhängenden Borstgrasrasen im Adlergebirge. Zwischen den Wiesen liegen Quellstellen, einzelne Bäume und Lesesteinhaufen. Unten an der Olešenka gehen die trockeneren Rasen in Feuchtwiesen über.
+15. April 2005|Erste Ausweisung|Das rund 69 Hektar große Gebiet wurde als Gebiet von gemeinschaftlicher Bedeutung ausgewiesen.
+Wiesenpflege|Beweidung und Mahd|Laut Naturschutzagentur half gelegentliche Schafbeweidung, die Borstgrasrasen zu erhalten. Geschützt sind auch extensiv genutzte Mähwiesen und feuchtigkeitsliebende Pflanzengesellschaften.
+!Die Markierung zeigt die ungefähre Lage des Schutzgebiets. Die Grenzen sind über den Link zur Naturschutzagentur einsehbar.
++Naturschutzagentur · Panský vrch|Natura 2000 · Fläche und Koordinaten
+@jasan-olesnice|Geschützte Esche in Olešnice|Gemeine Esche beim Haus Nr. 191|Esche in Olešnice
+>Im oberen Teil von Olešnice steht eine geschützte Gemeine Esche. Der Gemeindeplan nennt einen Stammumfang von 550 Zentimetern.
+3. Januar 1996|Der Baum wird geschützt|Die Unterschutzstellung der Esche am Hang oberhalb des Hauses Nr. 191 trat in Kraft.
+2025|Verzeichnis geschützter Bäume|Der Entwurf des Pflegeplans für das Landschaftsschutzgebiet Adlergebirge führt den Baum unter der Nummer 101428.
++Gemeindeplan, S. 81 · Geschützte Esche|Umweltministerium · Entwurf des Pflegeplans, Anhang zu geschützten Bäumen|Tourismusportal Ostböhmen · Standort des Baums
