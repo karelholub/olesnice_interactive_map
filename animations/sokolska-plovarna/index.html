@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Stavba sokolské plovárny</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #e7d4aa }
+.art { position: absolute; inset: 0; width: 100%; height: 100% }
+.cut { filter: drop-shadow(2px 4px 2px #241c2260) }
+.label {
+  position: absolute; top: 38px; left: 44px; padding: 14px 20px 16px;
+  min-width: 182px; max-width: 440px; color: #242f22; background: #f3e5c7;
+  box-shadow: 2px 5px 10px #211b2045;
+}
+.label small { display: block; margin-bottom: 5px; font: bold 17px/1.1 Arial, sans-serif; letter-spacing: .035em }
+.label strong { display: block; font: bold 35px/1.06 Georgia, serif }
+.next { opacity: 0 }
+
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="sokolska-plovarna" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <svg class="art" viewBox="0 0 960 540" aria-hidden="true">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="23" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+
+    <defs>
+      <clipPath id="basin-mask"><path d="M259 486C210 450 227 378 356 349c110-24 215-16 330-9 141 8 261 39 274 64v136H391Z"/></clipPath>
+      <linearGradient id="lido-sky" x2="0" y2="1"><stop stop-color="#b3c5a7"/><stop offset="1" stop-color="#ebd5a2"/></linearGradient>
+      <pattern id="soil-ridges" width="57" height="24" patternUnits="userSpaceOnUse"><path d="M0 12q14-4 28 0t29 0" fill="none" stroke="#f0c98e" stroke-width="2" opacity=".36"/></pattern>
+      <symbol id="lido-cabin" viewBox="0 0 58 86">
+        <path d="M10 58h8v27h-8zm34 0h8v27h-8z" fill="#c6b48f"/>
+        <path d="M6 22h48v48H6z" fill="#bd925c"/>
+        <path d="M6 22h48v8H6z" fill="#805a3b"/>
+        <path d="M15 33h14v37H15zm20 0h14v37H35z" fill="#64432e"/>
+        <path d="M14 37h15m6 0h14" stroke="#e0b176" stroke-width="2"/>
+        <path d="M0 23 16 6h28l14 17z" fill="#573e32"/>
+        <path d="M0 23h58" stroke="#e4bd7d" stroke-width="2"/>
+      </symbol>
+      <symbol id="lido-tree" viewBox="0 0 92 116">
+        <path d="M40 107 47 51l6 57z" fill="#574433"/>
+        <path d="M8 80 2 59 12 41 13 26 29 22 36 7 55 0 70 14 84 19 83 36 92 48 88 71 76 81 62 85 43 78 27 89Z" fill="currentColor"/>
+        <path d="m23 44 14-13 25 3m-45 26 16-2m24 7 16-12" fill="none" stroke="#f3dda7" stroke-width="2" opacity=".25"/>
+      </symbol>
+    </defs>
+    <g id="lido-landscape">
+      <path d="M0 0h960v540H0z" fill="url(#lido-sky)"/>
+      <path d="M0 267Q105 159 203 207T402 211Q498 159 563 193T712 175Q847 147 960 202v132H0Z" fill="#8b9b70"/>
+      <path class="cut" d="M0 288q174-68 332-47 106 18 179-8 177-65 449 7v158H0Z" fill="#637953"/>
+      <path d="M0 332q160-35 284-51 136-16 234 12t442 13v234H0Z" fill="#a6a166"/>
+      <path d="M0 334q225-44 392-24t467 6l101 2v222H0Z" fill="#b9ac74"/>
+      <g class="cut">
+        <use href="#lido-tree" x="20" y="146" width="137" height="173" style="color:#3f5b43"/>
+        <use href="#lido-tree" x="107" y="175" width="117" height="152" style="color:#516b49"/>
+        <use href="#lido-tree" x="788" y="178" width="109" height="141" style="color:#506747"/>
+        <use href="#lido-tree" x="860" y="144" width="126" height="159" style="color:#465a40"/>
+        <path d="M63 284h171v44H63z" fill="#d8c498"/>
+        <path d="m50 289 53-41 90 2 55 39z" fill="#5c4c3b"/>
+        <path d="M84 300h16v15H84zm27 0h16v15h-16zm27 0h16v15h-16zm27 0h16v15h-16zm27 0h16v15h-16z" fill="#635748"/>
+        <path d="m209 268 6-37h9v50z" fill="#8f7560"/>
+      </g>
+      <g id="lido-dig" opacity="0">
+        <path class="cut" d="M249 490q-49-91 46-127 133-58 423-37 184 15 242 56v158H381Z" fill="#95704e"/>
+        <path d="M259 486C210 450 227 378 356 349c110-24 215-16 330-9 141 8 261 39 274 64v136H391Z" fill="#b98757"/>
+        <path d="M259 486C210 450 227 378 356 349c110-24 215-16 330-9 141 8 261 39 274 64v136H391Z" fill="url(#soil-ridges)"/>
+        <path d="M242 442q-9-24 51-57m23-12q21-8 61-16m15-3q76-15 194-11" fill="none" stroke="#764f38" stroke-width="3" opacity=".7"/>
+      </g>
+      <path class="cut" id="lido-path" opacity="0" d="M0 455q118-31 215-84 107-57 318-52l310 16 117 45v32q-72-60-293-70c-182-11-277 2-359 33-80 32-103 82-49 111l132 54H0Z" fill="#e1c995"/>
+      <g clip-path="url(#basin-mask)">
+        <g id="lido-water" opacity="0">
+          <rect y="336" width="960" height="230" fill="#557d77"/>
+          <path d="M223 443q122-17 300 11t437-5v91H205Z" fill="#709b8d" opacity=".7"/>
+          <g id="lido-ripples" fill="none" stroke="#c5dac4" stroke-width="3" opacity=".8" stroke-linecap="round">
+            <path d="M289 422q74-14 145-2m137-40q68-6 120 1m-252 82q90-6 153 1m60-43q122-13 244 6m-186 67q78-2 176 7m-533 1q48-8 112-3"/>
+            <path stroke-width="1.8" d="M322 429h43m190-37h44m116 53h81m-444 6h54m153 49h54"/>
+          </g>
+        </g>
+      </g>
+      <g id="lido-cabins" class="cut" opacity="0">
+        <use href="#lido-cabin" x="277" y="265" width="67" height="100"/>
+        <use href="#lido-cabin" x="340" y="263" width="61" height="90"/>
+        <use href="#lido-cabin" x="397" y="262" width="59" height="87"/>
+        <use href="#lido-cabin" x="452" y="262" width="56" height="83"/>
+        <use href="#lido-cabin" x="504" y="263" width="53" height="79"/>
+        <use href="#lido-cabin" x="553" y="265" width="52" height="77"/>
+      </g>
+      <g id="lido-worker" class="cut" opacity="0">
+        <path d="m192 422 19-45 15-1 6 46-9 2-10-25-10 26z" fill="#534638"/>
+        <path d="M193 354q15-9 26 2l9 23-26 5z" fill="#ac6447"/>
+        <circle cx="197" cy="345" r="9" fill="#d5aa7d"/>
+        <path d="M184 347q-2-17 13-16l12 9z" fill="#64543f"/>
+        <g id="lido-shovel">
+          <path d="m202 358 38 29" stroke="#6b4c37" stroke-width="5" stroke-linecap="round"/>
+          <path d="m211 356 62 60" stroke="#dabb83" stroke-width="4" stroke-linecap="round"/>
+          <path d="m264 411 12-10 9 19-9 7z" fill="#65655a"/>
+        </g>
+      </g>
+      <path d="M0 515q50-31 106-11 38 12 75 5l98 31H0Z" fill="#7a8050"/>
+    </g>
+    <path id="postcard-edge" d="M0 0h960v540H0zM34 22v496h892V22z" fill-rule="evenodd" fill="#f3e5c7" opacity="0"/>
+
+    <rect width="960" height="540" filter="url(#paper-grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  </svg>
+  <div class="label" id="label-0"><small>9. srpna 1933</small><strong>Stavba plovárny</strong></div>
+  <div class="label next" id="label-1"><small>7. října 1933</small><strong>Napouštění</strong></div>
+  <div class="label next" id="label-2"><small>Podle dobového snímku</small><strong>Plovárna s kabinami</strong></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+
+function changeLabel(next, time) {
+  timeline.to('#label-' + (next - 1), { opacity: 0, x: -8, duration: .22, ease: 'steps(4)' }, time);
+  timeline.fromTo('#label-' + next, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, time + .1);
+}
+
+
+timeline.to('#lido-dig, #lido-worker', { opacity: 1, duration: .8, ease: 'steps(7)' }, .75)
+  .to('#lido-shovel', { rotation: -24, svgOrigin: '204 360', duration: .4, repeat: 6, yoyo: true, ease: 'steps(5)' }, 1)
+  .to('#lido-worker', { opacity: 0, x: -23, duration: .6, ease: 'steps(6)' }, 3.4)
+  .to('#lido-path', { opacity: 1, duration: .7, ease: 'steps(7)' }, 3.6)
+  .fromTo('#lido-water', { y: 211, opacity: 1 }, { y: 0, opacity: 1, duration: 3.3, ease: 'steps(28)' }, 4)
+  .to('#lido-ripples', { x: 17, opacity: .48, duration: .7, repeat: 8, yoyo: true, ease: 'steps(7)' }, 5)
+  .fromTo('#lido-cabins', { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: .65, ease: 'steps(7)' }, 7.7)
+  .to('#lido-landscape', { scale: .932, svgOrigin: '480 270', duration: 1.15, ease: 'steps(11)' }, 8.5)
+  .to('#lido-landscape', { filter: 'sepia(.78) saturate(.55)', duration: 1.15 }, 8.5)
+  .to('#postcard-edge', { opacity: 1, duration: .45, ease: 'steps(5)' }, 9.18);
+changeLabel(1, 4);
+changeLabel(2, 8);
+
+
+window.__timelines = window.__timelines || {};
+window.__timelines['sokolska-plovarna'] = timeline;
+</script>
+</body>
+</html>

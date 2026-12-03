@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Rok v lese pod Vrchmezím</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #e7d4aa }
+.art { position: absolute; inset: 0; width: 100%; height: 100% }
+.cut { filter: drop-shadow(2px 4px 2px #241c2260) }
+.label {
+  position: absolute; top: 38px; left: 44px; padding: 14px 20px 16px;
+  min-width: 182px; max-width: 440px; color: #242f22; background: #f3e5c7;
+  box-shadow: 2px 5px 10px #211b2045;
+}
+.label small { display: block; margin-bottom: 5px; font: bold 17px/1.1 Arial, sans-serif; letter-spacing: .035em }
+.label strong { display: block; font: bold 35px/1.06 Georgia, serif }
+.next { opacity: 0 }
+
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="pod-vrchmezim" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <svg class="art" viewBox="0 0 960 540" aria-hidden="true">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="23" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+
+    <defs>
+      <linearGradient id="forest-sky" x2="0" y2="1"><stop stop-color="#b6c4a4"/><stop offset="1" stop-color="#e9dab1"/></linearGradient>
+      <symbol id="spruce" viewBox="0 0 160 374">
+        <path d="m75 120 13 7 11 242H63Z" fill="#584936"/>
+        <path d="M83 3 107 83l-12-5 24 61-16-5 33 63-24-9 31 64-20-10 34 68-76 9L5 309l39-65-29 12 38-70-27 12 35-65-17 6 29-62-14 3Z" fill="currentColor"/>
+        <path d="M83 3 78 310 5 309l39-65-29 12 38-70-27 12 35-65-17 6 29-62-14 3Z" fill="#dbce9b" opacity=".14"/>
+        <path d="m30 261 39-12m24-33 25 8m-74-54 32-16m15-10 16 6m-57 134 24-11m30-30 20 9" stroke="#dac69b" stroke-width="2.8" opacity=".25" fill="none"/>
+      </symbol>
+      <symbol id="branches" viewBox="0 0 170 363">
+        <path d="m66 362 14-137-6-53-48-61-14-50 13-3 15 44 38 38 9-44-11-62 9-2 17 70-6 55 31-37 16-58 12 2-17 66-37 60-7 125 15 47Z" fill="currentColor"/>
+        <path d="m41 106 18-51m43 101 47-8m-62-36 24-41m22 57 30-7M78 241l-19-40" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+        <path d="m87 331 4-104 6-24m42-96 6-22M25 67l9 23" fill="none" stroke="#c3a982" stroke-width="3" opacity=".5"/>
+      </symbol>
+      <symbol id="beech-canopy" viewBox="0 0 250 178">
+        <path d="m13 112 4-21 25-17 1-30 19-9 23-22 26 1L128 2l27 13 22-4 16 13 23 9 8 25 23 16-7 26 8 20-20 23-30 7-25 16-30-13-31 13-39-21-26 4-24-14Z" fill="currentColor"/>
+        <path d="m18 107 39-18 17 10 35-9 27 16 34-6 38 13 36-11-13 34-36 14-22 15-30-13-31 13-39-21-26 4-24-14Z" fill="#342e29" opacity=".16"/>
+        <path d="m49 71 29-13 21-1 28-17m-3 42 21-15 30 4m15-19 18 10m-146 50 27-4m87 18 31 2" fill="none" stroke="#f4ddad" stroke-width="3" opacity=".24" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="maple-canopy" viewBox="0 0 235 185">
+        <path d="m2 122 22-16 17-17-12-31 33 6 13-33 24 11L114 3l29 28 9 26 26-18 17 23 31-2-8 29 15 12-10 29-32 19-4 27-36-14-29 20-25-24-32 9-11-24-28 3Z" fill="currentColor"/>
+        <path d="m8 121 51-12 38 11 20-7 43 12 31-9 34 9-34 25-4 26-36-14-29 20-25-24-32 9-11-24-28 3Z" fill="#40352c" opacity=".17"/>
+        <path d="m56 83 21-10 19 5 17-32m15 50 24-18 29 6m-101 52 15-4 11 8m47-5 27 1" stroke="#f4ddad" stroke-width="3.3" opacity=".25" fill="none" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="forest-leaf" viewBox="0 0 28 24">
+        <path d="m0 14 8-7 5 2 3-7 9 4 2 10-10 6-7-3-7 3z" fill="currentColor"/>
+        <path d="m4 21 18-11" stroke="#f6dbab" opacity=".6" stroke-width="1.3"/>
+      </symbol>
+    </defs>
+
+    <rect width="960" height="540" fill="url(#forest-sky)"/>
+    <rect id="forest-winter-sky" width="960" height="540" fill="#b9c9c4" opacity="0"/>
+    <path d="M0 356 103 273l99 39 168-91 131 41 110-71 111 57 81-34 157 13v236H0Z" fill="#879374"/>
+    <path d="M0 376 119 341l98 15 133-58 157 26 193-71 260 40v245H0Z" fill="#677a60"/>
+    <g class="cut">
+      <use href="#spruce" x="22" y="146" width="110" height="261" style="color:#536955"/>
+      <use href="#spruce" x="132" y="160" width="84" height="202" style="color:#4d6354"/>
+      <use href="#spruce" x="305" y="170" width="75" height="176" style="color:#536b54"/>
+      <use href="#spruce" x="566" y="98" width="98" height="225" style="color:#526a55"/>
+      <use href="#spruce" x="640" y="103" width="106" height="258" style="color:#465f50"/>
+      <use href="#spruce" x="797" y="80" width="110" height="255" style="color:#486052"/>
+      <use href="#spruce" x="896" y="87" width="88" height="225" style="color:#536b58"/>
+    </g>
+    <path id="forest-floor" class="cut" d="M0 409q193 24 390-52t570-36v219H0Z" fill="#91a071"/>
+    <path d="M0 480q175-30 307-18 164 5 356-80 104-45 297-5v163H0Z" fill="#768660"/>
+    <path d="M0 523q181-72 428-53l109 70H0Z" fill="#556f56"/>
+    <path id="forest-snow" d="M0 433q108 8 175-13t169-40q54-5 95-22 92-41 173-33 142-63 348-15v215H0Z" fill="#e2e4d6" opacity="0"/>
+    <path id="forest-bank" class="cut" d="M580 540q90-64 215-66 89-25 165-9v75Z" fill="#4a6b55"/>
+
+    <g id="forest-branches" class="cut">
+      <use href="#branches" x="178" y="123" width="172" height="367" style="color:#6b5b4b"/>
+      <use href="#branches" x="391" y="74" width="192" height="406" style="color:#806957"/>
+    </g>
+    <g class="cut" id="forest-canopies">
+      <g id="forest-beech" color="#9ab174">
+        <use href="#beech-canopy" x="129" y="87" width="262" height="187"/>
+        <use href="#beech-canopy" x="102" y="171" width="160" height="112"/>
+        <use href="#beech-canopy" x="254" y="179" width="166" height="115"/>
+      </g>
+      <g id="forest-maple" color="#b1b976">
+        <use href="#maple-canopy" x="335" y="28" width="276" height="213"/>
+        <use href="#maple-canopy" x="331" y="129" width="158" height="122"/>
+        <use href="#maple-canopy" x="454" y="125" width="182" height="131"/>
+      </g>
+    </g>
+    <g class="cut">
+      <use href="#spruce" x="722" y="55" width="195" height="442" style="color:#395947"/>
+      <path d="m771 331 46-8m-63 66 66-10m4-120 44 14m-44 66 51 18" fill="none" stroke="#e8e9dc" stroke-width="6" stroke-linecap="round" id="spruce-snow" opacity="0"/>
+    </g>
+
+    <g id="forest-leaves" opacity="0">
+      <use href="#forest-leaf" x="197" y="242" width="21" height="18" style="color:#b37542"/>
+      <use href="#forest-leaf" x="232" y="264" width="16" height="14" style="color:#d79954"/>
+      <use href="#forest-leaf" x="314" y="226" width="23" height="20" style="color:#c98c44"/>
+      <use href="#forest-leaf" x="375" y="249" width="18" height="15" style="color:#ad6641"/>
+      <use href="#forest-leaf" x="444" y="208" width="26" height="23" style="color:#c57745"/>
+      <use href="#forest-leaf" x="491" y="229" width="21" height="17" style="color:#d89d4c"/>
+      <use href="#forest-leaf" x="535" y="196" width="23" height="19" style="color:#b16b43"/>
+      <use href="#forest-leaf" x="581" y="248" width="18" height="16" style="color:#d39a55"/>
+    </g>
+    <g id="forest-flakes" fill="#faf2db" opacity="0">
+      <circle cx="50" cy="121" r="3"/><circle cx="134" cy="162" r="4"/><circle cx="226" cy="105" r="3"/>
+      <circle cx="283" cy="240" r="4"/><circle cx="329" cy="170" r="3"/><circle cx="404" cy="101" r="4"/>
+      <circle cx="479" cy="213" r="3"/><circle cx="520" cy="146" r="4"/><circle cx="689" cy="177" r="3"/>
+      <circle cx="744" cy="214" r="4"/><circle cx="811" cy="97" r="3"/><circle cx="906" cy="195" r="4"/>
+      <circle cx="43" cy="355" r="4"/><circle cx="162" cy="317" r="3"/><circle cx="231" cy="345" r="4"/>
+      <circle cx="367" cy="349" r="3"/><circle cx="469" cy="304" r="4"/><circle cx="603" cy="326" r="3"/>
+      <circle cx="679" cy="285" r="4"/><circle cx="908" cy="310" r="3"/>
+    </g>
+
+    <rect width="960" height="540" filter="url(#paper-grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  </svg>
+  <div class="label" id="label-0"><small>Jaro</small><strong>Raší buk a klen</strong></div>
+  <div class="label next" id="label-1"><small>Léto</small><strong>Pod zelenou korunou</strong></div>
+  <div class="label next" id="label-2"><small>Podzim</small><strong>Listí se barví</strong></div>
+  <div class="label next" id="label-3"><small>Zima</small><strong>Smrky zůstávají zelené</strong></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+
+function changeLabel(next, time) {
+  timeline.to('#label-' + (next - 1), { opacity: 0, x: -8, duration: .22, ease: 'steps(4)' }, time);
+  timeline.fromTo('#label-' + next, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, time + .1);
+}
+
+
+timeline.fromTo('#forest-beech', { scale: .8 }, { scale: 1, duration: 2.82, svgOrigin: '265 219', ease: 'steps(25)' }, 0)
+  .fromTo('#forest-maple', { scale: .81 }, { scale: 1, duration: 3, svgOrigin: '485 180', ease: 'steps(26)' }, 0)
+  .to('#forest-beech', { attr: { color: '#678d57' }, duration: 1.05, ease: 'steps(9)' }, 2.7)
+  .to('#forest-maple', { attr: { color: '#5d8a58' }, duration: 1.15, ease: 'steps(10)' }, 2.74)
+  .to('#forest-canopies', { rotation: -1.5, svgOrigin: '378 270', duration: .66, repeat: 2, yoyo: true, ease: 'steps(6)' }, 3.8)
+  .to('#forest-beech', { attr: { color: '#b67644' }, duration: 1.04, ease: 'steps(12)' }, 5.85)
+  .to('#forest-maple', { attr: { color: '#d2a24b' }, duration: 1.12, ease: 'steps(12)' }, 5.85)
+  .to('#forest-floor', { attr: { fill: '#ad865a' }, duration: 1.1, ease: 'steps(12)' }, 6)
+  .to('#forest-leaves', { opacity: 1, duration: .5 }, 6.7)
+  .to('#forest-leaves use', { x: 62, y: 233, rotation: 94, duration: 2.15, stagger: .085, ease: 'steps(22)' }, 6.73)
+  .to('#forest-canopies', { y: 10, opacity: 0, duration: .9, ease: 'steps(12)' }, 8.67)
+  .to('#forest-leaves', { opacity: 0, duration: .6 }, 9.02)
+  .to('#forest-winter-sky, #forest-snow, #spruce-snow, #forest-flakes', { opacity: 1, duration: .8, stagger: .12, ease: 'steps(10)' }, 8.85)
+  .to('#forest-flakes', { x: 22, y: 141, duration: 3, ease: 'steps(32)' }, 9);
+changeLabel(1, 3);
+changeLabel(2, 6);
+changeLabel(3, 9);
+
+
+window.__timelines = window.__timelines || {};
+window.__timelines['pod-vrchmezim'] = timeline;
+</script>
+</body>
+</html>

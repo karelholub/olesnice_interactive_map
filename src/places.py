@@ -125,7 +125,8 @@ add('hotel-jirku','Bývalý hotel Jirků','Hostinec na dolní straně náměstí
  story=(
   'Při jedné z prvních sokolských slavností vyšel průvod od můstku u Maříkovy tkalcovny. Na náměstí se průvod zastavil k proslovům. Po cvičení hrála kapela a v hotelu Jirků následovala společná večeře a taneční večer.',
   'V Národním domě se konaly schůze a cvičilo se tu uvnitř. Venku měli Sokolové na Soumarově dvoře hrazdu vypůjčenou od jednoty z Nového Hrádku.',
- ))
+ ),
+ film={'title': 'Sokolský průvod Olešnicí', 'caption': 'Sokolský průvod Olešnicí · 12 s · Papírová scéna podle kroniky'})
 
 add('horni-hamr','Horní hamr','Železárna poháněná vodou z Horního rybníka',(50.3725789,16.317245),[
  ('1538','Hledání železné rudy','Podle územního plánu vyslalo opočenské panství do Olešnice horníky. Rudu dobývali v lese u hranice.'),
@@ -179,7 +180,8 @@ add('vapenka-cihalka','Vápenka a lom nad Číhalkou','Od vápence v lomu k pál
  'Značka ukazuje doložený odval pod cestou jihovýchodně od Číhalky. Poloha samotné pece je přibližná.',
  story=(
   'Na svahu nad Číhalkou leží odval, hromada kamene z někdejší těžby. Nedaleko odtud se z vápence pálením vyrábělo vápno. Kronika spojuje vápenku s tavírnou v Horní Olešnici, kam odtud vozili vápno ke zpracování rudy.',
- ))
+ ),
+ film={'title': 'Od vápence k hamru', 'caption': 'Od vápence k hamru · 12 s · Stylizovaná papírová scéna'})
 
 add('rudne-jamy','Rudné jámy nad Číhalkou','Stopy po dolování železné rudy v hraničním lese',(50.3772,16.3532),[
  ('1538','Horníci z Opočna','Územní plán uvádí, že opočenské panství vyslalo do Olešnice horníky hledat železnou rudu.'),
@@ -204,7 +206,8 @@ add('sokolska-plovarna','Zaniklá sokolská plovárna','Koupaliště v Tyršově
   ('Preslia · Poloha bývalého koupaliště','https://preslia.cz/map/pdf?id=35#page=116')],
  story=(
   'Sokolové koupili louku za Bubeníčkovou tkalcovnou a rozdělili ji na hřiště, cvičiště a koupaliště. Nejvíc práce dala plovárna. Na fotografii v kronice je vidět oblý břeh i řada kabin.',
- ))
+ ),
+ film={'title': 'Stavba sokolské plovárny', 'caption': 'Stavba sokolské plovárny · 12 s · Papírová scéna podle kroniky a dobového snímku'})
 
 add('povoden-1998','Povodeň na Olešence v roce 1998','Přívalová voda a zásah místních hasičů',(50.37209,16.31123),[
  ('22.–23. července 1998','Noční přívalové deště','Silné bouřky rozvodnily Olešenku i další horské toky. Lesy ČR zaznamenaly ničivý průtok také na Bělidle, přítoku Olešenky.'),
@@ -256,7 +259,8 @@ add('pod-vrchmezim','Přírodní rezervace Pod Vrchmezím','Horský smíšený l
  'Bod v mapě označuje polohu rezervace.',
  story=(
   'Pod hřebenem Vrchmezí rostou vedle smrků také buky a javory kleny. AOPK uvádí místní horské smrky jako zdroj osiva pro jejich odolnost v horském prostředí.',
- ))
+ ),
+ film={'title': 'Rok v lese pod Vrchmezím', 'caption': 'Rok v lese pod Vrchmezím · 12 s · Papírová ilustrace ročních období'})
 
 add('pansky-vrch','Louky na Panském vrchu','Evropsky významná lokalita nad Olešenkou',(50.377778,16.326667),[
  ('15. dubna 2005','První vyhlášení','Území o rozloze zhruba 69 hektarů bylo vyhlášeno evropsky významnou lokalitou.'),

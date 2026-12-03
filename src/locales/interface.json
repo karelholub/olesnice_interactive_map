@@ -62,6 +62,95 @@
     "error": "The animation could not be played. Try playing it again.",
     "footer": "The OpenStreetMap basemap shows the present-day landscape. The stories draw on Jaroslava Lemfeldová’s history of Olešnice, Historie městečka Olešnice.",
     "films": {
+      "sokolska-plovarna": [
+        "Building the Sokol lido",
+        "Building the Sokol lido · 12 s · Paper-cut scene based on the chronicle and period photograph",
+        [
+          [
+            0,
+            4,
+            "9 August 1933 · Lido construction begins"
+          ],
+          [
+            4,
+            8,
+            "7 October 1933 · The pool is filled"
+          ],
+          [
+            8,
+            12,
+            "The lido and changing cabins · After a period photograph"
+          ]
+        ]
+      ],
+      "hotel-jirku": [
+        "The Sokol parade through Olešnice",
+        "The Sokol parade through Olešnice · 12 s · Paper-cut scene based on the chronicle",
+        [
+          [
+            0,
+            4,
+            "The parade starts at the bridge over the Olešenka"
+          ],
+          [
+            4,
+            8,
+            "On the square · Forming ranks and speeches"
+          ],
+          [
+            8,
+            12,
+            "On the exercise field · Schoolboys drill with staffs"
+          ]
+        ]
+      ],
+      "vapenka-cihalka": [
+        "From limestone to the ironworks",
+        "From limestone to the ironworks · 12 s · Stylised paper-cut scene",
+        [
+          [
+            0,
+            4,
+            "Above Číhalka · Limestone from the quarry"
+          ],
+          [
+            4,
+            8,
+            "Making lime · Firing the kiln"
+          ],
+          [
+            8,
+            12,
+            "Horní Olešnice · Lime for the ironworks"
+          ]
+        ]
+      ],
+      "pod-vrchmezim": [
+        "A year in the forest below Vrchmezí",
+        "A year in the forest below Vrchmezí · 12 s · Paper-cut illustration of the seasons",
+        [
+          [
+            0,
+            3,
+            "Spring · Beech and sycamore bud"
+          ],
+          [
+            3,
+            6,
+            "Summer · Beneath the green canopy"
+          ],
+          [
+            6,
+            9,
+            "Autumn · Leaves turn colour"
+          ],
+          [
+            9,
+            12,
+            "Winter · The spruce trees stay green"
+          ]
+        ]
+      ],
       "kasna": [
         "Three faces of the fountain",
         "Three faces of the fountain · 12 s · Stylised interpretation based on historical sources",
@@ -206,6 +295,95 @@
     "error": "Die Animation konnte nicht abgespielt werden. Versuchen Sie es erneut.",
     "footer": "Die Grundkarte von OpenStreetMap zeigt die heutige Landschaft. Die Geschichten stützen sich auf Jaroslava Lemfeldovás Ortsgeschichte Historie městečka Olešnice.",
     "films": {
+      "sokolska-plovarna": [
+        "Der Bau des Sokol-Freibads",
+        "Der Bau des Sokol-Freibads · 12 s · Scherenschnittszene nach Chronik und historischem Foto",
+        [
+          [
+            0,
+            4,
+            "9. August 1933 · Der Bau des Freibads beginnt"
+          ],
+          [
+            4,
+            8,
+            "7. Oktober 1933 · Das Becken wird gefüllt"
+          ],
+          [
+            8,
+            12,
+            "Das Freibad mit Umkleidekabinen · Nach einem historischen Foto"
+          ]
+        ]
+      ],
+      "hotel-jirku": [
+        "Der Sokol-Festzug durch Olešnice",
+        "Der Sokol-Festzug durch Olešnice · 12 s · Scherenschnittszene nach der Chronik",
+        [
+          [
+            0,
+            4,
+            "Der Festzug beginnt an der Brücke über die Olešenka"
+          ],
+          [
+            4,
+            8,
+            "Auf dem Marktplatz · Aufstellung und Ansprachen"
+          ],
+          [
+            8,
+            12,
+            "Auf dem Turnplatz · Schüler turnen mit Stäben"
+          ]
+        ]
+      ],
+      "vapenka-cihalka": [
+        "Vom Kalkstein zum Hammerwerk",
+        "Vom Kalkstein zum Hammerwerk · 12 s · Stilisierte Scherenschnittszene",
+        [
+          [
+            0,
+            4,
+            "Oberhalb von Číhalka · Kalkstein aus dem Steinbruch"
+          ],
+          [
+            4,
+            8,
+            "Kalkherstellung · Brennen im Ofen"
+          ],
+          [
+            8,
+            12,
+            "Horní Olešnice · Kalk für das Hammerwerk"
+          ]
+        ]
+      ],
+      "pod-vrchmezim": [
+        "Ein Jahr im Wald unterhalb von Vrchmezí",
+        "Ein Jahr im Wald unterhalb von Vrchmezí · 12 s · Scherenschnitt zu den Jahreszeiten",
+        [
+          [
+            0,
+            3,
+            "Frühling · Buchen und Bergahorne treiben aus"
+          ],
+          [
+            3,
+            6,
+            "Sommer · Unter grünen Baumkronen"
+          ],
+          [
+            6,
+            9,
+            "Herbst · Die Blätter färben sich"
+          ],
+          [
+            9,
+            12,
+            "Winter · Die Fichten bleiben grün"
+          ]
+        ]
+      ],
       "kasna": [
         "Drei Ansichten des Brunnens",
         "Drei Ansichten des Brunnens · 12 s · Stilisierte Darstellung nach historischen Quellen",
@@ -350,6 +528,95 @@
     "error": "Nie udało się odtworzyć animacji. Spróbuj ponownie.",
     "footer": "Podkład OpenStreetMap przedstawia współczesny krajobraz. Opowieści opierają się na książce Jaroslavy Lemfeldovej Historie městečka Olešnice.",
     "films": {
+      "sokolska-plovarna": [
+        "Budowa kąpieliska Sokoła",
+        "Budowa kąpieliska Sokoła · 12 s · Scena z wycinanek według kroniki i dawnej fotografii",
+        [
+          [
+            0,
+            4,
+            "9 sierpnia 1933 · Początek budowy kąpieliska"
+          ],
+          [
+            4,
+            8,
+            "7 października 1933 · Napełnienie zbiornika"
+          ],
+          [
+            8,
+            12,
+            "Kąpielisko z przebieralniami · Według dawnej fotografii"
+          ]
+        ]
+      ],
+      "hotel-jirku": [
+        "Pochód Sokoła przez Olešnicę",
+        "Pochód Sokoła przez Olešnicę · 12 s · Scena z wycinanek według kroniki",
+        [
+          [
+            0,
+            4,
+            "Pochód wyrusza od mostku nad Olešenką"
+          ],
+          [
+            4,
+            8,
+            "Na rynku · Zbiórka i przemówienia"
+          ],
+          [
+            8,
+            12,
+            "Na placu ćwiczeń · Uczniowie ćwiczą z laskami gimnastycznymi"
+          ]
+        ]
+      ],
+      "vapenka-cihalka": [
+        "Od wapienia do kuźnicy",
+        "Od wapienia do kuźnicy · 12 s · Stylizowana scena z wycinanek",
+        [
+          [
+            0,
+            4,
+            "Nad Číhalką · Wapień z kamieniołomu"
+          ],
+          [
+            4,
+            8,
+            "Produkcja wapna · Wypalanie w piecu"
+          ],
+          [
+            8,
+            12,
+            "Horní Olešnice · Wapno dla kuźnicy"
+          ]
+        ]
+      ],
+      "pod-vrchmezim": [
+        "Rok w lesie pod Orlicą",
+        "Rok w lesie pod Orlicą · 12 s · Pory roku przedstawione w wycinankach",
+        [
+          [
+            0,
+            3,
+            "Wiosna · Buki i jawory wypuszczają pąki"
+          ],
+          [
+            3,
+            6,
+            "Lato · Pod zielonymi koronami"
+          ],
+          [
+            6,
+            9,
+            "Jesień · Liście zmieniają barwę"
+          ],
+          [
+            9,
+            12,
+            "Zima · Świerki pozostają zielone"
+          ]
+        ]
+      ],
       "kasna": [
         "Trzy odsłony fontanny",
         "Trzy odsłony fontanny · 12 s · Stylizowana scena na podstawie źródeł historycznych",

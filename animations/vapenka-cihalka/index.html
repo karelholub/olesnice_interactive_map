@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Od vápence k hamru</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #e7d4aa }
+.art { position: absolute; inset: 0; width: 100%; height: 100% }
+.cut { filter: drop-shadow(2px 4px 2px #241c2260) }
+.label {
+  position: absolute; top: 38px; left: 44px; padding: 14px 20px 16px;
+  min-width: 182px; max-width: 440px; color: #242f22; background: #f3e5c7;
+  box-shadow: 2px 5px 10px #211b2045;
+}
+.label small { display: block; margin-bottom: 5px; font: bold 17px/1.1 Arial, sans-serif; letter-spacing: .035em }
+.label strong { display: block; font: bold 35px/1.06 Georgia, serif }
+.next { opacity: 0 }
+
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="vapenka-cihalka" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <svg class="art" viewBox="0 0 960 540" aria-hidden="true">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="23" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+
+    <defs>
+      <linearGradient id="kiln-sky" x2="0" y2="1"><stop stop-color="#b5b79b"/><stop offset="1" stop-color="#dec395"/></linearGradient>
+      <symbol id="limestone" viewBox="0 0 46 36">
+        <path d="M1 22 13 5l19-4 14 15-6 15-22 4Z" fill="currentColor"/>
+        <path d="m1 22 17-3 13-16-3 20 12 8-22 4z" fill="#6f6857" opacity=".29"/>
+        <path d="m1 22 17-3 7 11" fill="none" stroke="#f4e3b8" stroke-width="1.7" opacity=".6"/>
+      </symbol>
+      <symbol id="fir" viewBox="0 0 110 200">
+        <path d="m52 113 10 2 3 81H44Z" fill="#554934"/>
+        <path d="m57 4 22 60-10-4 23 43-16-4 26 41-24-5 29 36-49 5L4 172l26-38-22 7 26-40-17 4 21-43-13 5z" fill="currentColor"/>
+        <path d="m57 10-6 164-47-2 26-38-22 7 26-40-17 4 21-43-13 5z" fill="#d0bb89" opacity=".13"/>
+      </symbol>
+      <pattern id="kiln-blocks" width="57" height="27" patternUnits="userSpaceOnUse">
+        <path d="M0 13h57M0 26h57m-44-13v13m28-13v13M0 0v13m29-13v13m28-13v13" stroke="#413c31" stroke-width="2.6" fill="none" opacity=".58"/>
+      </pattern>
+      <radialGradient id="hearth-light"><stop stop-color="#eca757"/><stop offset="1" stop-color="#a44d36" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="960" height="540" fill="url(#kiln-sky)"/>
+    <path d="M0 254 109 217l49 18 179-87 119 35 65-10 123 31 130-37 186 30v206H0Z" fill="#8a8c68"/>
+    <path d="M0 318q121-77 235-60l184 39q169 34 329-59l212 49v253H0Z" fill="#6b7959"/>
+    <g class="cut">
+      <use href="#fir" x="30" y="146" width="100" height="181" style="color:#4d6249"/>
+      <use href="#fir" x="126" y="145" width="80" height="173" style="color:#56654a"/>
+      <use href="#fir" x="782" y="152" width="88" height="166" style="color:#506149"/>
+      <use href="#fir" x="855" y="113" width="110" height="200" style="color:#445a44"/>
+    </g>
+    <path d="M0 393q335-70 530-51 167 20 430 14v184H0Z" fill="#b09a72"/>
+    <path d="M0 514q235-98 495-80 228 15 465-39v56q-267 36-416 29-313-18-440 60H0Z" fill="#d1b785"/>
+
+    <g id="lime-quarry">
+      <path class="cut" d="M0 321 74 291l52-60 82 10 46 43 82 33 71 76-52 46-93 5L0 502Z" fill="#978872"/>
+      <path d="M0 376 75 330l92-13 53-58 34 24-42 71-104 33L0 448Z" fill="#c6b38f"/>
+      <path d="m0 433 102-49 105-33 41-31 45 26-39 38-105 34L0 479Z" fill="#b29b76"/>
+      <path d="m0 474 115-47 131-39 66-33 39 36-28 25-181 42L0 501Z" fill="#8b7b63"/>
+      <path d="m12 401 138-65 62-55m-167 156 168-57 64-43m-130 103 110-35 45-27" stroke="#e1cba0" fill="none" stroke-width="3" opacity=".58"/>
+      <g class="cut">
+        <use href="#limestone" x="213" y="412" width="58" height="42" style="color:#caaf86"/>
+        <use href="#limestone" x="243" y="432" width="54" height="41" style="color:#dcc39c"/>
+        <use href="#limestone" x="192" y="443" width="54" height="41" style="color:#b4a084"/>
+      </g>
+    </g>
+
+    <g id="lime-kiln" class="cut" opacity="0">
+      <path d="M487 418 513 265l29-21h118l32 21 29 153Z" fill="#a49277"/>
+      <path d="M487 418 513 265l29-21h118l32 21 29 153Z" fill="url(#kiln-blocks)"/>
+      <path d="M660 245 692 265l29 153h-66V270Z" fill="#524739" opacity=".34"/>
+      <path d="M486 414h237v16H486z" fill="#675b45"/>
+      <path d="M550 417v-63q3-43 50-43t49 43v63Z" fill="#503e33" stroke="#ccb691" stroke-width="13"/>
+      <path d="M551 418v-64q3-39 48-39 43 0 48 39v64Z" fill="#403128"/>
+      <ellipse cx="599" cy="381" rx="72" ry="62" fill="url(#hearth-light)" opacity=".8"/>
+      <g id="lime-fire">
+        <path d="M564 409q-11-18 17-42-5 18 8 15 2-38 15-49-2 21 10 36 16-6 16-22 19 42 3 63z" fill="#d46f3d"/>
+        <path d="M581 411q-6-12 8-24 0 10 8 9 2-23 13-38 0 17 10 26 13 10 8 27Z" fill="#f3bd62"/>
+        <path d="m571 412 45-9 5 8-45 8zm25-10 41 8-6 8-37-8z" fill="#66432f"/>
+      </g>
+      <g id="lime-smoke" fill="#d5c9ab">
+        <path d="M541 225q-11-12 7-25 16-7 32 2 17 0 16 17-12 14-55 6z" opacity=".68"/>
+        <path d="M580 188q-19-12-3-31 22-18 52-5 33-5 41 19-4 24-70 25Z" opacity=".44"/>
+        <path d="M621 140q-10-22 26-27 21-15 45 1 36-10 47 14-7 24-82 21Z" opacity=".29"/>
+      </g>
+    </g>
+
+    <g class="cut" id="lime-cart">
+      <ellipse cx="311" cy="481" rx="76" ry="11" fill="#574b3e" opacity=".28"/>
+      <g id="cart-load">
+        <use href="#limestone" x="258" y="410" width="47" height="34" style="color:#dfc39a"/>
+        <use href="#limestone" x="302" y="400" width="49" height="37" style="color:#cdb48b"/>
+      </g>
+      <path d="m246 431 125 1-13 30H263Z" fill="#9c6746"/>
+      <path d="m249 439 118 1m-109 13h104" stroke="#734b36" stroke-width="3"/>
+      <path d="M371 441h43" stroke="#654b37" stroke-width="5" stroke-linecap="round"/>
+      <g id="cart-wheel" fill="none" stroke="#574435" stroke-width="4">
+        <circle cx="309" cy="462" r="22"/><path d="M309 441v42m-21-21h42m-35-15 29 30m0-31-30 30"/>
+      </g>
+      <circle cx="309" cy="462" r="5" fill="#75553a"/>
+    </g>
+
+    <g class="cut" id="lime-hamr" opacity="0">
+      <path d="M727 325h185v95H727z" fill="#b99068"/>
+      <path d="m712 331 80-68 74-1 67 69z" fill="#694d3d"/>
+      <path d="m872 293 7-56h19l4 79z" fill="#876c53"/>
+      <path d="M754 355h35v38h-35zm66-1h28v29h-28z" fill="#5c4d3e"/>
+      <path d="M827 354v28m-7-15h28" stroke="#dabb86" stroke-width="3"/>
+      <path d="M846 420q50-19 114-24v144h-53q-21-72-61-120z" fill="#759084"/>
+      <g id="hamr-wheel" fill="none" stroke="#5d4332" stroke-width="6">
+        <circle cx="890" cy="402" r="33"/>
+        <path d="M890 371v62m-31-31h62m-53-22 44 44m0-44-44 44"/>
+      </g>
+    </g>
+
+    <rect width="960" height="540" filter="url(#paper-grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  </svg>
+  <div class="label" id="label-0"><small>Nad Číhalkou</small><strong>Vápenec z lomu</strong></div>
+  <div class="label next" id="label-1"><small>Výroba vápna</small><strong>Pálení v peci</strong></div>
+  <div class="label next" id="label-2"><small>Horní Olešnice</small><strong>Vápno pro hamr</strong></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+
+function changeLabel(next, time) {
+  timeline.to('#label-' + (next - 1), { opacity: 0, x: -8, duration: .22, ease: 'steps(4)' }, time);
+  timeline.fromTo('#label-' + next, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, time + .1);
+}
+
+
+timeline.fromTo('#lime-cart', { x: -57, y: 8 }, { x: 87, y: 0, duration: 3.8, ease: 'steps(32)' }, 0)
+  .to('#cart-wheel', { rotation: 340, svgOrigin: '309 462', duration: 3.8, ease: 'steps(32)' }, 0)
+  .to('#lime-kiln', { opacity: 1, duration: .6, ease: 'steps(8)' }, 3.65)
+  .to('#lime-fire', { scaleY: .72, svgOrigin: '600 410', duration: .27, repeat: 14, yoyo: true, ease: 'steps(4)' }, 4)
+  .to('#lime-smoke path', { y: -16, x: 9, opacity: .14, duration: .76, stagger: .13, repeat: 4, yoyo: true, ease: 'steps(7)' }, 4.1)
+  .to('#cart-load', { filter: 'brightness(1.38) saturate(.4)', duration: .42 }, 7.65)
+  .to('#lime-quarry', { opacity: .52, duration: .65 }, 7.8)
+  .to('#lime-hamr', { opacity: 1, duration: .65, ease: 'steps(8)' }, 7.8)
+  .to('#lime-cart', { x: 421, y: -14, duration: 3.25, ease: 'steps(40)' }, 8)
+  .to('#cart-wheel', { rotation: 930, svgOrigin: '309 462', duration: 3.25, ease: 'steps(40)' }, 8)
+  .to('#hamr-wheel', { rotation: 100, svgOrigin: '890 402', duration: 4.15, ease: 'steps(48)' }, 7.85);
+changeLabel(1, 4);
+changeLabel(2, 8);
+
+
+window.__timelines = window.__timelines || {};
+window.__timelines['vapenka-cihalka'] = timeline;
+</script>
+</body>
+</html>

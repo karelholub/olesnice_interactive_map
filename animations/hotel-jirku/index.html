@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Sokolský průvod Olešnicí</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #e7d4aa }
+.art { position: absolute; inset: 0; width: 100%; height: 100% }
+.cut { filter: drop-shadow(2px 4px 2px #241c2260) }
+.label {
+  position: absolute; top: 38px; left: 44px; padding: 14px 20px 16px;
+  min-width: 182px; max-width: 440px; color: #242f22; background: #f3e5c7;
+  box-shadow: 2px 5px 10px #211b2045;
+}
+.label small { display: block; margin-bottom: 5px; font: bold 17px/1.1 Arial, sans-serif; letter-spacing: .035em }
+.label strong { display: block; font: bold 35px/1.06 Georgia, serif }
+.next { opacity: 0 }
+
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="hotel-jirku" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <svg class="art" viewBox="0 0 960 540" aria-hidden="true">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="23" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+
+    <defs>
+      <symbol id="marcher" viewBox="0 0 42 88">
+        <path d="M17 53 11 67 5 80l8 3 12-15 3-13Zm9 1 4 14 7 11 5-5-7-12-1-11Z" fill="#404039"/>
+        <path d="M2 81h12l-2 5H1Zm34-6 6 2v5H31Z" fill="#303530"/>
+        <path d="M11 22 22 19 34 22l3 34-28 1Z" fill="currentColor"/>
+        <path d="m13 26-9 13 4 15 5-2-2-13 9-11m11-3 10 14-5 13-5-2 3-9-9-14" fill="#ead7af"/>
+        <path d="m18 23 10-1-3 12-5-1z" fill="#a14d3c"/>
+        <circle cx="23" cy="13" r="8" fill="#cf9c74"/>
+        <path d="m13 10 4-7 13-1 3 10z" fill="#463b35"/>
+        <path d="m30 7 3-7 3 2-4 7z" fill="#b64535"/>
+      </symbol>
+      <symbol id="gymnast" viewBox="0 0 80 110">
+        <path d="M22 64h36l4 44H48l-8-27-8 27H19Z" fill="#434137"/>
+        <path d="M22 27h36l6 40H16Z" fill="#eee0bf"/>
+        <path d="m35 29 9-1 2 14-6 3z" fill="#ae503e"/>
+        <circle cx="40" cy="16" r="11" fill="#cb956f"/>
+        <path d="M29 15Q29 2 42 4l10 10-11-3z" fill="#564132"/>
+      </symbol>
+      <pattern id="cobbles" width="57" height="31" patternUnits="userSpaceOnUse">
+        <path d="M0 12h57M0 27h57m-44-15v15m28-15v15M0 0v12m28-12v12m29-12v12" fill="none" stroke="#84795c" stroke-width="1.7" opacity=".27"/>
+      </pattern>
+    </defs>
+    <rect width="960" height="540" fill="#d8cba6"/>
+    <path d="M0 249 71 203l64 12 88-56 81 30 55-23 87 28 120-57 96 24 97-15 65 21 136-35v251H0Z" fill="#a9ae80"/>
+    <path d="M0 266q150-52 249-26 133 36 201 2t256-24q146 21 254-17v256H0Z" fill="#8b966e"/>
+    <rect y="335" width="960" height="205" fill="#bdad89"/>
+    <rect y="342" width="960" height="198" fill="url(#cobbles)"/>
+
+    <g id="parade-bridge">
+      <path d="M0 434q291-35 468 19T960 440v100H0Z" fill="#6c8c84"/>
+      <path d="M0 457q245-28 394 9m265 16q167 8 301-16M25 500q250-25 371 5m179 9q181 15 315-4" stroke="#cee1c4" fill="none" stroke-width="3" opacity=".62"/>
+      <g class="cut">
+        <path d="M67 264h209v85H67z" fill="#c69461"/>
+        <path d="m45 267 70-52 119 1 65 51z" fill="#654a3a"/>
+        <path d="M79 281h27v29H79zm39 0h27v29h-27zm39 0h27v29h-27zm39 0h27v29h-27zm39 0h27v29h-27z" fill="#685337"/>
+        <path d="M91 281v29m39-29v29m39-29v29m39-29v29m39-29v29" stroke="#e0b778" stroke-width="3"/>
+        <path d="M468 379h346v115H468z" fill="#655c4b"/>
+        <path d="M472 467v-65l336-4v69h-47q-17-55-104-55-75 0-98 59z" fill="#a09576"/>
+        <path d="M468 395 814 389v20l-346 6z" fill="#d1be92"/>
+        <path d="M478 391v-35m69 34v-34m72 32v-35m69 33v-34m65 33v-34m52 33v-34m-328 4 328-5" fill="none" stroke="#5b5945" stroke-width="6"/>
+      </g>
+    </g>
+
+    <g id="parade-square" opacity="0">
+      <g class="cut">
+        <path d="M26 263h162v95H26z" fill="#c49b71"/>
+        <path d="M19 266 71 224l87 2 42 40z" fill="#a26c53"/>
+        <path d="M187 237h169v120H187z" fill="#e1c49b"/>
+        <path d="m174 237 98-55 92 55z" fill="#9c634b"/>
+        <path d="M358 254h144v103H358z" fill="#c39872"/>
+        <path d="m348 254 57-46 60 1 48 45z" fill="#855840"/>
+        <path d="M508 260h104v95H508z" fill="#dfbf96"/>
+        <path d="m500 262 50-42 32 2 41 40z" fill="#9b694c"/>
+        <path d="M660 151h124v143H660z" fill="#e6d1a7"/>
+        <path d="m649 159 50-49 61 2 36 47z" fill="#695148"/>
+        <path d="M766 108h50v183h-50z" fill="#dbbd8c"/>
+        <path d="M762 110q2-32 19-38l11-26 10 27q20 16 19 38z" fill="#625349"/>
+        <path d="M785 61h14m-7-14v19" stroke="#5c4d3e" stroke-width="3"/>
+        <path d="M683 173q12-19 24 0v45h-24zm43 0q12-19 24 0v45h-24zm58-41q8-10 15 0v21h-15z" fill="#665a4d"/>
+        <path d="M58 286h25v28H58zm60 0h25v28h-25zm97-29h29v33h-29zm79 0h29v33h-29zm86 22h23v29h-23zm62 0h23v29h-23zm82 0h18v27h-18zm47 0h18v27h-18z" fill="#68644d"/>
+        <path d="M249 356v-37q19-22 37 0v37z" fill="#765137"/>
+        <path d="M0 351q367 27 640-46t320 34v201H0Z" fill="#cdb58c"/>
+        <path d="M0 352q367 27 640-46t320 34v201H0Z" fill="url(#cobbles)"/>
+      </g>
+      <ellipse cx="665" cy="380" rx="72" ry="22" fill="#907a5c" opacity=".4"/>
+      <path class="cut" d="M610 375q11 21 56 21t58-20l-7-20H617Z" fill="#918871"/>
+      <ellipse cx="667" cy="358" rx="50" ry="14" fill="#779087"/>
+      <path d="M656 355v-28h21v28z" fill="#a3997c"/>
+    </g>
+
+    <g id="parade-line" class="cut">
+      <use href="#marcher" x="30" y="350" width="36" height="76" style="color:#d9c196"/>
+      <use href="#marcher" x="77" y="358" width="36" height="76" style="color:#a75342"/>
+      <use href="#marcher" x="123" y="346" width="40" height="82" style="color:#c3a16f"/>
+      <use href="#marcher" x="178" y="359" width="41" height="84" style="color:#98473d"/>
+      <use href="#marcher" x="226" y="350" width="39" height="81" style="color:#e2c6a0"/>
+      <use href="#marcher" x="277" y="342" width="44" height="91" style="color:#a75342"/>
+      <path d="M300 392v-120" stroke="#5b4938" stroke-width="4" stroke-linecap="round"/>
+      <g id="parade-flag"><path d="M301 273q31-13 53-4l-3 36q-25-10-50 2z" fill="#efe2c3"/>
+        <path d="M301 289q31-10 52-3l-2 19q-25-10-50 2z" fill="#ad514a"/>
+        <path d="m301 273 23 12-23 22z" fill="#557889"/></g>
+    </g>
+
+    <g id="parade-field" opacity="0">
+      <path d="M0 331q235-53 537-36 192 11 423 58v187H0Z" fill="#8c9a68"/>
+      <path d="M0 453q258-67 448-35 299 44 512-1v123H0Z" fill="#aaa776"/>
+      <path d="M92 344q421 74 776 0" fill="none" stroke="#605742" stroke-width="3"/>
+      <g fill="#eaddbd">
+        <path d="m180 357 19 3-12 21zm143 17 20 1-12 21zm141 6h20l-9 22zm143-3 19-1-9 23zm141-13 18-3-7 23z"/>
+      </g>
+      <g fill="#ae594c">
+        <path d="m248 366 19 2-11 21zm143 13h20l-9 22zm144 0h20l-9 22zm141-8 18-2-8 22z"/>
+      </g>
+      <g class="cut">
+        <use href="#gymnast" x="235" y="404" width="70" height="96"/>
+        <use href="#gymnast" x="370" y="404" width="70" height="96"/>
+        <use href="#gymnast" x="505" y="404" width="70" height="96"/>
+        <use href="#gymnast" x="640" y="404" width="70" height="96"/>
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <g class="gymnast-arms"><path d="m258 432-20 21m45-21 20 21" stroke="#ede0c0" stroke-width="10"/><path d="M230 451h81" stroke="#5a462f" stroke-width="4"/></g>
+        <g class="gymnast-arms"><path d="m393 432-20 21m45-21 20 21" stroke="#ede0c0" stroke-width="10"/><path d="M365 451h81" stroke="#5a462f" stroke-width="4"/></g>
+        <g class="gymnast-arms"><path d="m528 432-20 21m45-21 20 21" stroke="#ede0c0" stroke-width="10"/><path d="M500 451h81" stroke="#5a462f" stroke-width="4"/></g>
+        <g class="gymnast-arms"><path d="m663 432-20 21m45-21 20 21" stroke="#ede0c0" stroke-width="10"/><path d="M635 451h81" stroke="#5a462f" stroke-width="4"/></g>
+      </g>
+    </g>
+
+    <rect width="960" height="540" filter="url(#paper-grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  </svg>
+  <div class="label" id="label-0"><small>Sokolský průvod</small><strong>Od můstku přes Olešenku</strong></div>
+  <div class="label next" id="label-1"><small>Na náměstí</small><strong>Nástup a proslovy</strong></div>
+  <div class="label next" id="label-2"><small>Na cvičišti</small><strong>Cvičení žáků s tyčemi</strong></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+
+function changeLabel(next, time) {
+  timeline.to('#label-' + (next - 1), { opacity: 0, x: -8, duration: .22, ease: 'steps(4)' }, time);
+  timeline.fromTo('#label-' + next, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, time + .1);
+}
+
+
+timeline.fromTo('#parade-line', { x: 100 }, { x: 526, duration: 4, ease: 'steps(48)' }, 0)
+  .to('#parade-line use', { y: -7, duration: .22, repeat: 15, yoyo: true, stagger: .045, ease: 'steps(3)' }, 0)
+  .to('#parade-flag', { scaleX: .87, svgOrigin: '301 273', duration: .33, repeat: 19, yoyo: true, ease: 'steps(3)' }, 0)
+  .to('#parade-bridge', { opacity: 0, duration: .35 }, 3.8)
+  .to('#parade-square', { opacity: 1, duration: .48 }, 3.8)
+  .fromTo('#parade-line', { x: 236, y: -5 }, { x: 290, y: -5, duration: .85, ease: 'steps(12)', immediateRender: false }, 4)
+  .to('#parade-line, #parade-square', { opacity: 0, duration: .4 }, 7.72)
+  .to('#parade-field', { opacity: 1, duration: .48 }, 7.72)
+  .to('.gymnast-arms', { y: -37, duration: .62, yoyo: true, repeat: 4, stagger: .08, ease: 'steps(8)' }, 8.32);
+changeLabel(1, 4);
+changeLabel(2, 8);
+
+
+window.__timelines = window.__timelines || {};
+window.__timelines['hotel-jirku'] = timeline;
+</script>
+</body>
+</html>
