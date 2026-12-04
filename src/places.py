@@ -325,7 +325,8 @@ add('zelinkuv-mlyn','Zelinkův mlýn ve Rzech','Mlýn, který po požáru vystř
  'Kronika Dlouhého a Rzů klade požár na 28. prosince 1898, databáze Vodní mlýny do roku 1899. Areál je nepřístupný.',
  story=(
   'Když mlýn vyhořel, na jeho místě vznikla tkalcovna. Podle Bošova vyprávění bratři Novotní šetřili, kde se dalo, a pořídili použité stavy i okna. Podobná proměna čekala proti proudu Olešenky také Vogelův mlýn.',
- ))
+ ),
+ film={'title': 'Od mlýna k tkalcovně', 'caption': 'Od mlýna k tkalcovně · 12 s · Papírová scéna podle vyprávění Antonína Boše'})
 
 add('kostel-sedlonov','Kostel Všech svatých v Sedloňově','Někdejší farnost Olešnice a příběh dvou zvonů',(50.3409306,16.3137056),[
  ('1711','Dokončení barokního kostela','Podle obce se ze staršího dřevěného kostela dochoval oltář svaté Markéty, dnes v boční kapli.'),

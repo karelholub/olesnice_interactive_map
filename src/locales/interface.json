@@ -62,6 +62,27 @@
     "error": "The animation could not be played. Try playing it again.",
     "footer": "The OpenStreetMap basemap shows the present-day landscape. The stories draw on Jaroslava Lemfeldová’s history of Olešnice, Historie městečka Olešnice.",
     "films": {
+      "zelinkuv-mlyn": [
+        "From mill to weaving shop",
+        "From mill to weaving shop · 12 s · Paper-cut scene based on Antonín Boš’s account",
+        [
+          [
+            0,
+            3.8,
+            "Zelinka Mill in Rzy catches fire"
+          ],
+          [
+            3.8,
+            7.85,
+            "Kubín, the tenant, saves sacks of grain and flour"
+          ],
+          [
+            7.85,
+            12,
+            "After the fire, a weaving shop replaces the mill"
+          ]
+        ]
+      ],
       "sokolska-plovarna": [
         "Building the Sokol lido",
         "Building the Sokol lido · 12 s · Paper-cut scene based on the chronicle and period photograph",
@@ -295,6 +316,27 @@
     "error": "Die Animation konnte nicht abgespielt werden. Versuchen Sie es erneut.",
     "footer": "Die Grundkarte von OpenStreetMap zeigt die heutige Landschaft. Die Geschichten stützen sich auf Jaroslava Lemfeldovás Ortsgeschichte Historie městečka Olešnice.",
     "films": {
+      "zelinkuv-mlyn": [
+        "Von der Mühle zur Weberei",
+        "Von der Mühle zur Weberei · 12 s · Scherenschnittszene nach dem Bericht von Antonín Boš",
+        [
+          [
+            0,
+            3.8,
+            "Die Zelinka-Mühle in Rzy brennt"
+          ],
+          [
+            3.8,
+            7.85,
+            "Der Pächter Kubín rettet Säcke mit Getreide und Mehl"
+          ],
+          [
+            7.85,
+            12,
+            "Nach dem Brand entsteht an der Stelle der Mühle eine Weberei"
+          ]
+        ]
+      ],
       "sokolska-plovarna": [
         "Der Bau des Sokol-Freibads",
         "Der Bau des Sokol-Freibads · 12 s · Scherenschnittszene nach Chronik und historischem Foto",
@@ -528,6 +570,27 @@
     "error": "Nie udało się odtworzyć animacji. Spróbuj ponownie.",
     "footer": "Podkład OpenStreetMap przedstawia współczesny krajobraz. Opowieści opierają się na książce Jaroslavy Lemfeldovej Historie městečka Olešnice.",
     "films": {
+      "zelinkuv-mlyn": [
+        "Od młyna do tkalni",
+        "Od młyna do tkalni · 12 s · Scena z wycinanek według relacji Antonína Boša",
+        [
+          [
+            0,
+            3.8,
+            "Pożar młyna Zelinki w Rzach"
+          ],
+          [
+            3.8,
+            7.85,
+            "Dzierżawca Kubín ratuje worki z ziarnem i mąką"
+          ],
+          [
+            7.85,
+            12,
+            "Po pożarze na miejscu młyna powstaje tkalnia"
+          ]
+        ]
+      ],
       "sokolska-plovarna": [
         "Budowa kąpieliska Sokoła",
         "Budowa kąpieliska Sokoła · 12 s · Scena z wycinanek według kroniki i dawnej fotografii",

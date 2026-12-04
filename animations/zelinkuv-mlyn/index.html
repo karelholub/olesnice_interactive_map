@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Od mlýna k tkalcovně</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #e7d4aa }
+.art { position: absolute; inset: 0; width: 100%; height: 100% }
+.cut { filter: drop-shadow(2px 4px 2px #241c2260) }
+.label {
+  position: absolute; top: 38px; left: 44px; padding: 14px 20px 16px;
+  min-width: 182px; max-width: 440px; color: #242f22; background: #f3e5c7;
+  box-shadow: 2px 5px 10px #211b2045;
+}
+.label small { display: block; margin-bottom: 5px; font: bold 17px/1.1 Arial, sans-serif; letter-spacing: .035em }
+.label strong { display: block; font: bold 35px/1.06 Georgia, serif }
+.next { opacity: 0 }
+.label { max-width: 500px }
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="zelinkuv-mlyn" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <svg class="art" viewBox="0 0 960 540" aria-hidden="true">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="23" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+
+    <defs>
+      <linearGradient id="night-sky" x2="0" y2="1">
+        <stop stop-color="#293b45"/>
+        <stop offset="1" stop-color="#80706a"/>
+      </linearGradient>
+      <radialGradient id="fire-glow">
+        <stop stop-color="#e98242" stop-opacity=".85"/>
+        <stop offset="1" stop-color="#a44c34" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="window-opening"><path d="M578 242h120v95H578z"/></clipPath>
+      <symbol id="flame" viewBox="0 0 70 122">
+        <path d="M13 120Q-9 96 14 67q-5 25 12 23-8-28 15-54 9-11 5-34 25 30 14 63 17 26 6 46l-10 9Z" fill="#c15538"/>
+        <path d="M28 119q-16-16-4-38 4 15 11 8-7-15 9-38 0 19 10 36 11 15 2 32Z" fill="#f3a955"/>
+        <path d="M39 118q-9-13 3-31 2 14 9 18l-3 13Z" fill="#f5d490"/>
+      </symbol>
+      <symbol id="sack" viewBox="0 0 54 68">
+        <path d="m19 5 15 3 6-4-4 14q15 9 17 32-1 16-25 16Q4 67 1 54q2-24 19-37Z" fill="currentColor"/>
+        <path d="m20 17 16 1m-15-3 14 1M9 49q0-12 9-18" fill="none" stroke="#674a37" opacity=".65" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M1 54q16 4 26 0 13 3 25-3-1 13-25 15Q4 67 1 54Z" fill="#554034" opacity=".22"/>
+      </symbol>
+      <pattern id="mill-boards" width="72" height="22" patternUnits="userSpaceOnUse">
+        <path d="M0 1h72m-58 9 22-2m10 9 17-2" stroke="#2b2830" stroke-width="2" fill="none" opacity=".35"/>
+      </pattern>
+      <pattern id="loom-warp" width="8" height="20" patternUnits="userSpaceOnUse">
+        <path d="M2 0v20m4-20v20" stroke="#eacb8d" stroke-width="1"/>
+      </pattern>
+      <pattern id="woven-thread" width="18" height="9" patternUnits="userSpaceOnUse">
+        <path d="M0 1h18M0 5h18m-14-4v4m9-4v4" stroke="#9e684c" stroke-width=".8" opacity=".64"/>
+      </pattern>
+    </defs>
+
+    <!-- The mill and the window stay in the same position as the camera moves closer. -->
+    <g id="night">
+      <rect width="960" height="540" fill="url(#night-sky)"/>
+      <path d="M0 264q92-39 167-83l133 32 126-48 83 36 186-51 136 29 129-9v234H0Z" fill="#52605a"/>
+      <path class="cut" d="M0 316q43-75 151-88 84 26 179 24l103 52 258-90 68-54 72 33 129-18v365H0Z" fill="#3b544e"/>
+      <g fill="#283f3a">
+        <path d="m112 177 24 68-8-4 27 47h-80l25-48-8 5Zm71 4 25 69-10-4 26 46h-82l28-46-11 4Zm600-51 26 78-10-5 24 51h-79l25-53-10 6Zm62-14 26 79-10-4 24 51h-80l25-53-10 6Z"/>
+      </g>
+      <path d="M0 376q161-43 341-36 250 19 463-42l156-6v248H0Z" fill="#635c4d"/>
+      <path d="M0 404q210-45 384-10t576-22v168H0Z" fill="#89775c"/>
+      <path d="M0 445q136-45 252-19c103 24 154 44 260 40q-140 32-247 3T0 499Z" fill="#4a7473"/>
+      <path d="M0 460q113-36 208-17m-105 30q84-16 149 0m-67-40q54 0 97 14" stroke="#b1bab0" stroke-width="2.5" opacity=".55" fill="none" stroke-linecap="round"/>
+      <path d="M0 505q83-32 174-15l139 50H0Z" fill="#4e5e48"/>
+
+      <ellipse cx="507" cy="296" rx="322" ry="209" fill="url(#fire-glow)" opacity=".64"/>
+      <g id="smoke" fill="#464441">
+        <path d="M525 186q-40-26-19-49 14-23 51-16-10-31 26-40 23-9 48 10 28-14 51 3 25 17 12 45 37 31-20 58z" opacity=".64"/>
+        <path d="M602 116q-28-20-6-44 12-15 35-11-3-19 38-25 34-8 48 15 31-6 54 10 22 17-2 40-48 18-167 15z" opacity=".48"/>
+        <path d="M670 76q-26-17-2-33 20-11 47-3 21-17 42-11 20 3 25 11 41-4 49 18-40 27-161 18z" opacity=".4"/>
+      </g>
+      <g id="old-mill" class="cut">
+        <path d="M350 235h392v163H350z" fill="#856341"/>
+        <path d="M350 235h392v163H350z" fill="url(#mill-boards)"/>
+        <path d="M350 356h392v42H350z" fill="#655c4c"/>
+        <path d="m350 355 63 6 67-7 81 6 88-5 93 5m-382 18h371" fill="none" stroke="#aa8d64" opacity=".54" stroke-width="3"/>
+        <path d="m319 242 97-101 217 3 131 97z" fill="#584034"/>
+        <path d="m319 242 97-101 212 3-7 12-185 3-88 83z" fill="#876045"/>
+        <path d="m359 226 91-74m20 7-76 77m111-75-73 75m103-74-57 73m93-74-42 71m85-67-41 69" fill="none" stroke="#bd8659" stroke-width="2" opacity=".39"/>
+        <path d="m595 167 9-60h27l6 88Z" fill="#71584a"/>
+        <path d="M440 266h54v54h-54zm72-6h36v51h-36zm186 5h30v35h-30z" fill="#392f30"/>
+        <path d="M440 294h54m-27-28v54m63-60v51m183-46v35" fill="none" stroke="#af8560" stroke-width="4"/>
+        <path d="M569 231h136v113H569z" fill="#4e362e"/>
+        <path d="M578 242h120v95H578z" fill="#733d2f"/>
+        <ellipse cx="641" cy="289" rx="70" ry="56" fill="url(#fire-glow)" clip-path="url(#window-opening)"/>
+      </g>
+      <g id="roof-fire" class="cut">
+        <use href="#flame" x="416" y="126" width="62" height="108"/>
+        <use href="#flame" x="484" y="82" width="80" height="137"/>
+        <use href="#flame" x="564" y="115" width="65" height="116"/>
+        <use href="#flame" x="631" y="153" width="44" height="77"/>
+        <use href="#flame" x="494" y="269" width="35" height="72" opacity=".7"/>
+      </g>
+      <g id="mill-wheel" class="cut" fill="none">
+        <circle cx="353" cy="401" r="61" stroke="#302a27" stroke-width="13"/>
+        <circle cx="353" cy="401" r="60" stroke="#8f6346" stroke-width="7"/>
+        <path d="M353 337v128m-64-64h128m-109-46 90 91m0-91-90 91" stroke="#7c563e" stroke-width="7"/>
+        <circle cx="353" cy="401" r="10" fill="#a76b43" stroke="#4b3930" stroke-width="4"/>
+      </g>
+      <g id="embers" fill="#f4b673">
+        <path d="m458 114 4-5 6 6-4 7zm90-10 5-4 7 5-3 6zm-12-33 3-5 6 4-4 6zm88 55 5-3 4 4-2 6zm52-6 4-5 6 6-4 4z"/>
+      </g>
+      <g id="kubin" clip-path="url(#window-opening)" opacity="0">
+        <path d="M582 337 591 305q6-23 32-19l22 10 15 39z" fill="#a48162"/>
+        <path d="m596 294 24-5 9 31-24 9z" fill="#60565a"/>
+        <circle cx="620" cy="278" r="13" fill="#c58f66"/>
+        <path d="M606 277q-5-16 14-17l15 5-5 9-10-4z" fill="#4a3830"/>
+        <path id="kubin-arm" d="m622 300 18 15 31 1" stroke="#d3a47a" stroke-width="9" stroke-linecap="round" fill="none"/>
+      </g>
+      <path d="M569 231h136v113H569zM578 242v95h120v-95z" fill="#966d4d" fill-rule="evenodd"/>
+      <path d="M565 338h145v10H565z" fill="#c09a6b" class="cut"/>
+      <g id="grain-sack" opacity="0">
+        <use href="#sack" x="644" y="294" width="42" height="52" style="color:#cda16f"/>
+      </g>
+      <g id="flour-sack" opacity="0">
+        <use href="#sack" x="643" y="294" width="41" height="51" style="color:#e0c596"/>
+      </g>
+      <ellipse id="sack-pile-shadow" cx="782" cy="432" rx="94" ry="13" fill="#312e30" opacity="0"/>
+    </g>
+
+    <g id="rebuild" opacity="0">
+      <path d="M0 0h960v540H0z" fill="#cbc6a1"/>
+      <path d="M0 268q119-98 213-41 73 32 155-11t159-14q119 18 257-61 83 21 176 9v272H0Z" fill="#83936f"/>
+      <path d="M0 367q220-57 453-23 193 22 507-44v240H0Z" fill="#aaa477"/>
+      <path d="M0 445q136-45 252-19c103 24 154 44 260 40q-140 32-247 3T0 499Z" fill="#73938a"/>
+      <path d="M0 505q83-32 174-15l139 50H0Z" fill="#6d815f"/>
+      <path d="m337 379 89-11 38 7 62-4 110 6 96-3 39 19-30 20-397 1z" fill="#81705a"/>
+      <g id="new-workshop" class="cut" opacity="0">
+        <path d="M351 229h407v173H351z" fill="#d0aa78"/>
+        <path d="M351 229h407v173H351z" fill="url(#mill-boards)"/>
+        <path d="M351 376h407v26H351z" fill="#9d8b6a"/>
+        <path d="M653 315h55v87h-55z" fill="#9a734e"/>
+        <g id="workshop-windows">
+          <path d="M387 274h59v70h-59zm83 0h59v70h-59zm83 0h59v70h-59zm134-7h38v39h-38z" fill="#626f65" stroke="#75543c" stroke-width="5"/>
+          <path d="M417 274v69m-30-35h59m54-34v69m-30-35h59m54-34v69m-30-35h59m94-41v39m-19-20h38" stroke="#d7bb8d" stroke-width="4"/>
+        </g>
+      </g>
+      <path id="workshop-roof" class="cut" d="m324 239 107-75 227 1 124 74z" fill="#936650" opacity="0"/>
+    </g>
+
+    <!-- A loom in the workshop that was built after the fire. -->
+    <g id="weaving" opacity="0">
+      <path d="M0 0h960v540H0z" fill="#b4a07a"/>
+      <path d="M0 0h960v372H0z" fill="#d2bd95"/>
+      <path d="M0 70h960m-960 73h960m-960 82h960m-960 77h960m-960 79h960" stroke="#9a805d" opacity=".44" stroke-width="4"/>
+      <path d="M0 368q526-19 960 0v172H0Z" fill="#a78b63"/>
+      <path d="M31 540 346 368m-130 172 215-171m-46 171 122-170m36 170 29-165m95 165-18-170m174 170-90-169" stroke="#775f49" stroke-width="3" opacity=".55"/>
+      <g class="cut">
+        <path d="M79 147h223v197H79z" fill="#715a47"/>
+        <path d="M91 159h199v170H91z" fill="#b8c2a6"/>
+        <path d="M91 278q67-60 104-42 31 19 95-5v98H91Z" fill="#748a69"/>
+        <path d="M91 293q94-61 199-24v60H91Z" fill="#8f9c6f"/>
+        <path d="M184 158h12v172h-12zM90 231h201v10H90z" fill="#866d52"/>
+        <path d="M72 328h239v12H72z" fill="#ab9368"/>
+      </g>
+      <path d="M557 470q126-41 263-14l60 29-64 22-314-3Z" fill="#594e3b" opacity=".34"/>
+      <g id="loom" class="cut">
+        <path d="M423 161h29v309h-29zm335 0h28v309h-28z" fill="#6c4938"/>
+        <path d="M414 153h381v21H414zm9 123h363v15H423zm0 133h363v20H423z" fill="#996541"/>
+        <path d="M479 194h254v181H479z" fill="#70513e"/>
+        <path d="M492 208h228v161H492z" fill="url(#loom-warp)"/>
+        <g id="reed">
+          <path d="M471 248h270v19H471z" fill="#ad7950"/>
+          <path d="M471 265h270v44H471z" fill="url(#loom-warp)"/>
+          <path d="M471 309h270" stroke="#513d34" stroke-width="7"/>
+        </g>
+        <path d="M480 349h253v52H480z" fill="#dab17e"/>
+        <path d="M480 349h253v52H480z" fill="url(#woven-thread)"/>
+        <path d="M470 395h274v15H470z" fill="#876044"/>
+        <path id="shuttle" d="m493 345 13-10h35l13 10-13 8h-35z" fill="#a9543d" stroke="#5d4334" stroke-width="2"/>
+        <g id="loom-wheel" stroke="#5c4c39" stroke-width="5" fill="none">
+          <circle cx="802" cy="368" r="38"/>
+          <path d="M802 331v74m-37-37h74m-63-26 52 52m0-52-52 52"/>
+        </g>
+        <path d="M790 368h24" stroke="#a97a4e" stroke-width="6"/>
+      </g>
+      <path d="M0 495q153 12 330-19l36 64H0Z" fill="#ac9066"/>
+      <path class="cut" d="M194 453h144v32H194z" fill="#6e5340"/>
+      <path d="m216 449 9-59h11l14 59zm42 0 7-77h12l12 77zm41 0 4-52h11l10 52z" fill="#e0c8a0"/>
+      <path d="M225 389h12m27-17h13m25 25h13m-99 52h34m9 0h30m10 0h25" stroke="#806044" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <rect width="960" height="540" filter="url(#paper-grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  </svg>
+  <div class="label" id="label-0"><small>Zelinkův mlýn ve Rzech</small><strong>Požár mlýna</strong></div>
+  <div class="label next" id="label-1"><small>Nájemce Kubín</small><strong>Zachraňuje obilí a mouku</strong></div>
+  <div class="label next" id="label-2"><small>Po požáru</small><strong>Na místě vyrostla tkalcovna</strong></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+
+function changeLabel(next, time) {
+  timeline.to('#label-' + (next - 1), { opacity: 0, x: -8, duration: .22, ease: 'steps(4)' }, time);
+  timeline.fromTo('#label-' + next, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, time + .1);
+}
+
+
+timeline.to('#roof-fire use', { scaleY: .72, scaleX: .92, transformOrigin: '50% 100%', duration: .28, repeat: 26, yoyo: true, stagger: .045, ease: 'steps(5)' }, 0)
+  .to('#mill-wheel', { rotation: -245, svgOrigin: '353 401', duration: 7.8, ease: 'steps(80)' }, 0)
+  .to('#smoke path', { x: 52, y: -25, duration: 4, stagger: .18, ease: 'steps(32)' }, 0)
+  .to('#embers path', { y: -44, x: 24, opacity: .13, duration: .92, repeat: 7, stagger: .06, ease: 'steps(9)' }, 0)
+  .to('#night', { scale: 1.26, x: -47, y: -34, svgOrigin: '706 310', duration: 1.06, ease: 'steps(16)' }, 2.8)
+  .to('#kubin', { opacity: 1, duration: .32, ease: 'steps(4)' }, 3.32)
+  .to('#kubin-arm', { rotation: -36, svgOrigin: '622 300', duration: .36, repeat: 3, repeatDelay: .44, yoyo: true, ease: 'steps(7)' }, 3.88)
+  .to('#sack-pile-shadow', { opacity: .3, duration: .4 }, 5.2)
+  .to('#rebuild', { opacity: 1, duration: .39, ease: 'steps(7)' }, 7.5)
+  .fromTo('#new-workshop', { y: 37, opacity: 0 }, { y: 0, opacity: 1, duration: .43, ease: 'steps(8)' }, 7.86)
+  .fromTo('#workshop-roof', { y: -26, opacity: 0 }, { y: 0, opacity: 1, duration: .42, ease: 'steps(8)' }, 8.16)
+  .to('#weaving', { opacity: 1, duration: .43, ease: 'steps(8)' }, 9.06)
+  .to('#reed', { y: 12, duration: .36, repeat: 6, yoyo: true, ease: 'steps(6)' }, 9.42)
+  .to('#shuttle', { x: 163, duration: .37, repeat: 6, yoyo: true, ease: 'steps(9)' }, 9.43)
+  .to('#loom-wheel', { rotation: 152, svgOrigin: '802 368', duration: 2.64, ease: 'steps(32)' }, 9.36);
+
+function tossSack(sack, time, distance, turn) {
+  timeline.set(sack, { opacity: 1 }, time);
+  timeline.to(sack, { x: distance * .52, y: -38, rotation: turn / 2, svgOrigin: '665 320', duration: .27, ease: 'steps(6)' }, time);
+  timeline.to(sack, { x: distance, y: 107, rotation: turn, duration: .47, ease: 'steps(10)' }, time + .27);
+}
+
+tossSack('#grain-sack', 4.2, 77, 80);
+tossSack('#flour-sack', 5.79, 128, -68);
+changeLabel(1, 3.8);
+changeLabel(2, 7.85);
+
+
+window.__timelines = window.__timelines || {};
+window.__timelines['zelinkuv-mlyn'] = timeline;
+</script>
+</body>
+</html>
