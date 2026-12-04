@@ -67,7 +67,7 @@ Seit 2020|Blick über die Grenze|Bei klarem Wetter sind das Adlergebirge, das Br
 Vor 1945|Ein Weg zur Arbeit und zum Einkauf|Ein Ortsbericht erinnert daran, wie Einwohner über Kutl nach Lewin zur Arbeit, zum Einkaufen oder zur Bahn gingen.
 Nach 1945|Geschlossene Grenze|Die Schließung nach dem Krieg unterbrach den alltäglichen Grenzverkehr.
 21. August 1968|Kolonnen aus Lewin|Die Chronik schildert, wie polnische Truppen aus Richtung Kutl eintrafen. Ein zeitgenössischer Bericht bestätigt, dass der Leiter der örtlichen Polizeidienststelle an jenem Morgen in Olešnice eine Stunde lang festgehalten wurde.
-31. Mai 1992|Für einen Tag geöffnet|Zum ersten Mal seit 47 Jahren war der Übergang für einen Tag geöffnet. Über 700 Menschen nutzten ihn.
+31. Mai 1992|Für einen Tag geöffnet|Zum ersten Mal seit 47 Jahren war der Übergang für einen Tag geöffnet. Über 700 Menschen nutzten ihn. Anlass war der Kindertag in Lewin.
 +Gemeinde · Geschichte des Grenzübergangs Kutl|Chronik, S. 82 · Olešnice im August 1968|Institut zur Erforschung totalitärer Regime · Zeitgenössischer Bericht, Punkt 87
 @cihalka|Bergbaude Číhalka|Ein Gasthof unterhalb des Vrchmezí
 1869|Eine Weinstube|Die in Frymburské ozvěny veröffentlichten Erinnerungen datieren die Weinstube auf 1869.
@@ -244,3 +244,21 @@ Ende des 19. Jahrhunderts|Brand der Mühle|Der Chronist Antonín Boš schildert,
 Beide Weltkriege|Die Glocken werden beschlagnahmt|Sedloňov verlor im Ersten Weltkrieg Glocken. Die in den 1920er-Jahren angeschafften Glocken wurden im Zweiten Weltkrieg ebenfalls beschlagnahmt.
 1992|Neue Glocken im Turm|Ehemalige deutsche Einwohner trugen zur Allerheiligenglocke bei. Die Einwohner des Dorfes finanzierten die Margaretenglocke.
 +Gemeinde Sedloňov · Kirche und Glocken|Chronik von Olešnice, S. 29 · Pfarrzugehörigkeit|Denkmalkatalog · Allerheiligenkirche|Tourismusportal Ostböhmen · Standort der Kirche
+@nadrazi-lewin|Bahnhof Lewin Kłodzki|Vom Grenzübergang Kutl zu den Zügen in Lewin|Bahnhof Lewin
+>Für manche Einwohner von Olešnice führte der Fußweg durch Kutl über den Lewiner Marktplatz hinaus bis zum Bahnhof am westlichen Ortsrand. Von dort fuhren Züge nach Kudowa und in der anderen Richtung nach Duszniki und Kłodzko.
+1902–1905|Ein Bahnhof westlich der Stadt|Der polnische Denkmalkatalog verzeichnet den Bau der Bahnhofsanlage mit einem hölzernen Empfangsgebäude westlich der Stadt.
+8. Juli 1905|Der erste Zug trifft ein|Eine grenzübergreifende Veröffentlichung zur Geschichte Lewins berichtet von der feierlichen Ankunft des ersten Zuges aus Duszniki am neuen Bahnhof.
+Vor 1945|Zu Fuß von Olešnice zum Zug|Laut einem Rückblick im Olešnicer Gemeindeblatt gingen die Einwohner durch Kutl nach Lewin, um dort den Zug zu nehmen, zu arbeiten oder einzukaufen.
++Polnisches Denkmalinstitut · Historischer Ortskern und Bahnhof|Geschichte Lewins, S. 26 · Erster Zug und historische Ansicht|Gemeinde Olešnice · Wege durch Kutl|PKP PLK · Lage des Bahnhaltepunkts
+@viadukt-lewin|Eisenbahnviadukt in Lewin|Sechs Steinbögen über dem Tal der Bystra|Lewiner Viadukt
+>Das steinerne Viadukt führt die Bahn in einem Bogen über das Tal der Bystra, auch Klikawa genannt. Auf einem historischen Foto des Museums in Wrocław sieht man einen Zug auf der Brücke und die Straße darunter.
+1903–1904|Bau des Viadukts|Laut einem Führer des Kreises Kłodzko begannen die Arbeiten im Herbst 1903 und endeten im Oktober 1904. Das polnische Denkmalinstitut nennt Sandstein aus Radków als Baumaterial.
+1905|Züge überqueren das Tal|Das Viadukt ging als Teil der Strecke von Kłodzko nach Kudowa in Betrieb.
+2005|Eine Gedenktafel für die Erbauer|Einwohner von Lewin ließen eine Gedenktafel für die Arbeiter, die die Brücke gebaut hatten, ins Mauerwerk einsetzen.
++Kreis Kłodzko · Bau und Gedenktafel|Polnisches Denkmalinstitut · Historischer Ortskern und Viadukt|Nationalmuseum in Wrocław · Historisches Foto|OpenStreetMap · Lage des Viadukts
+@rynek-lewin|Marktplatz in Lewin|Mariensäule, Stadtbrand und Häuser der Leinenhändler|Marktplatz Lewin
+>Laut Denkmalkatalog sind an manchen Steinportalen rund um den Platz Anker zu sehen. Sie waren das Zeichen der Leinenhändlerzunft. Einer dieser Händler war Ignatius Strauch, dessen Haus am Platz heute die Nummer 18 trägt.
+1687 und 1717|Säule und Statue auf dem Markt|Das polnische Denkmalinstitut datiert die Mariensäule auf 1687 und die Statue des heiligen Johannes Nepomuk auf 1717.
+1772–1776|Wiederaufbau nach dem Brand|Nach dem Brand von 1772 leitete der Baumeister Müller aus Kłodzko den Wiederaufbau des Rathauses und der meisten Häuser am Platz. Bezahlt wurden die Arbeiten aus der preußischen Königskasse.
+1902|Ein Brunnen auf dem Marktplatz|Laut Denkmalkatalog kam der Brunnen hinzu, nachdem Linden gepflanzt und der Platz gärtnerisch gestaltet worden war.
++Polnisches Denkmalinstitut · Historischer Ortskern und Marktplatz|Polnisches Denkmalinstitut · Kaufmannshaus Strauch|OpenStreetMap · Lage des Marktplatzes

@@ -461,7 +461,10 @@ const relatedStops = {
   kasna: ['hotel-jirku', 'pranyr', 'kutl'],
   kostel: ['hrbitov-sokol', 'kostel-sedlonov'],
   'kostel-sedlonov': ['kostel'],
-  kutl: ['kasna', 'prechod-cihalka'],
+  kutl: ['nadrazi-lewin', 'rynek-lewin', 'kasna', 'prechod-cihalka'],
+  'nadrazi-lewin': ['kutl', 'viadukt-lewin', 'rynek-lewin'],
+  'viadukt-lewin': ['nadrazi-lewin', 'rynek-lewin'],
+  'rynek-lewin': ['kutl', 'nadrazi-lewin', 'viadukt-lewin'],
   pranyr: ['skola', 'kasna'],
   'narodni-dum': ['hotel-jirku', 'sokolska-plovarna'],
   'hotel-jirku': ['narodni-dum', 'sokolska-plovarna', 'kasna', 'hrbitov-sokol'],
@@ -496,7 +499,7 @@ clusterPanel.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') closeCluster(true);
 });
 const areaRadius = 215;
-const bounds = {left:-4550, right:4850, top:-2900, bottom:3700};
+const bounds = {left:-4550, right:4850, top:-4500, bottom:3700};
 let selected = 'kasna';
 let width = 0;
 let height = 0;
@@ -759,6 +762,7 @@ function draw() {
   lines('street', '#f7f3e5', 1.5);
   lines('road', '#a59b7e', 4.5);
   lines('road', '#fff8e6', 3.1);
+  lines('rail', '#72685c', 1.4, [5, 3]);
   areas('buildings','#8b8b79');
   drawArea();
   drawLabels();
@@ -829,7 +833,7 @@ function resize() {
   pixelRatio = Math.min(devicePixelRatio || 1, 2);
   canvas.width = Math.round(width * pixelRatio);
   canvas.height = Math.round(height * pixelRatio);
-  minScale = Math.min(width / 11200, height / 6800);
+  minScale = Math.min(width / 11200, height / 8400);
   if (initial) {
     initial = false;
     if (width <= 540) {

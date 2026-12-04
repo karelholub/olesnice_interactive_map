@@ -67,7 +67,7 @@ Od 2020 roku|Widok ponad granicą|Przy dobrej widoczności z platformy widać G�
 Przed 1945 rokiem|Droga do pracy i na zakupy|Według miejscowej relacji mieszkańcy chodzili przez Kutl do Lewina do pracy, na zakupy i na pociąg.
 Po 1945 roku|Zamknięta granica|Powojenne zamknięcie granicy przerwało codzienny ruch.
 21 sierpnia 1968|Kolumny od strony Lewina|Kronika opisuje przyjazd polskiego wojska od strony Kutla. Meldunek z tamtego czasu potwierdza, że tego ranka komendanta miejscowego posterunku zatrzymano w Olešnicy na godzinę.
-31 maja 1992|Otwarcie na jeden dzień|Po 47 latach przejście otwarto po raz pierwszy na jeden dzień. Skorzystało z niego ponad 700 osób.
+31 maja 1992|Otwarcie na jeden dzień|Po 47 latach przejście otwarto po raz pierwszy na jeden dzień. Skorzystało z niego ponad 700 osób. Okazją był Dzień Dziecka w Lewinie.
 +Gmina · Historia przejścia w Kutlu|Kronika, s. 82 · Olešnice w sierpniu 1968 roku|Instytut Badania Reżimów Totalitarnych · Meldunek z epoki, punkt 87
 @cihalka|Schronisko Číhalka|Gospoda pod Orlicą
 1869|Winiarnia|Według wspomnień opublikowanych w Frymburské ozvěny winiarnia powstała w 1869 roku.
@@ -244,3 +244,21 @@ Koniec XIX wieku|Pożar młyna|Kronikarz Antonín Boš opisał, jak dzierżawca 
 Obie wojny światowe|Rekwizycja dzwonów|Sedloňov stracił dzwony podczas pierwszej wojny światowej. Ich następców z lat 20. zarekwirowano podczas drugiej wojny światowej.
 1992|Nowe dzwony na wieży|Dawni niemieccy mieszkańcy wsparli zakup dzwonu Wszystkich Świętych, a mieszkańcy wsi sfinansowali dzwon św. Małgorzaty.
 +Gmina Sedloňov · Kościół i dzwony|Kronika Olešnicy, s. 29 · Przynależność parafialna|Katalog zabytków · Kościół Wszystkich Świętych|Portal turystyczny Czech Wschodnich · Położenie kościoła
+@nadrazi-lewin|Dworzec kolejowy w Lewinie Kłodzkim|Dokąd chodzili mieszkańcy Olešnicy na pociąg|Dworzec w Lewinie
+>Dla niektórych mieszkańców Olešnicy droga przez Kutl nie kończyła się na lewińskim rynku. Szli dalej, do dworca na zachodnim krańcu miasta. Stamtąd linia wiodła w jedną stronę do Kudowy, a w drugą w kierunku Dusznik i Kłodzka.
+1902–1905|Dworzec na zachód od miasta|Polski katalog zabytków odnotowuje budowę zespołu stacyjnego z drewnianym budynkiem dworca na zachód od miasta.
+8 lipca 1905|Przyjazd pierwszego pociągu|Polsko-czeska publikacja o historii Lewina opisuje uroczysty wjazd pierwszego pociągu z Dusznik na nowy dworzec.
+Przed 1945 rokiem|Pieszo z Olešnicy na pociąg|Według wspomnienia w biuletynie Olešnicy mieszkańcy chodzili przez Kutl do Lewina na pociąg, do pracy i na zakupy.
++Narodowy Instytut Dziedzictwa · Historyczne centrum Lewina i dworzec|Historia Lewina, s. 26 · Pierwszy pociąg i dawny widok|Gmina Olešnice · Drogi przez Kutl|PKP PLK · Położenie przystanku kolejowego
+@viadukt-lewin|Wiadukt kolejowy w Lewinie|Sześć kamiennych łuków nad doliną Bystrej|Wiadukt w Lewinie
+>Kamienny wiadukt prowadzi linię kolejową po łuku nad doliną Bystrej, zwanej też Klikawą. Na dawnej fotografii ze zbiorów muzeum we Wrocławiu widać pociąg na moście i drogę poniżej.
+1903–1904|Budowa wiaduktu|Według przewodnika powiatu kłodzkiego budowa trwała od jesieni 1903 do października 1904 roku. Narodowy Instytut Dziedzictwa podaje, że użyto piaskowca z Radkowa.
+1905|Pociągi nad doliną|Wiadukt oddano do użytku jako część linii kolejowej z Kłodzka do Kudowy.
+2005|Tablica dla budowniczych|Mieszkańcy Lewina umieścili w kamiennej konstrukcji tablicę poświęconą ludziom, którzy zbudowali most.
++Powiat kłodzki · Budowa i tablica pamiątkowa|Narodowy Instytut Dziedzictwa · Historyczne centrum i wiadukt|Muzeum Narodowe we Wrocławiu · Dawna fotografia|OpenStreetMap · Położenie wiaduktu
+@rynek-lewin|Rynek w Lewinie|Kolumna maryjna, pożar i domy kupców płóciennych|Rynek w Lewinie
+>Według katalogu zabytków na niektórych kamiennych portalach przy rynku widać kotwice. Były znakiem cechu kupców płóciennych. Jednym z kupców był Ignatius Strauch, którego dom stoi dziś pod numerem 18.
+1687 i 1717|Kolumna i figura na rynku|Narodowy Instytut Dziedzictwa datuje kolumnę maryjną na 1687 rok, a figurę św. Jana Nepomucena na 1717 rok.
+1772–1776|Odbudowa po pożarze|Po pożarze w 1772 roku budowniczy Müller z Kłodzka kierował odbudową ratusza i większości domów przy rynku. Prace sfinansowano z pruskiej kasy królewskiej.
+1902|Fontanna na rynku|Według katalogu zabytków fontannę ustawiono po nasadzeniu lip i urządzeniu zieleni na rynku.
++Narodowy Instytut Dziedzictwa · Historyczne centrum i rynek|Narodowy Instytut Dziedzictwa · Dom kupca Straucha|OpenStreetMap · Położenie rynku

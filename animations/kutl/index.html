@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Tři časy přechodu v Kutlu</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #e7d4aa }
+.art { position: absolute; inset: 0; width: 100%; height: 100% }
+.cut { filter: drop-shadow(2px 4px 2px #241c2260) }
+.label {
+  position: absolute; top: 38px; left: 44px; padding: 14px 20px 16px;
+  min-width: 182px; max-width: 440px; color: #242f22; background: #f3e5c7;
+  box-shadow: 2px 5px 10px #211b2045;
+}
+.label small { display: block; margin-bottom: 5px; font: bold 17px/1.1 Arial, sans-serif; letter-spacing: .035em }
+.label strong { display: block; font: bold 35px/1.06 Georgia, serif }
+.next { opacity: 0 }
+.label { max-width: 550px }
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="kutl" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <svg class="art" viewBox="0 0 960 540" aria-hidden="true">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="23" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+
+    <defs>
+      <symbol id="walker" viewBox="0 0 42 86">
+        <path d="m18 52-5 15-10 14 8 4 14-17 2-14zm8 1 4 16 6 13 6-4-6-16-2-10z" fill="#504237"/>
+        <path d="m3 80 10 2-4 4H0zm33-2 6 1v6h-9z" fill="#3e3830"/>
+        <path d="M12 24q10-7 20-2l5 34H9Z" fill="currentColor"/>
+        <circle cx="23" cy="13" r="8" fill="#cf9d76"/>
+        <path d="M15 13q-2-12 9-12 8 0 9 10l-13-2z" fill="#584435"/>
+        <path d="m12 30-7 20 5 4 10-19m12-5 6 17-3 5-9-17" fill="#b38765"/>
+        <path d="m10 47 10-2 5 12-1 13H7L5 57Z" fill="#84613c"/>
+        <path d="M10 48q1-12 8-2" stroke="#48392f" stroke-width="2.1" fill="none"/>
+      </symbol>
+      <symbol id="fir-kutl" viewBox="0 0 99 180">
+        <path d="m46 115 10 2 3 62H43Z" fill="#63513b"/>
+        <path d="M50 0 71 50l-9-3 20 41-15-6 28 43-18-3 22 33-50 13L0 155l25-39-21 7 28-43-15 5 20-40-9 4z" fill="currentColor"/>
+        <path d="M50 5v160L0 155l25-39-21 7 28-43-15 5 20-40-9 4Z" fill="#f3deac" opacity=".14"/>
+      </symbol>
+      <symbol id="convoy-truck" viewBox="0 0 244 120">
+        <path d="M17 89h211l-6 15H27Z" fill="#4a493d"/>
+        <path d="M25 37h143v52H25Z" fill="#5b634b"/>
+        <path d="M23 45V31q12-19 25-18h97q14 0 25 17v15Z" fill="#74775a"/>
+        <path d="m29 36 32-8h77l25 9" stroke="#a4a080" stroke-width="2" fill="none"/>
+        <path d="M166 90V52l18-29h29l8 40 14 7v22Z" fill="#6c7152"/>
+        <path d="m183 34-10 18v12h37l-6-30Z" fill="#b3b5a3"/>
+        <path d="M184 71h20" stroke="#474b3f" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="59" cy="94" r="20" fill="#3c4038"/>
+        <circle cx="59" cy="94" r="9" fill="#969379"/>
+        <circle cx="202" cy="94" r="20" fill="#3c4038"/>
+        <circle cx="202" cy="94" r="9" fill="#969379"/>
+      </symbol>
+      <pattern id="bridge-courses" width="57" height="21" patternUnits="userSpaceOnUse">
+        <path d="M0 10h57M0 21h57m-44-11v11m28-11v11M0 0v10m29-10v10m28-10v10" fill="none" stroke="#70604d" stroke-width="1.2" opacity=".49"/>
+      </pattern>
+    </defs>
+
+    <g id="rail-scene">
+      <path d="M0 0h960v540H0z" fill="#c6c7a2"/>
+      <path d="M0 270q177-140 314-58t219-21q193-73 427 17v242H0Z" fill="#859873"/>
+      <path d="M0 303q153-68 288-45 143 37 253-17 178-61 419 27v272H0Z" fill="#6b845e"/>
+      <path d="M0 417q175-76 318-68 98 9 224-17t418 4v204H0Z" fill="#9fa473"/>
+      <path class="cut" d="M0 483q247-28 402-96l240-86 73 12q-170 42-314 120L209 540H0Z" fill="#cfb486"/>
+      <path d="M20 495q199-26 391-104m204-75 63-17" stroke="#e5cda4" stroke-width="2.5" opacity=".74" fill="none"/>
+      <g class="cut" style="color:#506c52">
+        <use href="#fir-kutl" x="30" y="188" width="98" height="172"/>
+        <use href="#fir-kutl" x="105" y="201" width="81" height="151"/>
+        <use href="#fir-kutl" x="850" y="163" width="106" height="184"/>
+      </g>
+      <g class="cut">
+        <path d="M384 287h576v34H409z" fill="#857764"/>
+        <path d="M534 287h426v63H534z" fill="#857764"/>
+        <path d="M534 289h426v6H534z" fill="#5f5347"/>
+        <path d="M620 205h198v81H620z" fill="#d2b185"/>
+        <path d="m603 207 64-46h106l61 46z" fill="#7f5144"/>
+        <path d="M648 226h22v24h-22zm41 0h22v24h-22zm82 0h22v24h-22z" fill="#646157"/>
+        <path d="M727 238h22v48h-22z" fill="#77553f"/>
+        <path d="M384 279h576v7H384z" fill="#594c40"/>
+        <path d="M384 287h576" stroke="#b69468" stroke-width="6" stroke-dasharray="14 12"/>
+      </g>
+      <g id="train" class="cut">
+        <path d="M730 248h171v23H730Z" fill="#5d483a"/>
+        <path d="M727 228h75v35h-75z" fill="#524e43"/>
+        <path d="M808 236h44v26h-44z" fill="#575447"/>
+        <path d="M854 213h38v54h-38z" fill="#464b41"/>
+        <path d="M890 239h44v24h-44z" fill="#535649"/>
+        <path d="M918 225h9v17h-9z" fill="#413c34"/>
+        <path d="M728 227h76m47-15h45" stroke="#8f6e4f" stroke-width="5"/>
+        <path d="M735 236h14v11h-14zm20 0h14v11h-14zm20 0h14v11h-14zm88-13h16v13h-16z" fill="#b3be9c"/>
+        <path d="M758 270h124" stroke="#946c4c" stroke-width="3"/>
+        <g fill="#453e36">
+          <circle cx="742" cy="271" r="8"/><circle cx="787" cy="271" r="8"/>
+          <circle cx="829" cy="271" r="8"/><circle cx="867" cy="271" r="10"/><circle cx="902" cy="271" r="10"/>
+        </g>
+        <path id="train-steam" d="M908 217q-23-8-32-14-35-2-36-16 8-17 33-9 22-13 40 8 26-9 42 8 12 20-47 23z" fill="#f0ddba" opacity=".6"/>
+      </g>
+      <g id="rail-walkers" class="cut">
+        <use href="#walker" x="174" y="365" width="44" height="90" style="color:#a76b4c"/>
+        <use href="#walker" x="222" y="363" width="41" height="85" style="color:#738270"/>
+        <use href="#walker" x="267" y="362" width="33" height="69" style="color:#bc9b61"/>
+      </g>
+    </g>
+
+    <g id="border-scene" opacity="0">
+      <path d="M0 0h960v540H0z" fill="#a5a89a"/>
+      <path d="M0 243q75-67 219-71t244 27 208-30 289 12v359H0Z" fill="#7f8e71"/>
+      <path d="M0 300q153-74 335-45 113 20 253-5 248-46 372-8v298H0Z" fill="#667d60"/>
+      <path d="M0 392q142-47 293-35 311 23 667-54v237H0Z" fill="#859272"/>
+      <path d="M0 406q167-60 345-45 318 24 615-54v68q-241 114-571 89Q181 448 0 534Z" fill="#9e9179" class="cut"/>
+      <path d="M0 468q206-60 447-55 235 9 479-63" stroke="#d7c8a9" stroke-width="3" stroke-dasharray="24 24" fill="none" opacity=".58"/>
+      <g class="cut" style="color:#4b6552">
+        <use href="#fir-kutl" x="96" y="196" width="87" height="163"/>
+        <use href="#fir-kutl" x="174" y="186" width="96" height="165"/>
+        <use href="#fir-kutl" x="704" y="156" width="86" height="150"/>
+        <use href="#fir-kutl" x="792" y="133" width="116" height="187"/>
+      </g>
+      <path d="M456 475 479 335" stroke="#735d47" stroke-width="9" class="cut"/>
+      <path d="M477 333v150" stroke="#dbc8a4" stroke-width="6" stroke-linecap="round"/>
+      <path d="M475 334v22m2 32v25m-2 35v23" stroke="#ab6450" stroke-width="6"/>
+      <g id="polish-convoy" class="cut">
+        <use href="#convoy-truck" x="-161" y="355" width="221" height="108"/>
+        <use href="#convoy-truck" x="94" y="367" width="224" height="110"/>
+        <use href="#convoy-truck" x="354" y="371" width="241" height="119"/>
+      </g>
+    </g>
+
+    <g id="open-day" opacity="0">
+      <path d="M0 0h960v540H0z" fill="#ccd1b2"/>
+      <path d="M0 263q106-124 272-36 110 64 207 5 247-108 481-25v333H0Z" fill="#8ea281"/>
+      <path d="M0 317q183-86 367-46 112 18 261-36 170-46 332 36v269H0Z" fill="#6b885f"/>
+      <path d="M0 419q211-81 416-62 235 28 544-44v227H0Z" fill="#aaad77"/>
+      <path class="cut" d="M0 469q230-77 457-60 273 18 503-66v50q-255 100-525 82-221-16-361 65H0Z" fill="#d3ba88"/>
+      <g class="cut" style="color:#507051">
+        <use href="#fir-kutl" x="58" y="195" width="96" height="159"/>
+        <use href="#fir-kutl" x="132" y="214" width="82" height="141"/>
+        <use href="#fir-kutl" x="808" y="173" width="103" height="180"/>
+        <use href="#fir-kutl" x="881" y="193" width="91" height="161"/>
+      </g>
+      <g id="open-day-walkers-back" class="cut">
+        <use href="#walker" x="280" y="332" width="32" height="69" style="color:#ad684b"/>
+        <use href="#walker" x="325" y="325" width="29" height="61" style="color:#5d7c83"/>
+        <use href="#walker" x="360" y="321" width="38" height="73" style="color:#9e8152"/>
+      </g>
+      <g class="cut">
+        <path d="M547 318h15v147h-15z" fill="#604e39"/>
+        <path d="M552 319h7v143h-7z" fill="#aa8760"/>
+        <g id="border-gate">
+          <path d="M337 347h224v13H337z" fill="#e1cfaa"/>
+          <path d="M345 347h26l-18 13h-16v-6zm50 0h25l-18 13h-25zm49 0h25l-18 13h-25zm49 0h25l-18 13h-25zm49 0h19v6l-9 7h-28z" fill="#a65c4c"/>
+        </g>
+        <circle cx="553" cy="353" r="7" fill="#625341"/>
+      </g>
+      <g id="open-day-walkers-front" class="cut">
+        <use href="#walker" x="207" y="374" width="42" height="89" style="color:#817c55"/>
+        <use href="#walker" x="258" y="378" width="43" height="88" style="color:#a65a49"/>
+        <use href="#walker" x="306" y="399" width="31" height="61" style="color:#728893"/>
+      </g>
+      <path d="M0 520q99-31 215-16l70 36H0Z" fill="#70855f"/>
+    </g>
+
+    <rect width="960" height="540" filter="url(#paper-grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  </svg>
+  <div class="label" id="label-0"><small>Před rokem 1945</small><strong>Pěšky na vlak do Lewina</strong></div>
+  <div class="label next" id="label-1"><small>21. srpna 1968</small><strong>Příjezd polských vojsk</strong></div>
+  <div class="label next" id="label-2"><small>31. května 1992</small><strong>Hranice otevřená na jeden den</strong></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+
+function changeLabel(next, time) {
+  timeline.to('#label-' + (next - 1), { opacity: 0, x: -8, duration: .22, ease: 'steps(4)' }, time);
+  timeline.fromTo('#label-' + next, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, time + .1);
+}
+
+
+timeline.to('#rail-walkers', { x: 254, y: -89, scale: .8, svgOrigin: '230 427', duration: 3.92, ease: 'steps(48)' }, 0)
+  .to('#rail-walkers use', { y: -5, duration: .21, repeat: 17, yoyo: true, stagger: .045, ease: 'steps(3)' }, 0)
+  .fromTo('#train', { x: -320 }, { x: -88, duration: 3.75, ease: 'steps(48)' }, .16)
+  .to('#train-steam', { x: -26, y: -21, scaleX: 1.16, transformOrigin: '50% 50%', opacity: .31, duration: 2.85, ease: 'steps(27)' }, .46)
+  .to('#border-scene', { opacity: 1, duration: .52 }, 3.78)
+  .fromTo('#polish-convoy', { x: -369 }, { x: 355, y: -34, duration: 4.12, ease: 'steps(54)' }, 3.86)
+  .to('#open-day', { opacity: 1, duration: .54 }, 7.72)
+  .to('#border-gate', { rotation: 62, svgOrigin: '553 353', duration: .73, ease: 'steps(10)' }, 8.13)
+  .to('#open-day-walkers-back', { x: 300, y: -19, duration: 3.15, ease: 'steps(38)' }, 8.76)
+  .to('#open-day-walkers-front', { x: 354, y: -27, duration: 3.2, ease: 'steps(42)' }, 8.78)
+  .to('#open-day-walkers-front use, #open-day-walkers-back use', { y: -5, duration: .2, repeat: 14, yoyo: true, stagger: .035, ease: 'steps(3)' }, 8.81);
+
+changeLabel(1, 4);
+changeLabel(2, 8);
+
+
+window.__timelines = window.__timelines || {};
+window.__timelines['kutl'] = timeline;
+</script>
+</body>
+</html>

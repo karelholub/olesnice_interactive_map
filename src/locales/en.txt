@@ -67,7 +67,7 @@ Since 2020|Views across the border|In clear weather the platform looks out over 
 Before 1945|A route to work and shops|A local account recalls Olešnice residents walking through Kutl to Lewin for work, shopping and the train.
 After 1945|A closed border|The post-war closure interrupted everyday travel across the border.
 21 August 1968|Convoys from Lewin|The chronicle describes Polish troops coming from Kutl. A contemporary report confirms that the local Public Security chief was detained for an hour that morning in Olešnice.
-31 May 1992|Open for one day|The crossing reopened for the first time in 47 years, for one day only. More than 700 people used it.
+31 May 1992|Open for one day|The crossing reopened for the first time in 47 years, for one day only. More than 700 people used it. The occasion was Children’s Day in Lewin.
 +Municipality · History of the Kutl crossing|Chronicle, p. 82 · Olešnice in August 1968|Institute for the Study of Totalitarian Regimes · Contemporary report, item 87
 @cihalka|Číhalka mountain lodge|An inn below Vrchmezí
 1869|A wine tavern|Recollections published in Frymburské ozvěny date the wine tavern to 1869.
@@ -244,3 +244,21 @@ Late 19th century|Fire at the mill|The chronicler Antonín Boš recalls how the 
 Both world wars|The bells are requisitioned|Sedloňov lost bells in the First World War. Their replacements from the 1920s were requisitioned during the Second World War.
 1992|New bells in the tower|German former residents contributed to the All Saints bell, and local residents funded the St Margaret bell.
 +Sedloňov municipality · The church and its bells|Olešnice chronicle, p. 29 · Parish affiliation|Heritage Catalogue · All Saints’ Church|East Bohemia tourism portal · Location of the church
+@nadrazi-lewin|Lewin Kłodzki railway station|Where people from Olešnice caught the train|Lewin station
+>For some people from Olešnice, the walk through Kutl continued beyond Lewin’s market square to the station on the western edge of town. From there, the line ran to Kudowa in one direction and towards Duszniki and Kłodzko in the other.
+1902–1905|A station west of town|Poland’s heritage catalogue records the construction of the station complex with a wooden station building west of the town.
+8 July 1905|The first train arrives|A cross-border history of Lewin records the ceremonial arrival of the first train from Duszniki at the new station.
+Before 1945|On foot from Olešnice to the train|A recollection in the Olešnice village newsletter describes people walking through Kutl to take the train in Lewin, as well as for work and shopping.
++Polish National Heritage Institute · Historic town centre and station|History of Lewin, p. 26 · First train and period view|Olešnice municipality · Journeys through Kutl|PKP PLK · Location of the railway stop
+@viadukt-lewin|Lewin railway viaduct|Six stone arches across the Bystra valley|Lewin viaduct
+>The curved stone viaduct carries the railway across the valley of the Bystra, also known as the Klikawa. A period photograph held by the museum in Wrocław shows a train on the bridge and the road below.
+1903–1904|Building the viaduct|The Kłodzko district guide dates construction from autumn 1903 to October 1904. Poland’s heritage institute identifies the building stone as sandstone from Radków.
+1905|Trains cross the valley|The viaduct entered service on the railway from Kłodzko to Kudowa.
+2005|A plaque for the builders|Residents of Lewin had a plaque set into the stonework in memory of the people who built the bridge.
++Kłodzko district · Construction and memorial plaque|Polish National Heritage Institute · Historic town centre and viaduct|National Museum in Wrocław · Period photograph|OpenStreetMap · Location of the viaduct
+@rynek-lewin|Lewin market square|A Marian column, a fire and the linen merchants’ houses|Lewin market square
+>According to the heritage catalogue, anchors appear on some stone doorways around the square. They were the emblem of the linen merchants’ guild. One of those merchants was Ignatius Strauch, whose house stands at today’s number 18.
+1687 and 1717|A column and a statue on the square|Poland’s heritage institute dates the Marian column to 1687 and the statue of St John Nepomuk to 1717.
+1772–1776|Rebuilding after the fire|After the fire of 1772, the builder Müller from Kłodzko led the reconstruction of the town hall and most houses on the square. The Prussian royal treasury funded the work.
+1902|A fountain on the square|According to the heritage catalogue, the fountain followed the planting of lime trees and the landscaping of the square.
++Polish National Heritage Institute · Historic town centre and square|Polish National Heritage Institute · Strauch merchant house|OpenStreetMap · Location of the square

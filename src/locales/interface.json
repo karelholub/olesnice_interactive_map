@@ -62,6 +62,27 @@
     "error": "The animation could not be played. Try playing it again.",
     "footer": "The OpenStreetMap basemap shows the present-day landscape. The stories draw on Jaroslava Lemfeldová’s history of Olešnice, Historie městečka Olešnice.",
     "films": {
+      "kutl": [
+        "Three moments at the Kutl crossing",
+        "Three moments at the Kutl crossing · 12 s · Paper-cut scene based on the chronicle and village newsletter",
+        [
+          [
+            0,
+            4,
+            "Before 1945 · Walking to Lewin to catch a train"
+          ],
+          [
+            4,
+            8,
+            "21 August 1968 · Polish troops arrive"
+          ],
+          [
+            8,
+            12,
+            "31 May 1992 · The border opens for one day"
+          ]
+        ]
+      ],
       "zelinkuv-mlyn": [
         "From mill to weaving shop",
         "From mill to weaving shop · 12 s · Paper-cut scene based on Antonín Boš’s account",
@@ -316,6 +337,27 @@
     "error": "Die Animation konnte nicht abgespielt werden. Versuchen Sie es erneut.",
     "footer": "Die Grundkarte von OpenStreetMap zeigt die heutige Landschaft. Die Geschichten stützen sich auf Jaroslava Lemfeldovás Ortsgeschichte Historie městečka Olešnice.",
     "films": {
+      "kutl": [
+        "Drei Zeiten am Grenzübergang Kutl",
+        "Drei Zeiten am Grenzübergang Kutl · 12 s · Scherenschnittszene nach Chronik und Gemeindeblatt",
+        [
+          [
+            0,
+            4,
+            "Vor 1945 · Zu Fuß zum Bahnhof in Lewin"
+          ],
+          [
+            4,
+            8,
+            "21. August 1968 · Polnische Truppen treffen ein"
+          ],
+          [
+            8,
+            12,
+            "31. Mai 1992 · Die Grenze öffnet für einen Tag"
+          ]
+        ]
+      ],
       "zelinkuv-mlyn": [
         "Von der Mühle zur Weberei",
         "Von der Mühle zur Weberei · 12 s · Scherenschnittszene nach dem Bericht von Antonín Boš",
@@ -570,6 +612,27 @@
     "error": "Nie udało się odtworzyć animacji. Spróbuj ponownie.",
     "footer": "Podkład OpenStreetMap przedstawia współczesny krajobraz. Opowieści opierają się na książce Jaroslavy Lemfeldovej Historie městečka Olešnice.",
     "films": {
+      "kutl": [
+        "Trzy momenty z dziejów przejścia w Kutlu",
+        "Trzy momenty z dziejów przejścia w Kutlu · 12 s · Scena z wycinanek według kroniki i biuletynu gminnego",
+        [
+          [
+            0,
+            4,
+            "Przed 1945 rokiem · Pieszo na pociąg do Lewina"
+          ],
+          [
+            4,
+            8,
+            "21 sierpnia 1968 · Wjazd polskiego wojska"
+          ],
+          [
+            8,
+            12,
+            "31 maja 1992 · Granica otwarta na jeden dzień"
+          ]
+        ]
+      ],
       "zelinkuv-mlyn": [
         "Od młyna do tkalni",
         "Od młyna do tkalni · 12 s · Scena z wycinanek według relacji Antonína Boša",

@@ -57,13 +57,14 @@ add('kutl','Hraniční přechod v Kutlu','Cesta mezi Olešnicí a Lewinem',(50.3
  ('Před rokem 1945','Cesta za prací a nákupy','Podle obecní vzpomínky lidé z Olešnice chodili přes Kutl do Lewina za prací, na nákupy i na vlak.'),
  ('Po roce 1945','Uzavřená hranice','Poválečné uzavření přerušilo běžný přeshraniční pohyb.'),
  ('21. srpna 1968','Kolony od Lewina','Kronika popisuje příjezd polských vojsk od Kutlu. Dobové hlášení potvrzuje, že toho rána byl v Olešnici na hodinu zadržen náčelník místní Veřejné bezpečnosti.'),
- ('31. května 1992','Jednodenní otevření','Obecní vzpomínka uvádí, že při prvním jednodenním otevření po poválečném uzavření prošlo přes hranici více než 700 lidí.')],
+ ('31. května 1992','Jednodenní otevření','Obecní vzpomínka uvádí, že při prvním jednodenním otevření po poválečném uzavření prošlo přes hranici více než 700 lidí. Příležitostí byl dětský den v Lewině.')],
  [('Obec · Historie přechodu v Kutlu',KUTL),
   ('Kronika, s. 82 · Olešnice v srpnu 1968',PDF+'81'),
   ('ÚSTR · Dobové hlášení, bod 87','https://www.ustrcr.cz/data/pdf/projekty/srpen1968/srpen-zpravy-014.pdf#page=22')],
  story=(
   'Cesta přes Kutl bývala pro obyvatele Olešnice spojnicí s nádražím v Lewině. V srpnu 1968 po ní do obce přijely kolony polské armády. Lemfeldová zaznamenala, jak místní psali polské nápisy na tabule a později toho týdne u kašny vyvěsili československou vlajku na půl žerdi.',
- ))
+ ),
+ film={'title': 'Tři časy přechodu v Kutlu', 'caption': 'Tři časy přechodu v Kutlu · 12 s · Papírová scéna podle kroniky a obecního zpravodaje'})
 
 add('cihalka','Horská bouda Číhalka','Hostinec pod Vrchmezím',(50.3751754,16.353594),[
  ('1869','Vinárna','Vzpomínky ve Frymburských ozvěnách kladou vznik vinárny do roku 1869.'),
@@ -339,4 +340,39 @@ add('kostel-sedlonov','Kostel Všech svatých v Sedloňově','Někdejší farnos
   ('Východní Čechy · Poloha kostela','https://www.vychodni-cechy.info/sedlonov/13_43655_kostel-vsech-svatych/')],
  story=(
   'Podle místní pověsti zapomněl sedloňovský konšel cestou k malíři, kterou světici má nechat namalovat. Objednal tedy obraz Všech svatých. Stará patronka svatá Markéta má v kostele vlastní oltář a kolem jejího svátku se podle obce slaví pouť.',
+ ))
+
+add('nadrazi-lewin','Nádraží Lewin Kłodzki','Kam se z Olešnice chodilo přes Kutl na vlak',(50.4055472,16.2744592),[
+ ('1902–1905','Nádraží západně od města','Podle polského památkového katalogu vznikl západně od města nádražní areál s dřevěnou staniční budovou.'),
+ ('8. července 1905','Slavnostní příjezd vlaku','Přeshraniční historická publikace zaznamenává příjezd prvního vlaku z Dusznik do nového lewinského nádraží.'),
+ ('Před rokem 1945','Pěšky z Olešnice na vlak','Podle vzpomínky v Olešnickém zpravodaji se přes Kutl chodilo do Lewina na vlak, ale také za prací a nákupy.')],
+ [('Polský památkový ústav · Historické jádro Lewina a nádraží','https://zabytek.pl/pl/obiekty/lewin-klodzki-miasto-i-zabudowa'),
+  ('Historie Lewina, s. 26 · První vlak a dobový pohled','https://www.novy-hradek.cz/udalosti/levin2023/publikace.pdf#page=26'),
+  ('Olešnice · Cesty přes Kutl',KUTL),
+  ('PKP PLK · Poloha železniční zastávky','https://portalpasazera.pl/en/KatalogStacji?stacja=Lewin+K%C5%82odzki')],
+ story=(
+  'Cesta přes Kutl pro některé Olešničany nekončila v Lewině na náměstí. Pokračovali ještě k nádraží na západním okraji města, odkud železnice vedla ke Kudowě i směrem na Duszniki a Kłodzko.',
+ ))
+
+add('viadukt-lewin','Železniční viadukt v Lewině','Šest kamenných oblouků přes údolí Bystřice',(50.407062,16.281609),[
+ ('1903–1904','Stavba viaduktu','Podle průvodce kladského okresu začala stavba na podzim 1903 a skončila v říjnu 1904. Polský památkový ústav uvádí jako stavební materiál pískovec z Radkówa.'),
+ ('1905','Vlaky přes údolí','Viadukt byl uveden do provozu jako součást železnice z Kłodzka do Kudowy.'),
+ ('2005','Pamětní deska pro stavitele','Obyvatelé Lewina nechali do kamenné konstrukce vsadit desku připomínající lidi, kteří most stavěli.')],
+ [('Kladský okres · Stavba a pamětní deska','https://powiat.klodzko.pl/download/attachment/175/zyjemy_razem-atrakcje_pogranicza_klodzko-orlickiego.pdf#page=39'),
+  ('Polský památkový ústav · Historické jádro a viadukt','https://zabytek.pl/pl/obiekty/lewin-klodzki-miasto-i-zabudowa'),
+  ('Národní muzeum ve Vratislavi · Dobová fotografie','https://muzeumcyfrowe.mnwr.pl/obiekt/lewin-klodzki-pow-klodzki-lewin-hummelstadt-kreis-glatz-wiadukt-kolejowy'),
+  ('OpenStreetMap · Poloha viaduktu','https://www.openstreetmap.org/way/292879368')],
+ story=(
+  'Kamenný viadukt převádí železnici v oblouku přes údolí potoka Bystřice, v Polsku zvaného Bystra nebo Klikawa. Na dobové fotografii z vratislavského muzea je vidět vlak na mostě i silnice pod ním.',
+ ))
+
+add('rynek-lewin','Náměstí v Lewině','Mariánský sloup, požár a domy obchodníků s plátnem',(50.4056275,16.2908251),[
+ ('1687 a 1717','Sloup a socha na rynku','Polský památkový ústav datuje mariánský sloup do roku 1687 a sochu svatého Jana Nepomuckého do roku 1717.'),
+ ('1772–1776','Obnova po požáru','Po požáru v roce 1772 vedl stavitel Müller z Kłodzka obnovu radnice a většiny domů na náměstí. Práce se hradily z pruské královské pokladny.'),
+ ('1902','Kašna na náměstí','Po výsadbě lip a zahradních úpravách náměstí přibyla podle památkového katalogu kašna.')],
+ [('Polský památkový ústav · Historické jádro a náměstí','https://zabytek.pl/pl/obiekty/lewin-klodzki-miasto-i-zabudowa'),
+  ('Polský památkový ústav · Dům obchodníka Straucha','https://zabytek.pl/pl/obiekty/lewin-klodzki-dom-kupca-straucha'),
+  ('OpenStreetMap · Poloha náměstí','https://www.openstreetmap.org/node/8420879949')],
+ story=(
+  'Na kamenných portálech některých domů na náměstí lze podle památkového katalogu najít kotvy. Byly znakem cechu obchodníků s plátnem. Jedním z nich byl Ignatius Strauch, jehož dům stojí na náměstí pod dnešním číslem 18.',
  ))
