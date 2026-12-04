@@ -361,10 +361,12 @@ add('viadukt-lewin','Železniční viadukt v Lewině','Šest kamenných oblouků
  [('Kladský okres · Stavba a pamětní deska','https://powiat.klodzko.pl/download/attachment/175/zyjemy_razem-atrakcje_pogranicza_klodzko-orlickiego.pdf#page=39'),
   ('Polský památkový ústav · Historické jádro a viadukt','https://zabytek.pl/pl/obiekty/lewin-klodzki-miasto-i-zabudowa'),
   ('Národní muzeum ve Vratislavi · Dobová fotografie','https://muzeumcyfrowe.mnwr.pl/obiekt/lewin-klodzki-pow-klodzki-lewin-hummelstadt-kreis-glatz-wiadukt-kolejowy'),
+  ('Monografie dolnoslezských mostů, s. 314 · Fotografie pamětní desky','https://dbc.wroc.pl/Content/125717/Malec_Wybrane_mosty_i_wiadukty_Dolnego_Slaska.pdf#page=24'),
   ('OpenStreetMap · Poloha viaduktu','https://www.openstreetmap.org/way/292879368')],
  story=(
   'Kamenný viadukt převádí železnici v oblouku přes údolí potoka Bystřice, v Polsku zvaného Bystra nebo Klikawa. Na dobové fotografii z vratislavského muzea je vidět vlak na mostě i silnice pod ním.',
- ))
+ ),
+ film={'title': 'Šest oblouků nad Lewinem', 'caption': 'Šest oblouků nad Lewinem · 12 s · Papírová scéna podle historických pramenů'})
 
 add('rynek-lewin','Náměstí v Lewině','Mariánský sloup, požár a domy obchodníků s plátnem',(50.4056275,16.2908251),[
  ('1687 a 1717','Sloup a socha na rynku','Polský památkový ústav datuje mariánský sloup do roku 1687 a sochu svatého Jana Nepomuckého do roku 1717.'),

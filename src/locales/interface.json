@@ -62,6 +62,27 @@
     "error": "The animation could not be played. Try playing it again.",
     "footer": "The OpenStreetMap basemap shows the present-day landscape. The stories draw on Jaroslava Lemfeldová’s history of Olešnice, Historie městečka Olešnice.",
     "films": {
+      "viadukt-lewin": [
+        "Six arches above Lewin",
+        "Six arches above Lewin · 12 s · Paper-cut scene based on historical sources",
+        [
+          [
+            0,
+            4,
+            "1903–1904 · Building six sandstone arches"
+          ],
+          [
+            4,
+            8,
+            "1905 · A train crosses the valley"
+          ],
+          [
+            8,
+            12,
+            "2005 · A plaque commemorates the builders"
+          ]
+        ]
+      ],
       "kutl": [
         "Three moments at the Kutl crossing",
         "Three moments at the Kutl crossing · 12 s · Paper-cut scene based on the chronicle and village newsletter",
@@ -337,6 +358,27 @@
     "error": "Die Animation konnte nicht abgespielt werden. Versuchen Sie es erneut.",
     "footer": "Die Grundkarte von OpenStreetMap zeigt die heutige Landschaft. Die Geschichten stützen sich auf Jaroslava Lemfeldovás Ortsgeschichte Historie městečka Olešnice.",
     "films": {
+      "viadukt-lewin": [
+        "Sechs Bögen über Lewin",
+        "Sechs Bögen über Lewin · 12 s · Scherenschnittszene nach historischen Quellen",
+        [
+          [
+            0,
+            4,
+            "1903–1904 · Sechs Steinbögen entstehen"
+          ],
+          [
+            4,
+            8,
+            "1905 · Ein Zug überquert das Tal"
+          ],
+          [
+            8,
+            12,
+            "2005 · Eine Gedenktafel für die Erbauer"
+          ]
+        ]
+      ],
       "kutl": [
         "Drei Zeiten am Grenzübergang Kutl",
         "Drei Zeiten am Grenzübergang Kutl · 12 s · Scherenschnittszene nach Chronik und Gemeindeblatt",
@@ -612,6 +654,27 @@
     "error": "Nie udało się odtworzyć animacji. Spróbuj ponownie.",
     "footer": "Podkład OpenStreetMap przedstawia współczesny krajobraz. Opowieści opierają się na książce Jaroslavy Lemfeldovej Historie městečka Olešnice.",
     "films": {
+      "viadukt-lewin": [
+        "Sześć łuków nad Lewinem",
+        "Sześć łuków nad Lewinem · 12 s · Scena z wycinanek według źródeł historycznych",
+        [
+          [
+            0,
+            4,
+            "1903–1904 · Powstaje sześć kamiennych łuków"
+          ],
+          [
+            4,
+            8,
+            "1905 · Pociąg przejeżdża nad doliną"
+          ],
+          [
+            8,
+            12,
+            "2005 · Tablica upamiętnia budowniczych"
+          ]
+        ]
+      ],
       "kutl": [
         "Trzy momenty z dziejów przejścia w Kutlu",
         "Trzy momenty z dziejów przejścia w Kutlu · 12 s · Scena z wycinanek według kroniki i biuletynu gminnego",

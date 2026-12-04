@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Šest oblouků nad Lewinem</title>
+<style>
+* { box-sizing: border-box }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+.stage { position: relative; width: 100%; height: 100%; overflow: hidden; background: #e7d4aa }
+.art { position: absolute; inset: 0; width: 100%; height: 100% }
+.cut { filter: drop-shadow(2px 4px 2px #241c2260) }
+.label {
+  position: absolute; top: 38px; left: 44px; padding: 14px 20px 16px;
+  min-width: 182px; max-width: 440px; color: #242f22; background: #f3e5c7;
+  box-shadow: 2px 5px 10px #211b2045;
+}
+.label small { display: block; margin-bottom: 5px; font: bold 17px/1.1 Arial, sans-serif; letter-spacing: .035em }
+.label strong { display: block; font: bold 35px/1.06 Georgia, serif }
+.next { opacity: 0 }
+.label { max-width: 610px }
+</style>
+<script src="./gsap.min.js"></script>
+</head>
+<body>
+<div class="stage" data-composition-id="viadukt-lewin" data-width="960" data-height="540" data-duration="12" data-fps="24">
+  <svg class="art" viewBox="0 0 960 540" aria-hidden="true">
+    <defs>
+      <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" seed="23" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+    </defs>
+
+    <defs>
+      <linearGradient id="viaduct-sky" x2="0" y2="1">
+        <stop stop-color="#bbc8ad"/>
+        <stop offset="1" stop-color="#e7d2a4"/>
+      </linearGradient>
+      <pattern id="sandstone-blocks" width="53" height="21" patternUnits="userSpaceOnUse">
+        <path d="M0 10h53M0 20h53m-40-10v10m28-10v10M0 0v10m27-10v10m26-10v10" stroke="#847156" stroke-width="1.5" opacity=".57" fill="none"/>
+        <path d="M4 3h12m15 10h10M4 17h6" stroke="#e8d2a7" stroke-width="1.2" opacity=".7"/>
+      </pattern>
+      <symbol id="fir-lewin" viewBox="0 0 94 166">
+        <path d="m44 100 11 2 3 62H39Z" fill="#624e3a"/>
+        <path d="M47 0 69 49l-11-3 23 38-18-5 25 36-16-3 22 30-45 12L0 142l22-33-19 6 25-41-14 3 21-33-7 3Z" fill="currentColor"/>
+        <path d="m47 2-1 135-46 5 22-33-19 6 25-41-14 3 21-33-7 3z" fill="#e1dfad" opacity=".14"/>
+      </symbol>
+      <symbol id="pier" viewBox="0 0 26 250">
+        <path d="m4 0 18 0 4 248H0Z" fill="#baa17d"/>
+        <path d="m4 0 18 0 4 248H0Z" fill="url(#sandstone-blocks)"/>
+        <path d="m18 0 4 0 4 248h-7z" fill="#7b6754" opacity=".37"/>
+      </symbol>
+      <symbol id="span" viewBox="0 0 128 142">
+        <path d="M0 0h128v142h-12v-28C116 82 92 64 64 64s-52 18-52 50v28H0Z" fill="#b9a17c"/>
+        <path d="M0 0h128v142h-12v-28C116 82 92 64 64 64s-52 18-52 50v28H0Z" fill="url(#sandstone-blocks)"/>
+        <path d="M7 139v-25C7 80 32 59 64 59s57 21 57 55v25" fill="none" stroke="#e0cba3" stroke-width="9"/>
+        <path d="m7 114 10 2m4-28 9 5m10-26 5 10m19-23v11m24 2-5 10m24 11-9 5m23 21-10 2" fill="none" stroke="#917c63" stroke-width="1.8"/>
+      </symbol>
+      <symbol id="centering" viewBox="0 0 98 189">
+        <g fill="none" stroke="#725640" stroke-width="4" stroke-linecap="round">
+          <path d="M3 182v-71C3 26 14 3 49 3s46 23 46 108v71M20 184V55m29 129V10m29 174V55M3 81h92M5 123h90M8 152l82-70M8 82l83 70"/>
+        </g>
+      </symbol>
+      <mask id="stone-face" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="540" style="mask-type:luminance">
+        <rect width="960" height="540" fill="white"/>
+        <g fill="black">
+                  <use href="#opening-mask" x="192" y="233" width="64" height="29"/>
+        <use href="#opening-mask" x="320" y="233" width="64" height="29"/>
+        <use href="#opening-mask" x="448" y="233" width="64" height="29"/>
+        <use href="#opening-mask" x="576" y="233" width="64" height="29"/>
+        <use href="#opening-mask" x="704" y="233" width="64" height="29"/>
+        </g>
+      </mask>
+      <symbol id="opening-mask" viewBox="0 0 64 29">
+        <path d="M4 26V15a7 7 0 0 1 14 0v11Zm19 0V12a9 9 0 0 1 18 0v14Zm23 0V15a7 7 0 0 1 14 0v11Z" fill="black"/>
+      </symbol>
+    </defs>
+
+    <g id="valley" data-layout-allow-overflow>
+      <path d="M0 0h960v540H0z" fill="url(#viaduct-sky)"/>
+      <path d="M0 232q115-122 226-70 118 63 261 39t219-48q108-27 254 18v369H0Z" fill="#8d9d7c"/>
+      <path d="M0 278q172-128 297-56 103 62 218 31 130-29 225-65 117-43 220-2v354H0Z" fill="#6d886c"/>
+      <path class="cut" d="M0 316q161-86 319-31 152 59 283 15 216-85 358-45v285H0Z" fill="#607b61"/>
+      <g class="cut" style="color:#496d54">
+        <use href="#fir-lewin" x="24" y="200" width="79" height="157"/>
+        <use href="#fir-lewin" x="128" y="188" width="89" height="161"/>
+        <use href="#fir-lewin" x="776" y="173" width="96" height="183"/>
+        <use href="#fir-lewin" x="858" y="165" width="106" height="205"/>
+      </g>
+      <path d="M0 391q138-58 271-40 167 57 345 3 172-41 344-18v204H0Z" fill="#8e9b71"/>
+      <path d="M574 295q-89 84 11 128 101 46 153 117H627q-35-55-104-102-100-61 36-143z" fill="#6b9290" class="cut"/>
+      <path d="M577 325q-70 57 5 92 87 41 144 107" fill="none" stroke="#c2d3b6" opacity=".62" stroke-width="2.5"/>
+      <path d="M382 337q14 55-86 109-73 47-153 94h130q112-93 142-144 19-32-3-59z" fill="#c2aa81"/>
+      <path d="M0 489q100-26 214-13l53 64H0Z" fill="#667d5a"/>
+      <path d="M792 488q53-15 168-24v76H672Z" fill="#698260"/>
+    </g>
+
+    <g id="bridge-building" data-layout-allow-overflow>
+      <g id="bridge-piers">
+        <use href="#pier" class="cut bridge-pier" x="83" y="229" width="26" height="250"/>
+        <use href="#pier" class="cut bridge-pier" x="211" y="229" width="26" height="250"/>
+        <use href="#pier" class="cut bridge-pier" x="339" y="229" width="26" height="250"/>
+        <use href="#pier" class="cut bridge-pier" x="467" y="229" width="26" height="250"/>
+        <use href="#pier" class="cut bridge-pier" x="595" y="229" width="26" height="250"/>
+        <use href="#pier" class="cut bridge-pier" x="723" y="229" width="26" height="250"/>
+        <use href="#pier" class="cut bridge-pier" x="851" y="229" width="26" height="250"/>
+      </g>
+      <g id="bridge-centering" opacity="0">
+        <use href="#centering" x="111" y="272" width="98" height="189"/>
+        <use href="#centering" x="239" y="272" width="98" height="189"/>
+        <use href="#centering" x="367" y="272" width="98" height="189"/>
+        <use href="#centering" x="495" y="272" width="98" height="189"/>
+        <use href="#centering" x="623" y="272" width="98" height="189"/>
+        <use href="#centering" x="751" y="272" width="98" height="189"/>
+      </g>
+      <g id="bridge-masonry" mask="url(#stone-face)">
+        <use href="#span" class="bridge-arch" x="96" y="208" width="128" height="142"/>
+        <use href="#span" class="bridge-arch" x="224" y="208" width="128" height="142"/>
+        <use href="#span" class="bridge-arch" x="352" y="208" width="128" height="142"/>
+        <use href="#span" class="bridge-arch" x="480" y="208" width="128" height="142"/>
+        <use href="#span" class="bridge-arch" x="608" y="208" width="128" height="142"/>
+        <use href="#span" class="bridge-arch" x="736" y="208" width="128" height="142"/>
+      </g>
+      <g id="bridge-deck" opacity="0" class="cut">
+        <path d="M77 205h806v18H77z" fill="#c2a983"/>
+        <path d="M77 212h806" stroke="#866f57" stroke-width="3"/>
+        <path d="M77 203h806" stroke="#594d40" stroke-width="4"/>
+        <path d="M84 206h792" stroke="#7d6a53" stroke-width="2" stroke-dasharray="8 7"/>
+        <path d="M83 199v-10m54 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m55 10v-10m31 10v-10m-799 0h799" fill="none" stroke="#735946" stroke-width="2.5"/>
+      </g>
+      <path d="M0 458q71-9 121 4 83 11 127 4l51 74H0Z" fill="#768962"/>
+      <path d="M705 482q139-29 255-22v80H685Z" fill="#7f8e63"/>
+    </g>
+
+    <g id="viaduct-train" opacity="0" class="cut">
+      <path d="M85 183h195v10H85zm201 0h92v10h-92z" fill="#463e35"/>
+      <path d="M79 158h91v25H79zm99 0h92v25h-92z" fill="#815a47"/>
+      <path d="M74 155q38-10 99 0v5H74zm99 0q41-9 101 0v5H173z" fill="#544639"/>
+      <path d="M88 163h13v9H88zm18 0h13v9h-13zm19 0h13v9h-13zm18 0h13v9h-13zm44 0h13v9h-13zm19 0h13v9h-13zm19 0h13v9h-13zm20 0h13v9h-13z" fill="#c0bea0"/>
+      <path d="M280 172h31v14h-31zm31-23h30v35h-30zm26 12h40v21h-40z" fill="#404e45"/>
+      <path d="M307 149h38l-4-6h-31zM371 162v-15h-9v15z" fill="#383f38"/>
+      <path d="M318 155h13v10h-13z" fill="#b5bd9f"/>
+      <path d="M284 171h22l-5-7h-13z" fill="#4a493f"/>
+      <g fill="#3c4237">
+        <circle cx="98" cy="193" r="7"/><circle cx="150" cy="193" r="7"/>
+        <circle cx="199" cy="193" r="7"/><circle cx="249" cy="193" r="7"/>
+        <circle cx="292" cy="193" r="7"/><circle cx="328" cy="192" r="11"/><circle cx="355" cy="192" r="11"/>
+        <circle cx="372" cy="195" r="6"/>
+      </g>
+      <path d="m327 193 28-4" stroke="#b8996c" stroke-width="2.5"/>
+      <g id="viaduct-steam" fill="#f3e7c7">
+        <path d="M351 142q-13-7-7-14 9-7 22-1 13-6 21 4 5 10-19 15z" opacity=".73"/>
+        <path d="M309 122q-24-9-13-24 13-13 29-8 15-12 30-1 20-6 26 10 4 20-48 24z" opacity=".58"/>
+      </g>
+    </g>
+
+    <g id="plaque-scene" opacity="0" data-layout-allow-overflow>
+      <path d="M0 0h960v540H0z" fill="#8f7961"/>
+      <path d="M0 0h960v540H0z" fill="url(#sandstone-blocks)" opacity=".8"/>
+      <g fill="#b5a080" stroke="#71604e" stroke-width="4">
+        <path d="m8 167 209-12 81 20v69H7zM0 250l150-4 17 75H0zm177-2 209-5 32 70-241 12zM0 333l259-6 65 15-10 77H0z"/>
+        <path d="m325 167 234-10 44 14-4 68-266 1zM624 172l191-8 143 7v73l-333-2z"/>
+        <path d="m435 252 215-3 13 70-202 2zM672 252l288 4v66l-268 5zM341 336l212-10 40 77-246 9zM606 333l212-8 140 10v68l-337 5z"/>
+        <path d="M0 433l125-12 99 9 32 110H0zm265 1 249-10 32 108-251 8zM566 423l265-4 129 16v105H596Z"/>
+      </g>
+      <g fill="none" stroke="#dfc6a1" opacity=".66" stroke-width="4" stroke-linecap="round">
+        <path d="m24 185 157-10m-126 90 60-7m81 1 128-7m-297 93 131-3m194-154 131-15m163 18 149-12m-110 87 225 1m-180 88 136-9m-275 95h203"/>
+      </g>
+      <path d="M313 188q115-18 352-3l59 13v225H310z" fill="#4f443a" opacity=".42"/>
+      <g id="dedication-plaque" class="cut" opacity="0">
+        <path d="M302 173h410v236H302z" fill="#2f414d"/>
+        <rect x="315" y="186" width="384" height="210" rx="2" fill="none" stroke="#879b99" stroke-width="2"/>
+        <g fill="#bfc6b5">
+          <circle cx="324" cy="195" r="4"/><circle cx="690" cy="195" r="4"/>
+          <circle cx="324" cy="386" r="4"/><circle cx="690" cy="386" r="4"/>
+        </g>
+        <path d="M347 212h47v35q0 17-24 26-23-8-23-26z" fill="#426d87" stroke="#adbfba" stroke-width="2"/>
+        <path d="M351 228h40m-37 12h35m-31 11h29m-27-23v-5m18 5v-5M366 241v-5m15 15v-5" fill="none" stroke="#d9e3dc" stroke-width="3.5"/>
+        <text x="519" y="259" text-anchor="middle" fill="#f1dfb8" font-family="Georgia, serif" font-size="35" font-weight="bold">1905–2005</text>
+        <path d="M385 278h244" stroke="#aab5a8" stroke-width="1.5" opacity=".72"/>
+        <text x="507" y="309" text-anchor="middle" fill="#f1dfb8" font-family="Georgia, serif" font-size="17">KU PAMIĘCI BUDOWNICZYCH</text>
+        <text x="507" y="332" text-anchor="middle" fill="#f1dfb8" font-family="Georgia, serif" font-size="17">WIADUKTU</text>
+      </g>
+      <g id="plaque-hands" opacity="0">
+        <path d="m89 540 94-125 68 39-41 86zm734 0-68-93 38-48 121 141z" fill="#596b59" class="cut"/>
+        <path d="m180 425 67-74 39-17q20 2 29 20l-7 26-37 16-33 58z" fill="#c89269" class="cut"/>
+        <path d="m794 415-42-78-34-18q-22 0-33 19l10 26 37 25 22 59z" fill="#c89269" class="cut"/>
+        <path d="m280 353 19-6m-20 17 23-5m442-20-19-9m18 21-23-11" stroke="#96664b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <rect width="960" height="540" filter="url(#paper-grain)" opacity=".15" style="mix-blend-mode:multiply"/>
+  </svg>
+  <div class="label" id="label-0"><small>1903–1904</small><strong>Stavba šesti kamenných oblouků</strong></div>
+  <div class="label next" id="label-1"><small>1905</small><strong>Vlak projíždí přes údolí</strong></div>
+  <div class="label next" id="label-2"><small>2005</small><strong>Pamětní deska pro stavitele</strong></div>
+</div>
+<script>
+const timeline = gsap.timeline({ paused: true });
+
+function changeLabel(next, time) {
+  timeline.to('#label-' + (next - 1), { opacity: 0, x: -8, duration: .22, ease: 'steps(4)' }, time);
+  timeline.fromTo('#label-' + next, { opacity: 0, y: 8 },
+    { opacity: 1, y: 0, duration: .35, ease: 'steps(6)' }, time + .1);
+}
+
+
+timeline.fromTo('.bridge-pier', { y: 198, opacity: 0 },
+    { y: 0, opacity: 1, duration: .6, stagger: .13, ease: 'steps(9)' }, 0)
+  .to('#bridge-centering', { opacity: .84, duration: .4, ease: 'steps(5)' }, .77)
+  .fromTo('.bridge-arch', { y: -24, opacity: 0 },
+    { y: 0, opacity: 1, duration: .46, stagger: .27, ease: 'steps(8)' }, 1.15)
+  .to('#bridge-centering', { opacity: 0, duration: .5, ease: 'steps(7)' }, 2.92)
+  .to('#bridge-deck', { opacity: 1, duration: .36, ease: 'steps(6)' }, 3.14)
+  .fromTo('#viaduct-train', { x: 25 }, { x: 470, duration: 3.95, ease: 'steps(50)' }, 3.85)
+  .to('#viaduct-train', { opacity: 1, duration: .32, ease: 'steps(6)' }, 3.89)
+  .to('#viaduct-steam path', { x: -40, y: -20, opacity: .26, duration: 1.15, repeat: 2, stagger: .2, ease: 'steps(12)' }, 4)
+  .to('#plaque-scene', { opacity: 1, duration: .6, ease: 'steps(10)' }, 7.7)
+  .fromTo('#dedication-plaque', { y: 85, rotation: -4, opacity: 0 },
+    { y: 0, rotation: 0, opacity: 1, duration: .97, ease: 'steps(14)' }, 8.44)
+  .fromTo('#plaque-hands', { y: 85, opacity: 0 },
+    { y: 0, opacity: 1, duration: .97, ease: 'steps(14)' }, 8.44)
+  .to('#plaque-hands', { y: 95, opacity: 0, duration: .62, ease: 'steps(9)' }, 9.56);
+
+changeLabel(1, 4);
+changeLabel(2, 8);
+
+
+window.__timelines = window.__timelines || {};
+window.__timelines['viadukt-lewin'] = timeline;
+</script>
+</body>
+</html>
