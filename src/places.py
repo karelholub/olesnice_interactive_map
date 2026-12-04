@@ -56,8 +56,15 @@ add('feistuv-kopec','Feistův kopec','Rozhledna nad Olešnicí',(50.3784776,16.3
 add('kutl','Hraniční přechod v Kutlu','Cesta mezi Olešnicí a Lewinem',(50.3819387,16.3035482),[
  ('Před rokem 1945','Cesta za prací a nákupy','Podle obecní vzpomínky lidé z Olešnice chodili přes Kutl do Lewina za prací, na nákupy i na vlak.'),
  ('Po roce 1945','Uzavřená hranice','Poválečné uzavření přerušilo běžný přeshraniční pohyb.'),
- ('31. května 1992','Jednodenní otevření','Přechod byl poprvé po 47 letech otevřen na jeden den. Využilo toho přes 700 lidí.')],
- [('Obec · Historie přechodu v Kutlu',KUTL)])
+ ('21. srpna 1968','Kolony od Lewina','Kronika popisuje příjezd polských vojsk od Kutlu. Dobové hlášení potvrzuje, že toho rána byl v Olešnici na hodinu zadržen náčelník místní Veřejné bezpečnosti.'),
+ ('31. května 1992','Jednodenní otevření','Obecní vzpomínka uvádí, že při prvním jednodenním otevření po poválečném uzavření prošlo přes hranici více než 700 lidí.')],
+ [('Obec · Historie přechodu v Kutlu',KUTL),
+  ('Kronika, s. 82 · Olešnice v srpnu 1968',PDF+'81'),
+  ('ÚSTR · Dobové hlášení, bod 87','https://www.ustrcr.cz/data/pdf/projekty/srpen1968/srpen-zpravy-014.pdf#page=22')],
+ story=(
+  'Cesta přes Kutl bývala pro obyvatele Olešnice spojnicí s nádražím v Lewině. V srpnu 1968 po ní do obce přijely kolony polské armády. Lemfeldová zaznamenala, jak místní psali polské nápisy na tabule a později toho týdne u kašny vyvěsili československou vlajku na půl žerdi.',
+ ))
+
 add('cihalka','Horská bouda Číhalka','Hostinec pod Vrchmezím',(50.3751754,16.353594),[
  ('1869','Vinárna','Vzpomínky ve Frymburských ozvěnách kladou vznik vinárny do roku 1869.'),
  ('Počátek 20. století','Horská bouda','Josef Moschnitschka nechal objekt podle místního podání přestavět na horskou boudu.'),
@@ -110,21 +117,21 @@ add('pivovar-agent','Pivovar Agent','Nový pivovar v Zeleném údolí u čp. 63'
  ('2004–2014','Opuštěný hostinec','Podle historie areálu byl bývalý hostinec přibližně deset let bez využití.'),
  ('Říjen 2019','První várka pivovaru Agent','Agent uvařil první pivo v nově vybudovaném pivovaru v Zeleném údolí, mimo centrum obce.')],
  [('Kronika, s. 34 · Hostinec',PDF+'33'),('Pivovar Agent · Historie obou míst',BREW),('Obec · Pivovar Agent',MUNI+'volny-cas/pivovar/')])
-add('hotel-jirku','Bývalý hotel Jirků','Hostinec na dolní straně náměstí',(50.37308,16.31032),[
+add('hotel-jirku','Bývalý hotel Jirků','Od hostince a kina k laboratoři na čp. 14',(50.372984,16.3105594),[
  ('1861','Požár dřevěného domu','Podle kroniky shořelo starší dřevěné stavení s podloubím na místě pozdějšího hotelu.'),
  ('Po požáru','Kamenný hotel','František Jirků zde postavil kamenný dům. Později přidal patro s osmi pokoji.'),
  ('Za první republiky','Nové jméno','Nápis připomínající maršála Radeckého vystřídalo označení Hotel Jirků.'),
- ('Květen 1921','První členové Sokola','Ke spolku v Novém Hrádku se přihlásilo 36 lidí z Olešnice.'),
- ('1922','Ustavující schůze v Národním domě','Při vzniku místní odbočky byl prvním starostou zvolen Josef Velinský a náčelníkem Adolf Soumar mladší.'),
  ('12. října 1922','Fügnerův večer u Jirků','Sokol v hotelu uspořádal večer na počest Jindřicha Fügnera, jednoho ze zakladatelů Sokola.'),
- ('27. září 1945','Návrat do Národního domu','Po osvobození se v Národním domě konala ustavující schůze obnovené jednoty.')],
+ ('Po roce 1945','První kino v obci','Na jevišti bylo plátno, na sále promítací kabina. Kromě filmů se tu pořádala divadla, plesy a schůze.'),
+ ('1956','Konec hotelového provozu','Budova potřebovala opravy. Po konci hotelu zde ještě krátce fungovala kuchyně státních statků.'),
+ ('1973','Z hotelu laboratoř','Po přestavbě včetně zvýšení budovy o jedno patro zde na jaře otevřelo výzkumné pracoviště zaměřené na látky způsobující rakovinu.')],
  [('Kronika, s. 34 · Hotel Jirků',PDF+'33'),
-  ('Kronika, s. 35–37 · Národní dům a první roky Sokola',PDF+'34'),
-  ('Kronika, s. 39 · Obnovení jednoty',PDF+'38')],
- 'Značka ukazuje přibližnou polohu hotelu na dolní straně náměstí. Přesná poloha Národního domu zatím není ověřená.',
+  ('Kronika, s. 36 · Sokolské akce u Jirků',PDF+'35'),
+  ('Olešnický zpravodaj 3/2007, s. 27–29 · Hotel, kino a laboratoř',MUNI+'modules/file_storage/download.php?file=9138097e%7C33#page=27'),
+  ('RÚIAN · Čp. 14',RUIAN_ADDRESS+'21538514')],
  story=(
   'Při jedné z prvních sokolských slavností vyšel průvod od můstku u Maříkovy tkalcovny. Na náměstí se průvod zastavil k proslovům. Po cvičení hrála kapela a v hotelu Jirků následovala společná večeře a taneční večer.',
-  'V Národním domě se konaly schůze a cvičilo se tu uvnitř. Venku měli Sokolové na Soumarově dvoře hrazdu vypůjčenou od jednoty z Nového Hrádku.',
+  'Poválečné kino využilo hotelové jeviště. Když dům převzala akademie věd, sál ustoupil výzkumnému pracovišti. Podle obecního zpravodaje se tu mimo jiné zkoumaly škodlivé látky z plísní v potravinách.',
  ),
  film={'title': 'Sokolský průvod Olešnicí', 'caption': 'Sokolský průvod Olešnicí · 12 s · Papírová scéna podle kroniky'})
 
@@ -280,4 +287,55 @@ add('jasan-olesnice','Památný jasan v Olešnici','Jasan ztepilý u čp. 191',(
   ('Východní Čechy · Poloha stromu','https://www.vychodni-cechy.info/olesnice-v-orlickych-horach/13_49981_jasan-v-olesnici-pamatny-strom/')],
  story=(
   'V horní části Olešnice stojí chráněný jasan ztepilý. Územní plán u něj uvádí obvod kmene 550 centimetrů.',
+ ))
+
+add('narodni-dum','Národní dům čp. 104','Ustavující schůze Sokola a turistický hotel',(50.3726992,16.3116158),[
+ ('1921','Dům přebírá Národní jednota severočeská','Podle kroniky měl dům několik nájemníků, mezi nimi i lékaře Julia Elbogena. V květnu se 36 lidí z Olešnice přihlásilo k Sokolu v Novém Hrádku.'),
+ ('1922','Ustavující schůze Sokola','Nová olešnická odbočka si v Národním domě zvolila starostou Josefa Velinského a náčelníkem Adolfa Soumara mladšího.'),
+ ('1930','Turistický hotel','Po úpravách za pomoci příznivců z Nového Města otevřel dům pod názvem Turistický hotel. Sloužil jako společenské středisko i ubytování.'),
+ ('27. září 1945','Obnovení jednoty','Podle kroniky se v Národním domě po osvobození sešli dřívější členové Sokola i noví obyvatelé obce.')],
+ [('Kronika, s. 35–37 · Hotel a vznik odbočky',PDF+'34'),
+  ('Kronika, s. 39 · Obnovení Sokola',PDF+'38'),
+  ('Adresář · Penzion Národní dům, čp. 104','https://www.zlatestranky.cz/profil/H479961'),
+  ('RÚIAN · Čp. 104',RUIAN_ADDRESS+'21539324')],
+ 'Poloha vychází z pozdějšího adresáře, který uvádí Národní dům na čp. 104 za náměstím.',
+ story=(
+  'Když olešnický Sokol začínal, cvičil prostná uvnitř Národního domu. Venku měli členové na Soumarově dvoře hrazdu vypůjčenou z Nového Hrádku. K větším slavnostem využívali i sál hotelu Jirků.',
+ ))
+
+add('pranyr','Olešnický pranýř','Pískovcový sloup z dolní části náměstí',(50.37193,16.31115),[
+ ('1718','Sloup objednává rychtář','Rychtář Daniel Jeroným Stonner získal souhlas hraběte Jeronýma Colloreda. Obec podle kroniky zaplatila kameníkovi z Vambeřic 30 zlatých.'),
+ ('Dnes','Zlomek sloupu před školou','Z někdejšího pranýře se zachovala asi metr vysoká část pískovcového sloupu s otvory pro železné součásti.')],
+ [('Kronika, s. 15 · Objednávka pranýře',PDF+'14'),
+  ('Památkový katalog · Popis a dnešní umístění','https://pamatkovykatalog.cz/pranyr-786375'),
+  ('Atlas české architektury · Pranýř před školou','https://www.archmap.cz/cs/objekt/22301')],
+ 'Značka vyznačuje přibližné dnešní místo v zeleni před školou.',
+ story=(
+  'Sloup stál původně dole na náměstí jako viditelné znamení soudní pravomoci. Kronika čerpá ze staré rychetní knihy a zachovala jméno rychtáře i částku, kterou obec za práci zaplatila.',
+ ))
+
+add('zelinkuv-mlyn','Zelinkův mlýn ve Rzech','Mlýn, který po požáru vystřídala tkalcovna',(50.3645278,16.2778611),[
+ ('1654','Mlýn o jednom kole','V berní rule je podle databáze Vodní mlýny zapsán mlynář Jiří Obc a jeho mlýnec o jednom kole.'),
+ ('Konec 19. století','Požár mlýna','Podle vzpomínky kronikáře Antonína Boše vyhazoval nájemce Kubín z hořící mlýnice pytle obilí a mouky, aby zachránil, co lidé přivezli k semletí.'),
+ ('1901','Tkalcovna Františka Hejzlara','Budovu postavili bratři Novotní z Dobrušky. Když ji převzal František Hejzlar, pracoval podle databáze až se 24 stavy.'),
+ ('1950','Stavy se zastavily','Databáze klade ukončení provozu tkalcovny do roku 1950.')],
+ [('Kronika Dlouhého a Rzů · Zápis o požáru','https://www.novy-hradek.cz/kultura/historicke_kroniky/kronika_dlouhe-rzy_31-48.pdf#page=25'),
+  ('Kronika Olešnice, s. 41 · Zmínka o požáru',PDF+'40'),
+  ('Vodní mlýny · Poloha, provoz a Bošovo vyprávění','https://www.vodnimlyny.cz/mlyny/objekty/detail/879-zelinkuv-mlyn')],
+ 'Kronika Dlouhého a Rzů klade požár na 28. prosince 1898, databáze Vodní mlýny do roku 1899. Areál je nepřístupný.',
+ story=(
+  'Když mlýn vyhořel, na jeho místě vznikla tkalcovna. Podle Bošova vyprávění bratři Novotní šetřili, kde se dalo, a pořídili použité stavy i okna. Podobná proměna čekala proti proudu Olešenky také Vogelův mlýn.',
+ ))
+
+add('kostel-sedlonov','Kostel Všech svatých v Sedloňově','Někdejší farnost Olešnice a příběh dvou zvonů',(50.3409306,16.3137056),[
+ ('1711','Dokončení barokního kostela','Podle obce se ze staršího dřevěného kostela dochoval oltář svaté Markéty, dnes v boční kapli.'),
+ ('1743 a 1853','Farní spojení s Olešnicí','Kronika uvádí, že olešnický kostel patřil k sedloňovské faře. Pokus osamostatnit faru v roce 1743 měl krátké trvání. Farní postavení získala Olešnice znovu v roce 1853.'),
+ ('Obě světové války','Zabavené zvony','Sedloňov přišel o zvony za první světové války. Ve dvacátých letech pořídil nové, i ty byly za druhé světové války zabaveny.'),
+ ('1992','Nové zvony na věži','Na zvon Všech svatých přispěli němečtí rodáci, na zvon svaté Markéty obyvatelé obce.')],
+ [('Obec Sedloňov · Kostel a zvony','https://sedlonov.cz/pamatky'),
+  ('Kronika Olešnice, s. 29 · Farní příslušnost',PDF+'28'),
+  ('Památkový katalog · Kostel Všech svatých','https://pamatkovykatalog.cz/kostel-vsech-svatych-s-ohrazenim-785475'),
+  ('Východní Čechy · Poloha kostela','https://www.vychodni-cechy.info/sedlonov/13_43655_kostel-vsech-svatych/')],
+ story=(
+  'Podle místní pověsti zapomněl sedloňovský konšel cestou k malíři, kterou světici má nechat namalovat. Objednal tedy obraz Všech svatých. Stará patronka svatá Markéta má v kostele vlastní oltář a kolem jejího svátku se podle obce slaví pouť.',
  ))

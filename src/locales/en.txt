@@ -63,10 +63,12 @@ May 2020|New lookout tower|The 26-metre tower was built as part of the Czech–P
 Since 2020|Views across the border|In clear weather the platform looks out over the Orlické Mountains, the Broumov region and Poland’s Table Mountains.
 +Municipality · Lookout tower
 @kutl|Kutl border crossing|The route from Olešnice to Lewin
+>The route through Kutl once linked Olešnice to the railway station in Lewin. In August 1968 Polish military convoys reached the village by that road. Lemfeldová records how residents wrote signs in Polish and later that week flew the Czechoslovak flag at half-mast by the fountain.
 Before 1945|A route to work and shops|A local account recalls Olešnice residents walking through Kutl to Lewin for work, shopping and the train.
 After 1945|A closed border|The post-war closure interrupted everyday travel across the border.
+21 August 1968|Convoys from Lewin|The chronicle describes Polish troops coming from Kutl. A contemporary report confirms that the local Public Security chief was detained for an hour that morning in Olešnice.
 31 May 1992|Open for one day|The crossing reopened for the first time in 47 years, for one day only. More than 700 people used it.
-+Municipality · History of the Kutl crossing
++Municipality · History of the Kutl crossing|Chronicle, p. 82 · Olešnice in August 1968|Institute for the Study of Totalitarian Regimes · Contemporary report, item 87
 @cihalka|Číhalka mountain lodge|An inn below Vrchmezí
 1869|A wine tavern|Recollections published in Frymburské ozvěny date the wine tavern to 1869.
 Early 20th century|A mountain lodge|According to local accounts, Josef Moschnitschka had the building converted into a mountain lodge.
@@ -118,18 +120,17 @@ After the Second World War|Buildings lost|The summit inn and the old lookout tow
 2004–2014|The inn stands empty|According to the site’s history, the former inn stood unused for about ten years.
 October 2019|Agent Brewery’s first batch|Agent brewed its first beer at its newly built brewery in Zelené údolí, outside the village centre.
 +Chronicle, p. 34 · The inn|Agent Brewery · History of both sites|Municipality · Agent Brewery
-@hotel-jirku|Former Hotel Jirků|An inn at the lower end of the square
+@hotel-jirku|Former Hotel Jirků|From inn and cinema to a laboratory at no. 14
 >At an early Sokol festival, the procession set out from the small bridge by Mařík’s weaving mill. It paused on the square for speeches. A band played, and after the exercises the participants had dinner and danced at Hotel Jirků.
->The Národní dům hosted meetings and indoor exercises. Outdoors, Sokol used a horizontal bar in Soumar’s courtyard, borrowed from the Nový Hrádek branch.
+>After the war, the cinema used the hotel stage. When the academy of sciences took over the building, the hall gave way to a research facility. The village newsletter records work there on harmful substances produced by mould in food.
 1861|A timber house burns|The chronicle says an older timber building with an arcade burned on the site of the later hotel.
 After the fire|A stone hotel|František Jirků built a stone house here. He later added a storey with eight rooms.
 First Czechoslovak Republic|A new name|The sign referring to Field Marshal Radetzky was replaced by the name Hotel Jirků.
-May 1921|The first Sokol members|Thirty-six people from Olešnice signed up with the Nový Hrádek Sokol.
-1922|Founding meeting at the Národní dům|The new branch elected Josef Velinský its first chair and Adolf Soumar Jr. its head of gymnastics.
 12 October 1922|Fügner evening at Hotel Jirků|Sokol held an evening at the hotel in honour of Jindřich Fügner, one of the movement’s founders.
-27 September 1945|Return to the Národní dům|After liberation, the re-established branch held its founding meeting at the Národní dům.
-!The pin shows the approximate hotel site at the lower end of the square. The exact location of the Národní dům remains unverified.
-+Chronicle, p. 34 · Hotel Jirků|Chronicle, pp. 35–37 · Národní dům and Sokol’s early years|Chronicle, p. 39 · The branch is re-established
+After 1945|The village’s first cinema|The screen stood on the stage, with a projection booth in the hall. The hotel also hosted plays, dances and meetings.
+1956|The hotel closes|The building needed repairs. A state farm kitchen briefly used the premises after the hotel closed.
+1973|From hotel to laboratory|After renovations added a storey, a research facility studying substances that cause cancer opened here in spring.
++Chronicle, p. 34 · Hotel Jirků|Chronicle, p. 36 · Sokol events at Hotel Jirků|Village newsletter 3/2007, pp. 27–29 · Hotel, cinema and laboratory|Czech address register · House no. 14
 @horni-hamr|Upper ironworks|Ironworking powered by the Upper Pond
 >Ore from the forest by the border and lime from a nearby kiln came to the smelter in Horní Olešnice. Charcoal was made in earth-covered stacks. Water from the Upper Pond drove the wheel.
 >Jaroslava Lemfeldová drew the pond, the ironworks and the road to Číhalka. The same chronicle page shows the ironworks in Dolní Olešnice.
@@ -214,3 +215,32 @@ Meadow management|Grazing and mowing|The Nature Conservation Agency says occasio
 3 January 1996|The tree is protected|The designation protecting the ash on the slope above house no. 191 took effect.
 2025|Inventory of protected trees|The draft management plan for the Orlické Mountains Protected Landscape Area lists the tree as no. 101428.
 +Municipal plan, p. 81 · Protected ash|Environment Ministry · Draft management plan, protected trees appendix|East Bohemia tourism portal · Location of the tree
+@narodni-dum|Národní dům, house no. 104|Sokol’s founding meeting and the tourist hotel|Národní dům
+>When the Olešnice Sokol was getting started, its members practised floor exercises inside the Národní dům. Outdoors they used a horizontal bar in Soumar’s courtyard, borrowed from Nový Hrádek. They also used Hotel Jirků’s hall for larger events.
+1921|The North Bohemian National Union acquires the house|The chronicle records several tenants, including the physician Julius Elbogen. In May, 36 people from Olešnice joined Sokol in Nový Hrádek.
+1922|Sokol’s founding meeting|At the Národní dům, the new Olešnice branch elected Josef Velinský as chair and Adolf Soumar Jr. as head of gymnastics.
+1930|The tourist hotel|After renovations with help from supporters in Nové Město, the house opened as the Tourist Hotel. It served as a social centre and offered accommodation.
+27 September 1945|Sokol returns|According to the chronicle, former Sokol members and people newly settled in the village met here after liberation.
+!The location comes from a later directory, which lists the Národní dům at house no. 104 behind the square.
++Chronicle, pp. 35–37 · The hotel and the founding of the branch|Chronicle, p. 39 · Sokol returns|Directory · Národní dům guesthouse, no. 104|Czech address register · House no. 104
+@pranyr|The Olešnice pillory|A sandstone column from the lower end of the square|Pillory
+>The column originally stood at the lower end of the square as a visible sign of judicial authority. Drawing on the old reeve’s book, the chronicle preserves the name of the reeve and the amount the municipality paid for the work.
+1718|The reeve commissions the column|The reeve Daniel Jeroným Stonner obtained permission from Count Jeroným Colloredo. According to the chronicle, the municipality paid a stonemason from Wambierzyce 30 florins.
+Today|A fragment outside the school|About a metre of the original sandstone column survives, with holes for iron fittings.
+!The pin gives the approximate present location in the grassy area in front of the school.
++Chronicle, p. 15 · The pillory commission|Heritage Catalogue · Description and present location|Atlas of Czech Architecture · Pillory by the school
+@zelinkuv-mlyn|Zelinka Mill in Rzy|A weaving shop replaced the mill after a fire|Zelinka Mill
+>After the mill burned down, a weaving shop took its place. According to the chronicler Antonín Boš, the Novotný brothers cut costs where they could and bought second-hand looms and windows. Vogel Mill upstream on the Olešenka underwent a similar change.
+1654|A mill with one wheel|According to the Watermills database, a tax register records the miller Jiří Obc and his single-wheel mill.
+Late 19th century|Fire at the mill|The chronicler Antonín Boš recalls how the tenant Kubín threw sacks of grain and flour out of the burning mill to salvage what people had brought for milling.
+1901|František Hejzlar’s weaving shop|The Novotný brothers from Dobruška had built the premises. According to the database, up to 24 looms worked there under František Hejzlar.
+1950|The looms fall silent|The database dates the closure of the weaving shop to 1950.
+!The Dlouhé and Rzy chronicle dates the fire to 28 December 1898. The Watermills database gives 1899. The grounds are closed to visitors.
++Chronicle of Dlouhé and Rzy · Record of the fire|Olešnice chronicle, p. 41 · Mention of the fire|Watermills · Location, operation and Boš’s account
+@kostel-sedlonov|All Saints’ Church in Sedloňov|Olešnice’s former parish and the story of two bells|Sedloňov church
+>Local legend has it that a Sedloňov councillor forgot on his way to the painter which saint he was meant to commission. He ordered a painting of All Saints. The church still has a separate altar for its earlier patron, St Margaret, around whose feast day the village holds its parish festival.
+1711|The Baroque church is completed|The municipality records that St Margaret’s altar survives from the earlier timber church and is now in a side chapel.
+1743 and 1853|Parish links with Olešnice|The chronicle says the Olešnice church belonged to the Sedloňov parish. An attempt to establish a separate parish in 1743 was short-lived. Olešnice regained parish status in 1853.
+Both world wars|The bells are requisitioned|Sedloňov lost bells in the First World War. Their replacements from the 1920s were requisitioned during the Second World War.
+1992|New bells in the tower|German former residents contributed to the All Saints bell, and local residents funded the St Margaret bell.
++Sedloňov municipality · The church and its bells|Olešnice chronicle, p. 29 · Parish affiliation|Heritage Catalogue · All Saints’ Church|East Bohemia tourism portal · Location of the church

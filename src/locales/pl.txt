@@ -63,10 +63,12 @@ Maj 2020|Nowa wieża widokowa|Wieżę o wysokości 26 metrów wzniesiono w ramac
 Od 2020 roku|Widok ponad granicą|Przy dobrej widoczności z platformy widać Góry Orlickie, okolice Broumova i polskie Góry Stołowe.
 +Gmina · Wieża widokowa
 @kutl|Przejście graniczne w Kutlu|Droga z Olešnicy do Lewina
+>Droga przez Kutl łączyła kiedyś Olešnicę ze stacją kolejową w Lewinie. W sierpniu 1968 roku tą samą drogą do wsi wjechały kolumny Wojska Polskiego. Lemfeldová odnotowała, że mieszkańcy pisali po polsku na tablicach, a później w tym samym tygodniu opuścili przy fontannie flagę czechosłowacką do połowy masztu.
 Przed 1945 rokiem|Droga do pracy i na zakupy|Według miejscowej relacji mieszkańcy chodzili przez Kutl do Lewina do pracy, na zakupy i na pociąg.
 Po 1945 roku|Zamknięta granica|Powojenne zamknięcie granicy przerwało codzienny ruch.
+21 sierpnia 1968|Kolumny od strony Lewina|Kronika opisuje przyjazd polskiego wojska od strony Kutla. Meldunek z tamtego czasu potwierdza, że tego ranka komendanta miejscowego posterunku zatrzymano w Olešnicy na godzinę.
 31 maja 1992|Otwarcie na jeden dzień|Po 47 latach przejście otwarto po raz pierwszy na jeden dzień. Skorzystało z niego ponad 700 osób.
-+Gmina · Historia przejścia w Kutlu
++Gmina · Historia przejścia w Kutlu|Kronika, s. 82 · Olešnice w sierpniu 1968 roku|Instytut Badania Reżimów Totalitarnych · Meldunek z epoki, punkt 87
 @cihalka|Schronisko Číhalka|Gospoda pod Orlicą
 1869|Winiarnia|Według wspomnień opublikowanych w Frymburské ozvěny winiarnia powstała w 1869 roku.
 Początek XX wieku|Schronisko górskie|Według miejscowej tradycji Josef Moschnitschka polecił przebudować budynek na schronisko.
@@ -118,18 +120,17 @@ Po II wojnie światowej|Zanik dawnych budowli|Gospoda i dawne wieże widokowe zn
 2004–2014|Opuszczona gospoda|Według historii tego miejsca dawna gospoda stała nieużywana przez około dziesięć lat.
 Październik 2019|Pierwsza warka browaru Agent|Agent uwarzył pierwsze piwo w nowo wybudowanym browarze w Zeleném údolí, poza centrum miejscowości.
 +Kronika, s. 34 · Gospoda|Browar Agent · Historia obu miejsc|Gmina · Browar Agent
-@hotel-jirku|Dawny hotel Jirků|Gospoda w dolnej części rynku
+@hotel-jirku|Dawny hotel Jirků|Od gospody i kina do laboratorium w domu nr 14
 >Podczas jednej z pierwszych uroczystości Sokoła pochód ruszył od mostku przy tkalni Maříka. Na rynku zatrzymano się na przemówienia. Grała kapela, a po ćwiczeniach w hotelu Jirků odbyły się wspólna kolacja i zabawa taneczna.
->W Domu Narodowym odbywały się zebrania i ćwiczenia. Na dziedzińcu Soumara ćwiczono na drążku pożyczonym od oddziału w Novým Hrádku.
+>Po wojnie kino korzystało z hotelowej sceny. Kiedy akademia nauk przejęła budynek, salę zastąpiła placówka badawcza. Według biuletynu gminnego badano tam między innymi szkodliwe substancje wytwarzane przez pleśń w żywności.
 1861|Pożar drewnianego domu|Według kroniki na miejscu późniejszego hotelu spłonął starszy drewniany dom z podcieniami.
 Po pożarze|Kamienny hotel|František Jirků postawił tu kamienny dom. Później dobudował piętro z ośmioma pokojami.
 W okresie Pierwszej Republiki Czechosłowackiej|Nowa nazwa|Szyld nawiązujący do marszałka Radetzky’ego zastąpiono nazwą Hotel Jirků.
-Maj 1921|Pierwsi członkowie Sokoła|Do oddziału w Novým Hrádku zapisało się 36 osób z Olešnicy.
-1922|Zebranie założycielskie w Domu Narodowym|Pierwszym prezesem oddziału został Josef Velinský, a naczelnikiem Adolf Soumar młodszy.
 12 października 1922|Wieczór Fügnera w hotelu Jirků|Sokół zorganizował w hotelu wieczór ku czci Jindřicha Fügnera, jednego z założycieli ruchu.
-27 września 1945|Powrót do Domu Narodowego|Po wyzwoleniu w Domu Narodowym odbyło się zebranie założycielskie reaktywowanego oddziału.
-!Znacznik wskazuje przybliżone miejsce po hotelu w dolnej części rynku. Dokładna lokalizacja Domu Narodowego pozostaje nieustalona.
-+Kronika, s. 34 · Hotel Jirků|Kronika, s. 35–37 · Dom Narodowy i początki Sokoła|Kronika, s. 39 · Reaktywacja oddziału
+Po 1945 roku|Pierwsze kino we wsi|Ekran ustawiono na scenie, a kabinę projekcyjną urządzono na sali. W hotelu odbywały się też przedstawienia, zabawy taneczne i zebrania.
+1956|Zamknięcie hotelu|Budynek wymagał remontu. Po zamknięciu hotelu przez krótki czas działała tu kuchnia państwowego gospodarstwa rolnego.
+1973|Od hotelu do laboratorium|Podczas przebudowy podwyższono budynek o piętro. Wiosną otwarto tu placówkę badającą substancje rakotwórcze.
++Kronika, s. 34 · Hotel Jirků|Kronika, s. 36 · Wydarzenia Sokoła w hotelu Jirků|Biuletyn gminny 3/2007, s. 27–29 · Hotel, kino i laboratorium|Czeski rejestr adresów · Dom nr 14
 @horni-hamr|Górna kuźnica|Przerób żelaza zasilany wodą z Górnego Stawu
 >Do huty w Horní Olešnicy zwożono rudę z lasu przy granicy oraz wapno z pobliskiego wapiennika. Węgiel drzewny wypalano w mielerzach. Woda z Górnego Stawu napędzała koło.
 >Jaroslava Lemfeldová naszkicowała staw, kuźnicę i drogę do Číhalki. Na tej samej stronie kroniki zaznaczyła także kuźnicę w Dolní Olešnicy.
@@ -214,3 +215,32 @@ Pielęgnacja łąk|Wypas i koszenie|Według Agencji Ochrony Przyrody okazjonalny
 3 stycznia 1996|Objęcie drzewa ochroną|Weszła w życie decyzja o ochronie jesionu na zboczu powyżej domu nr 191.
 2025|Wykaz drzew pomnikowych|Projekt planu ochrony obszaru chronionego krajobrazu Gór Orlickich wymienia to drzewo pod numerem 101428.
 +Plan miejscowy, s. 81 · Pomnikowy jesion|Ministerstwo Środowiska · Projekt planu ochrony, załącznik o drzewach pomnikowych|Portal turystyczny Czech Wschodnich · Położenie drzewa
+@narodni-dum|Dom Narodowy, nr 104|Zebranie założycielskie Sokoła i hotel turystyczny|Dom Narodowy
+>Na początku działalności olešnickiego Sokoła ćwiczono w Domu Narodowym. Na dziedzińcu Soumara używano drążka pożyczonego od oddziału w Novým Hrádku. Większe uroczystości odbywały się również w sali hotelu Jirků.
+1921|Północnoczeska Jedność Narodowa przejmuje dom|Kronika wymienia kilku lokatorów, wśród nich lekarza Juliusa Elbogena. W maju 36 osób z Olešnicy zapisało się do Sokoła w Novým Hrádku.
+1922|Zebranie założycielskie Sokoła|W Domu Narodowym nowy oddział wybrał Josefa Velinskiego na prezesa, a Adolfa Soumara młodszego na naczelnika.
+1930|Hotel turystyczny|Po przebudowie wspartej przez sympatyków z Nového Města dom otwarto jako hotel turystyczny. Był miejscem spotkań i oferował noclegi.
+27 września 1945|Sokół wraca|Według kroniki po wyzwoleniu spotkali się tu dawni członkowie Sokoła oraz nowi mieszkańcy wsi.
+!Lokalizacja opiera się na późniejszym spisie adresowym, który podaje, że Dom Narodowy mieścił się pod numerem 104 za rynkiem.
++Kronika, s. 35–37 · Hotel i powstanie oddziału|Kronika, s. 39 · Powrót Sokoła|Spis adresowy · Pensjonat Dom Narodowy, nr 104|Czeski rejestr adresów · Dom nr 104
+@pranyr|Pręgierz w Olešnicy|Piaskowcowy słup z dolnej części rynku|Pręgierz
+>Słup stał pierwotnie w dolnej części rynku jako widoczny znak władzy sądowniczej. Kronika, opierając się na dawnej księdze wójtowskiej, zachowała nazwisko wójta i kwotę, którą gmina zapłaciła za pracę.
+1718|Wójt zamawia słup|Wójt Daniel Jeroným Stonner uzyskał zgodę hrabiego Jeronýma Colloreda. Według kroniki gmina zapłaciła kamieniarzowi z Wambierzyc 30 guldenów.
+Dziś|Fragment słupa przed szkołą|Z pręgierza zachował się około metrowy fragment piaskowcowego słupa z otworami na żelazne elementy.
+!Znacznik wskazuje przybliżone obecne położenie na trawniku przed szkołą.
++Kronika, s. 15 · Zamówienie pręgierza|Katalog zabytków · Opis i obecne położenie|Atlas czeskiej architektury · Pręgierz przed szkołą
+@zelinkuv-mlyn|Młyn Zelinki w Rzach|Po pożarze młyn zastąpiła tkalnia|Młyn Zelinki
+>Kiedy młyn spłonął, na jego miejscu powstała tkalnia. Według kronikarza Antonína Boša bracia Novotní oszczędzali, gdzie tylko mogli, i kupili używane krosna oraz okna. Podobną przemianę przeszedł młyn Vogla w górze Olešenki.
+1654|Młyn o jednym kole|Według bazy młynów wodnych rejestr podatkowy wymienia młynarza Jiříego Obca i jego młyn z jednym kołem.
+Koniec XIX wieku|Pożar młyna|Kronikarz Antonín Boš opisał, jak dzierżawca Kubín wyrzucał z płonącego młyna worki z ziarnem i mąką, próbując ratować to, co ludzie przywieźli do przemiału.
+1901|Tkalnia Františka Hejzlara|Budynek postawili bracia Novotní z Dobruški. Według bazy za Františka Hejzlara pracowały tu nawet 24 krosna.
+1950|Krosna stanęły|Baza podaje rok 1950 jako datę zamknięcia tkalni.
+!Kronika Dlouhého i Rzów podaje datę 28 grudnia 1898 roku, a baza młynów wodnych rok 1899. Teren jest niedostępny dla zwiedzających.
++Kronika Dlouhého i Rzów · Zapis o pożarze|Kronika Olešnicy, s. 41 · Wzmianka o pożarze|Młyny wodne · Położenie, działalność i relacja Boša
+@kostel-sedlonov|Kościół Wszystkich Świętych w Sedloňovie|Dawna parafia Olešnicy i opowieść o dwóch dzwonach|Kościół w Sedloňovie
+>Według miejscowej legendy rajca z Sedloňova w drodze do malarza zapomniał, którą świętą miał zamówić. Zamówił więc obraz Wszystkich Świętych. Dawna patronka, św. Małgorzata, nadal ma w kościele własny ołtarz, a w okolicach jej wspomnienia wieś obchodzi odpust.
+1711|Ukończenie barokowego kościoła|Według gminy ze starszej drewnianej świątyni zachował się ołtarz św. Małgorzaty. Dziś stoi w bocznej kaplicy.
+1743 i 1853|Więź parafialna z Olešnicą|Według kroniki kościół w Olešnicy należał do parafii w Sedloňovie. Próba utworzenia osobnej parafii w 1743 roku była krótkotrwała. Olešnice odzyskała status parafii w 1853 roku.
+Obie wojny światowe|Rekwizycja dzwonów|Sedloňov stracił dzwony podczas pierwszej wojny światowej. Ich następców z lat 20. zarekwirowano podczas drugiej wojny światowej.
+1992|Nowe dzwony na wieży|Dawni niemieccy mieszkańcy wsparli zakup dzwonu Wszystkich Świętych, a mieszkańcy wsi sfinansowali dzwon św. Małgorzaty.
++Gmina Sedloňov · Kościół i dzwony|Kronika Olešnicy, s. 29 · Przynależność parafialna|Katalog zabytków · Kościół Wszystkich Świętych|Portal turystyczny Czech Wschodnich · Położenie kościoła

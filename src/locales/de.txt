@@ -63,10 +63,12 @@ Mai 2020|Neuer Aussichtsturm|Der 26 Meter hohe Turm entstand im Rahmen des tsche
 Seit 2020|Blick über die Grenze|Bei klarem Wetter sind das Adlergebirge, das Braunauer Land und das polnische Heuscheuergebirge zu sehen.
 +Gemeinde · Aussichtsturm
 @kutl|Grenzübergang Kutl|Der Weg von Olešnice nach Lewin
+>Der Weg durch Kutl verband Olešnice einst mit dem Bahnhof in Lewin. Im August 1968 kamen auf dieser Straße Kolonnen der polnischen Armee ins Dorf. Lemfeldová berichtet, dass die Einwohner Schilder auf Polnisch beschrifteten und später in derselben Woche am Brunnen die tschechoslowakische Flagge auf halbmast setzten.
 Vor 1945|Ein Weg zur Arbeit und zum Einkauf|Ein Ortsbericht erinnert daran, wie Einwohner über Kutl nach Lewin zur Arbeit, zum Einkaufen oder zur Bahn gingen.
 Nach 1945|Geschlossene Grenze|Die Schließung nach dem Krieg unterbrach den alltäglichen Grenzverkehr.
+21. August 1968|Kolonnen aus Lewin|Die Chronik schildert, wie polnische Truppen aus Richtung Kutl eintrafen. Ein zeitgenössischer Bericht bestätigt, dass der Leiter der örtlichen Polizeidienststelle an jenem Morgen in Olešnice eine Stunde lang festgehalten wurde.
 31. Mai 1992|Für einen Tag geöffnet|Zum ersten Mal seit 47 Jahren war der Übergang für einen Tag geöffnet. Über 700 Menschen nutzten ihn.
-+Gemeinde · Geschichte des Grenzübergangs Kutl
++Gemeinde · Geschichte des Grenzübergangs Kutl|Chronik, S. 82 · Olešnice im August 1968|Institut zur Erforschung totalitärer Regime · Zeitgenössischer Bericht, Punkt 87
 @cihalka|Bergbaude Číhalka|Ein Gasthof unterhalb des Vrchmezí
 1869|Eine Weinstube|Die in Frymburské ozvěny veröffentlichten Erinnerungen datieren die Weinstube auf 1869.
 Anfang des 20. Jahrhunderts|Eine Bergbaude|Der örtlichen Überlieferung zufolge ließ Josef Moschnitschka das Gebäude zur Bergbaude umbauen.
@@ -118,18 +120,17 @@ Nach dem Zweiten Weltkrieg|Verschwundene Bauten|Der Gipfelgasthof und die alten 
 2004–2014|Der Gasthof steht leer|Der Geschichte des Standorts zufolge stand der ehemalige Gasthof rund zehn Jahre leer.
 Oktober 2019|Der erste Sud der Brauerei Agent|Agent braute sein erstes Bier in der neu errichteten Brauerei im Zelené údolí außerhalb des Ortskerns.
 +Chronik, S. 34 · Gasthof|Brauerei Agent · Geschichte beider Standorte|Gemeinde · Brauerei Agent
-@hotel-jirku|Ehemaliges Hotel Jirků|Gasthof am unteren Ende des Marktplatzes
+@hotel-jirku|Ehemaliges Hotel Jirků|Vom Gasthof und Kino zum Labor im Haus Nr. 14
 >Bei einem der ersten Sokol-Feste zog der Festzug von der kleinen Brücke bei Maříks Weberei los. Auf dem Marktplatz hielt er für Ansprachen an. Eine Kapelle spielte, und nach den Turnübungen folgten im Hotel Jirků ein gemeinsames Abendessen und ein Tanzabend.
->Im Národní dům fanden Versammlungen und Turnübungen statt. Im Freien turnte der Sokol in Soumars Hof an einem Reck, das ihm die Ortsgruppe von Nový Hrádek geliehen hatte.
+>Nach dem Krieg nutzte das Kino die Bühne des Hotels. Als die Akademie der Wissenschaften das Gebäude übernahm, wich der Saal einer Forschungsstelle. Das Gemeindeblatt berichtet, dass man dort unter anderem Schadstoffe untersuchte, die Schimmelpilze in Lebensmitteln bilden.
 1861|Brand eines Holzhauses|Laut Chronik brannte an der Stelle des späteren Hotels ein älteres Holzhaus mit Laubengang ab.
 Nach dem Brand|Ein steinernes Hotel|František Jirků baute hier ein steinernes Haus. Später ergänzte er ein Stockwerk mit acht Gästezimmern.
 Erste Tschechoslowakische Republik|Ein neuer Name|Das Schild mit dem Namen Feldmarschall Radetzkys wurde durch den Namen Hotel Jirků ersetzt.
-Mai 1921|Die ersten Sokol-Mitglieder|36 Menschen aus Olešnice schlossen sich dem Sokol in Nový Hrádek an.
-1922|Gründungsversammlung im Národní dům|Die neue Ortsgruppe wählte Josef Velinský zum ersten Vorsitzenden und Adolf Soumar junior zum Turnwart.
 12. Oktober 1922|Fügner-Abend im Hotel Jirků|Der Sokol veranstaltete im Hotel einen Abend zu Ehren von Jindřich Fügner, einem der Gründer der Bewegung.
-27. September 1945|Rückkehr in den Národní dům|Nach der Befreiung fand im Národní dům die Gründungsversammlung der wiederbelebten Ortsgruppe statt.
-!Die Markierung zeigt die ungefähre Lage des Hotels am unteren Ende des Marktplatzes. Der genaue Standort des Národní dům ist noch ungeklärt.
-+Chronik, S. 34 · Hotel Jirků|Chronik, S. 35–37 · Národní dům und die frühen Jahre des Sokols|Chronik, S. 39 · Wiedergründung der Ortsgruppe
+Nach 1945|Das erste Kino im Ort|Die Leinwand stand auf der Bühne und die Vorführkabine im Saal. Das Hotel war auch Schauplatz von Theateraufführungen, Tanzabenden und Versammlungen.
+1956|Das Hotel schließt|Das Gebäude war reparaturbedürftig. Nach der Schließung nutzte ein Staatsgut die Räume kurzzeitig als Küche.
+1973|Vom Hotel zum Labor|Beim Umbau erhielt das Haus ein weiteres Stockwerk. Im Frühjahr eröffnete hier eine Forschungsstelle für krebserregende Stoffe.
++Chronik, S. 34 · Hotel Jirků|Chronik, S. 36 · Sokol-Veranstaltungen im Hotel Jirků|Gemeindeblatt 3/2007, S. 27–29 · Hotel, Kino und Labor|Tschechisches Adressregister · Haus Nr. 14
 @horni-hamr|Oberes Hammerwerk|Eisenverarbeitung mit Wasserkraft aus dem Oberen Teich
 >Erz aus dem Grenzwald und Kalk aus einem nahen Kalkofen gelangten zur Schmelzhütte in Horní Olešnice. Die Holzkohle brannte man in Meilern. Das Wasser aus dem Oberen Teich trieb das Rad an.
 >Jaroslava Lemfeldová zeichnete den Teich, das Hammerwerk und den Weg nach Číhalka. Auf derselben Chronikseite ist auch das Hammerwerk in Dolní Olešnice eingezeichnet.
@@ -214,3 +215,32 @@ Wiesenpflege|Beweidung und Mahd|Laut Naturschutzagentur half gelegentliche Schaf
 3. Januar 1996|Der Baum wird geschützt|Die Unterschutzstellung der Esche am Hang oberhalb des Hauses Nr. 191 trat in Kraft.
 2025|Verzeichnis geschützter Bäume|Der Entwurf des Pflegeplans für das Landschaftsschutzgebiet Adlergebirge führt den Baum unter der Nummer 101428.
 +Gemeindeplan, S. 81 · Geschützte Esche|Umweltministerium · Entwurf des Pflegeplans, Anhang zu geschützten Bäumen|Tourismusportal Ostböhmen · Standort des Baums
+@narodni-dum|Národní dům, Haus Nr. 104|Gründungsversammlung des Sokols und Touristenhotel|Národní dům
+>In den Anfangsjahren turnte der Olešnicer Sokol im Národní dům. Im Freien übten die Mitglieder in Soumars Hof an einem Reck, das sie von der Ortsgruppe aus Nový Hrádek geliehen hatten. Für größere Feiern nutzten sie auch den Saal des Hotels Jirků.
+1921|Der Nordböhmische Nationalverein erwirbt das Haus|Die Chronik nennt mehrere Mieter, darunter den Arzt Julius Elbogen. Im Mai traten 36 Menschen aus Olešnice dem Sokol in Nový Hrádek bei.
+1922|Gründungsversammlung des Sokols|Im Národní dům wählte die neue Olešnicer Ortsgruppe Josef Velinský zum Vorsitzenden und Adolf Soumar junior zum Turnwart.
+1930|Das Touristenhotel|Nach einem Umbau mit Unterstützung aus Nové Město eröffnete das Haus als Touristenhotel. Es war Treffpunkt und Herberge zugleich.
+27. September 1945|Der Sokol kehrt zurück|Laut Chronik trafen sich nach der Befreiung frühere Sokol-Mitglieder und neu zugezogene Einwohner im Národní dům.
+!Die Lage geht aus einem späteren Branchenverzeichnis hervor, das den Národní dům im Haus Nr. 104 hinter dem Marktplatz aufführt.
++Chronik, S. 35–37 · Hotel und Gründung der Ortsgruppe|Chronik, S. 39 · Rückkehr des Sokols|Branchenverzeichnis · Pension Národní dům, Haus Nr. 104|Tschechisches Adressregister · Haus Nr. 104
+@pranyr|Pranger von Olešnice|Sandsteinsäule vom unteren Ende des Marktplatzes|Pranger
+>Die Säule stand ursprünglich am unteren Ende des Marktplatzes und machte die Gerichtsbarkeit sichtbar. Die Chronik stützt sich auf das alte Richterbuch und überliefert den Namen des Richters sowie den Betrag, den die Gemeinde bezahlte.
+1718|Der Richter gibt die Säule in Auftrag|Der Richter Daniel Jeroným Stonner erhielt die Erlaubnis von Graf Jeroným Colloredo. Laut Chronik zahlte die Gemeinde einem Steinmetz aus Wambierzyce 30 Gulden.
+Heute|Ein Fragment vor der Schule|Von der Sandsteinsäule blieb ein etwa ein Meter hohes Stück mit Löchern für Eisenteile erhalten.
+!Die Markierung zeigt ungefähr die heutige Lage auf der Grünfläche vor der Schule.
++Chronik, S. 15 · Auftrag für den Pranger|Denkmalkatalog · Beschreibung und heutiger Standort|Atlas der tschechischen Architektur · Pranger vor der Schule
+@zelinkuv-mlyn|Zelinka-Mühle in Rzy|Nach dem Brand entstand eine Weberei|Zelinka-Mühle
+>Nach dem Brand entstand anstelle der Mühle eine Weberei. Laut dem Chronisten Antonín Boš sparten die Brüder Novotný, wo sie konnten, und kauften gebrauchte Webstühle und Fenster. Die Vogel-Mühle weiter oben an der Olešenka erlebte einen ähnlichen Wandel.
+1654|Eine Mühle mit einem Rad|Laut der Wassermühlendatenbank nennt ein Steuerregister den Müller Jiří Obc und seine Mühle mit einem Rad.
+Ende des 19. Jahrhunderts|Brand der Mühle|Der Chronist Antonín Boš schildert, wie der Pächter Kubín Säcke mit Getreide und Mehl aus der brennenden Mühle warf, um das Mahlgut der Kunden zu retten.
+1901|František Hejzlars Weberei|Die Brüder Novotný aus Dobruška errichteten das Gebäude. Unter František Hejzlar liefen dort laut Datenbank bis zu 24 Webstühle.
+1950|Die Webstühle stehen still|Die Datenbank datiert die Schließung der Weberei auf 1950.
+!Die Chronik von Dlouhé und Rzy datiert den Brand auf den 28. Dezember 1898, die Wassermühlendatenbank auf 1899. Das Gelände ist nicht zugänglich.
++Chronik von Dlouhé und Rzy · Eintrag über den Brand|Chronik von Olešnice, S. 41 · Erwähnung des Brandes|Wassermühlen · Lage, Betrieb und Bericht von Boš
+@kostel-sedlonov|Allerheiligenkirche in Sedloňov|Die frühere Pfarrei von Olešnice und zwei Glocken|Kirche in Sedloňov
+>Der örtlichen Legende nach vergaß ein Ratsherr aus Sedloňov auf dem Weg zum Maler, welche Heilige er in Auftrag geben sollte. Also bestellte er ein Bild aller Heiligen. Die frühere Patronin, die heilige Margareta, hat einen eigenen Altar. Um ihren Gedenktag feiert das Dorf sein Kirchweihfest.
+1711|Die Barockkirche wird fertig|Laut Gemeinde blieb der Altar der heiligen Margareta aus der älteren Holzkirche erhalten. Er steht heute in einer Seitenkapelle.
+1743 und 1853|Pfarrverbindung zu Olešnice|Laut Chronik gehörte die Kirche von Olešnice zur Pfarrei Sedloňov. Eine selbständige Pfarrei in Olešnice bestand 1743 nur kurz und wurde 1853 wieder eingerichtet.
+Beide Weltkriege|Die Glocken werden beschlagnahmt|Sedloňov verlor im Ersten Weltkrieg Glocken. Die in den 1920er-Jahren angeschafften Glocken wurden im Zweiten Weltkrieg ebenfalls beschlagnahmt.
+1992|Neue Glocken im Turm|Ehemalige deutsche Einwohner trugen zur Allerheiligenglocke bei. Die Einwohner des Dorfes finanzierten die Margaretenglocke.
++Gemeinde Sedloňov · Kirche und Glocken|Chronik von Olešnice, S. 29 · Pfarrzugehörigkeit|Denkmalkatalog · Allerheiligenkirche|Tourismusportal Ostböhmen · Standort der Kirche
